@@ -1,0 +1,429 @@
+{
+  "metadata": {
+    "title": "SOUTH Serbia | Surveying & Mapping Equipment",
+    "description": "Authorized SOUTH surveying equipment distributor in Serbia. GNSS receivers, total stations, levels, drones, LiDAR and monitoring solutions."
+  },
+  "nav": {
+    "products": "Products",
+    "solutions": "Solutions",
+    "industries": "Industries",
+    "downloads": "Downloads",
+    "support": "Support",
+    "news": "News",
+    "about": "About",
+    "contact": "Contact",
+    "requestQuote": "Request Quote",
+    "bookDemo": "Book Demo"
+  },
+  "hero": {
+    "title": "Precision that drives your success",
+    "subtitle": "Professional surveying equipment with exceptional accuracy, local support, training and service in Serbia.",
+    "cta": {
+      "quote": "Request a Quote",
+      "demo": "Book a Demo"
+    },
+    "trust": {
+      "gnss": "GNSS/RTK",
+      "totalStations": "Total Stations",
+      "drones": "Drones",
+      "lidar": "LiDAR",
+      "monitoring": "Monitoring",
+      "marine": "Marine"
+    }
+  },
+  "categories": {
+    "title": "Our Products",
+    "subtitle": "Complete solutions for surveying and mapping",
+    "gnss": {
+      "title": "GNSS/RTK Receivers",
+      "description": "High-precision GNSS receivers for centimeter-level real-time accuracy"
+    },
+    "totalStations": {
+      "title": "Total Stations",
+      "description": "Robotic and manual total stations for professional measurements"
+    },
+    "levels": {
+      "title": "Digital Levels",
+      "description": "Digital and optical levels for precise leveling"
+    },
+    "drones": {
+      "title": "Drones & UAV",
+      "description": "Professional drones for photogrammetry and aerial mapping"
+    },
+    "lidar": {
+      "title": "LiDAR Scanners",
+      "description": "Terrestrial and mobile LiDAR systems for 3D scanning"
+    },
+    "marine": {
+      "title": "Marine Equipment",
+      "description": "Hydrographic and bathymetric solutions for water body surveys"
+    },
+    "monitoring": {
+      "title": "Monitoring Systems",
+      "description": "Continuous deformation and structural movement monitoring"
+    },
+    "software": {
+      "title": "GIS Software",
+      "description": "Professional software packages for geodetic data processing"
+    }
+  },
+  "whySouth": {
+    "title": "Why SOUTH Serbia?",
+    "subtitle": "More than equipment sales - your partner in success",
+    "items": {
+      "localSupport": {
+        "title": "Local Support",
+        "description": "Expert team in Serbia available for technical assistance and consultation"
+      },
+      "training": {
+        "title": "Training & Certification",
+        "description": "Professional training to maximize your equipment utilization"
+      },
+      "fastDelivery": {
+        "title": "Fast Delivery",
+        "description": "Equipment in stock ready for urgent deliveries across Serbia"
+      },
+      "warranty": {
+        "title": "Warranty & Service",
+        "description": "Authorized service center with original spare parts"
+      },
+      "expertise": {
+        "title": "Expertise",
+        "description": "Decades of experience in surveying and geoinformatics"
+      },
+      "partnership": {
+        "title": "Partnership",
+        "description": "Long-term support and consulting for your projects"
+      }
+    }
+  },
+  "featuredProducts": {
+    "title": "Featured Products",
+    "subtitle": "Most popular models from our portfolio",
+    "viewAll": "View All Products",
+    "requestQuote": "Request Quote"
+  },
+  "industries": {
+    "title": "Industries We Serve",
+    "subtitle": "Solutions tailored to your needs",
+    "construction": {
+      "title": "Construction",
+      "description": "Precise stakeout, construction monitoring and quality control"
+    },
+    "infrastructure": {
+      "title": "Infrastructure",
+      "description": "Design and supervision of roads, bridges and tunnels"
+    },
+    "mining": {
+      "title": "Mining",
+      "description": "Volumetrics, excavation monitoring and safety monitoring"
+    },
+    "hydro": {
+      "title": "Hydrography",
+      "description": "Bathymetry, seabed mapping and hydrological surveys"
+    },
+    "utilities": {
+      "title": "Utilities",
+      "description": "Underground infrastructure mapping and asset management"
+    },
+    "agriculture": {
+      "title": "Precision Agriculture",
+      "description": "Machine guidance and yield mapping"
+    }
+  },
+  "downloadCta": {
+    "title": "Download 2026 Product Catalogue",
+    "subtitle": "Complete overview of our portfolio with technical specifications",
+    "cta": "Download PDF",
+    "emailPlaceholder": "Your email address",
+    "orDownload": "or download directly without registration"
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Over 500 satisfied customers in Serbia"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to common questions",
+    "items": {
+      "warranty": {
+        "question": "What is the warranty period?",
+        "answer": "All SOUTH equipment comes with a standard 2-year warranty. Extended warranty is available for select models."
+      },
+      "delivery": {
+        "question": "How long does delivery take?",
+        "answer": "In-stock equipment is delivered within 1-3 business days. Special orders take 2-4 weeks."
+      },
+      "training": {
+        "question": "Do you offer equipment training?",
+        "answer": "Yes, we offer free basic training with purchase, as well as advanced training and certification programs."
+      },
+      "service": {
+        "question": "Where can I service my equipment?",
+        "answer": "We have an authorized service center in Belgrade with original spare parts and certified technicians."
+      },
+      "payment": {
+        "question": "What payment options are available?",
+        "answer": "We accept cash, cards, bank transfer, as well as leasing options for businesses."
+      },
+      "rental": {
+        "question": "Is equipment rental available?",
+        "answer": "Yes, we offer short-term and long-term equipment rental for projects of all sizes."
+      }
+    }
+  },
+  "finalCta": {
+    "title": "Ready for the next step?",
+    "subtitle": "Contact us for a free consultation and customized quote",
+    "quote": "Request Quote",
+    "demo": "Book Demo",
+    "call": "Call Us"
+  },
+  "footer": {
+    "description": "Authorized SOUTH surveying and measuring equipment distributor in Serbia. Sales, service, training and support.",
+    "products": "Products",
+    "company": "Company",
+    "support": "Support",
+    "contact": "Contact",
+    "links": {
+      "gnss": "GNSS/RTK Receivers",
+      "totalStations": "Total Stations",
+      "levels": "Digital Levels",
+      "drones": "Drones",
+      "lidar": "LiDAR Scanners",
+      "about": "About Us",
+      "news": "News",
+      "careers": "Careers",
+      "partners": "Partners",
+      "downloads": "Downloads",
+      "faq": "FAQ",
+      "warranty": "Warranty",
+      "service": "Service"
+    },
+    "copyright": "© {year} SOUTH Serbia. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Complete range of surveying and measuring equipment",
+    "searchPlaceholder": "Search products...",
+    "filterByCategory": "Filter by category",
+    "allCategories": "All categories",
+    "noProducts": "No products to display",
+    "specs": "Specifications",
+    "highlights": "Features",
+    "downloads": "Downloads",
+    "relatedProducts": "Related Products",
+    "requestQuote": "Request Quote for this Product"
+  },
+  "solutions": {
+    "title": "Solutions",
+    "subtitle": "Complete solutions for your professional needs",
+    "surveying": {
+      "title": "Land Surveying",
+      "description": "Complete solutions for field measurements and stakeout with GNSS and total stations"
+    },
+    "mapping": {
+      "title": "Mapping & GIS",
+      "description": "Spatial data collection and integration with GIS systems"
+    },
+    "construction": {
+      "title": "Construction Surveying",
+      "description": "Stakeout, construction monitoring and geometry control"
+    },
+    "monitoring": {
+      "title": "Structural Monitoring",
+      "description": "Continuous deformation monitoring of bridges, dams and buildings"
+    },
+    "uav": {
+      "title": "UAV Mapping",
+      "description": "Photogrammetry, LiDAR scanning and thermal analysis from the air"
+    },
+    "marine": {
+      "title": "Hydrographic Surveys",
+      "description": "Bathymetry, seabed mapping and underwater object inspection"
+    }
+  },
+  "downloads": {
+    "title": "Download Center",
+    "subtitle": "Brochures, catalogues, manuals, firmware and software",
+    "filterByType": "Filter by type",
+    "allTypes": "All types",
+    "types": {
+      "brochure": "Brochure",
+      "catalogue": "Catalogue",
+      "manual": "Manual",
+      "firmware": "Firmware",
+      "software": "Software"
+    },
+    "download": "Download",
+    "version": "Version",
+    "date": "Date",
+    "size": "Size",
+    "language": "Language"
+  },
+  "support": {
+    "title": "Support",
+    "subtitle": "Everything you need to successfully use SOUTH equipment",
+    "knowledgeBase": {
+      "title": "Knowledge Base",
+      "gettingStarted": {
+        "title": "Getting Started",
+        "description": "Quick start guides for your new equipment"
+      },
+      "tutorials": {
+        "title": "Video Tutorials",
+        "description": "Step-by-step video instructions for advanced features"
+      },
+      "troubleshooting": {
+        "title": "Troubleshooting",
+        "description": "Answers to common technical issues and their solutions"
+      }
+    },
+    "warranty": {
+      "title": "Warranty",
+      "description": "Information about warranty terms and procedures"
+    },
+    "service": {
+      "title": "Service & Calibration",
+      "description": "Schedule service or calibration for your equipment",
+      "cta": "Schedule Service"
+    },
+    "contact": {
+      "title": "Contact Support",
+      "description": "Our team is available for all your questions",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Business Hours"
+    }
+  },
+  "news": {
+    "title": "News",
+    "subtitle": "Latest news from SOUTH Serbia",
+    "readMore": "Read More",
+    "backToNews": "Back to News",
+    "published": "Published",
+    "category": "Category"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "SOUTH Serbia - Your Partner in Surveying",
+    "intro": "SOUTH Serbia is the authorized distributor of SOUTH surveying and measuring equipment for Serbia. With years of experience in surveying and geoinformatics, we provide complete solutions for professionals.",
+    "mission": {
+      "title": "Our Mission",
+      "description": "To enable surveying and construction professionals access to cutting-edge technology with local support and expertise."
+    },
+    "global": {
+      "title": "About SOUTH Global",
+      "description": "SOUTH Surveying & Mapping Technology is a leading Chinese manufacturer of surveying equipment founded in 1989. With over 30 years of experience, SOUTH products are used in more than 100 countries worldwide."
+    },
+    "values": {
+      "title": "Our Values",
+      "quality": {
+        "title": "Quality",
+        "description": "We offer only proven, high-quality equipment"
+      },
+      "support": {
+        "title": "Support",
+        "description": "Local team available for all your needs"
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "We follow the latest technologies in surveying"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in touch - we're here for you",
+    "info": {
+      "title": "Contact Information",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Business Hours",
+      "hoursValue": "Mon - Fri: 09:00 - 17:00"
+    },
+    "form": {
+      "title": "Send a Message",
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone (optional)",
+      "company": "Company (optional)",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Thank you! Your message has been sent.",
+      "error": "An error occurred. Please try again."
+    },
+    "dealer": {
+      "title": "Become a Partner",
+      "description": "Interested in distributing SOUTH equipment? Contact us for more information about partnership programs."
+    }
+  },
+  "requestQuote": {
+    "title": "Request a Quote",
+    "subtitle": "Fill out the form and we'll get back to you promptly",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone",
+      "company": "Company",
+      "products": "Products you're considering",
+      "productsPlaceholder": "E.g., GNSS receiver, total station...",
+      "quantity": "Approximate quantity",
+      "timeline": "Planned purchase timeline",
+      "timelineOptions": {
+        "immediate": "Urgent (within 2 weeks)",
+        "month": "Within a month",
+        "quarter": "Within 3 months",
+        "later": "Later / exploring options"
+      },
+      "message": "Additional notes",
+      "submit": "Submit Request",
+      "success": "Thank you! Your quote request has been received. We'll contact you soon.",
+      "error": "An error occurred. Please try again."
+    }
+  },
+  "bookDemo": {
+    "title": "Book a Demo",
+    "subtitle": "Schedule a free equipment demonstration in person or online",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone",
+      "company": "Company",
+      "products": "Products you want to see",
+      "demoType": "Demo Type",
+      "demoTypes": {
+        "onsite": "At your location",
+        "showroom": "In our showroom",
+        "online": "Online presentation"
+      },
+      "preferredDate": "Preferred Date",
+      "preferredTime": "Preferred Time",
+      "message": "Additional notes",
+      "submit": "Book Demo",
+      "success": "Thank you! Your demo request has been received. We'll contact you to confirm the schedule.",
+      "error": "An error occurred. Please try again."
+    }
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "viewDetails": "View Details",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "required": "Required field",
+    "optional": "Optional",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "all": "All"
+  }
+}

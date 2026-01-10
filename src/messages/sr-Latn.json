@@ -1,0 +1,429 @@
+{
+  "metadata": {
+    "title": "SOUTH Serbia | Geodetska i mjerna oprema",
+    "description": "Ovlašćeni distributer SOUTH geodetske opreme u Srbiji. GNSS prijemnici, totalne stanice, nivelmani, dronovi, LiDAR i rješenja za monitoring."
+  },
+  "nav": {
+    "products": "Proizvodi",
+    "solutions": "Rješenja",
+    "industries": "Industrije",
+    "downloads": "Preuzimanja",
+    "support": "Podrška",
+    "news": "Novosti",
+    "about": "O nama",
+    "contact": "Kontakt",
+    "requestQuote": "Zatražite ponudu",
+    "bookDemo": "Zakažite demo"
+  },
+  "hero": {
+    "title": "Preciznost koja pokreće vaš uspjeh",
+    "subtitle": "Profesionalna geodetska oprema vrhunske tačnosti sa lokalnom podrškom, obukom i servisom u Srbiji.",
+    "cta": {
+      "quote": "Zatražite ponudu",
+      "demo": "Zakažite demo"
+    },
+    "trust": {
+      "gnss": "GNSS/RTK",
+      "totalStations": "Totalne stanice",
+      "drones": "Dronovi",
+      "lidar": "LiDAR",
+      "monitoring": "Monitoring",
+      "marine": "Marin"
+    }
+  },
+  "categories": {
+    "title": "Naša ponuda",
+    "subtitle": "Kompletna rješenja za geodeziju i kartiranje",
+    "gnss": {
+      "title": "GNSS/RTK prijemnici",
+      "description": "Visokoprecizni GNSS prijemnici za centimetarsku tačnost u realnom vremenu"
+    },
+    "totalStations": {
+      "title": "Totalne stanice",
+      "description": "Robotizovane i manuelne totalne stanice za profesionalna mjerenja"
+    },
+    "levels": {
+      "title": "Nivelmani",
+      "description": "Digitalni i optički nivelmani za precizno nivelisanje"
+    },
+    "drones": {
+      "title": "Dronovi i UAV",
+      "description": "Profesionalni dronovi za fotogrametriju i kartiranje iz vazduha"
+    },
+    "lidar": {
+      "title": "LiDAR skeneri",
+      "description": "Terestrički i mobilni LiDAR sistemi za 3D skeniranje"
+    },
+    "marine": {
+      "title": "Marin oprema",
+      "description": "Hidrološka i batimetrijska rješenja za istraživanje vodenih površina"
+    },
+    "monitoring": {
+      "title": "Monitoring sistemi",
+      "description": "Kontinuirano praćenje deformacija i pomjeranja konstrukcija"
+    },
+    "software": {
+      "title": "GIS softver",
+      "description": "Profesionalni softverski paketi za obradu geodetskih podataka"
+    }
+  },
+  "whySouth": {
+    "title": "Zašto SOUTH Serbia?",
+    "subtitle": "Više od prodaje opreme - vaš partner u uspjehu",
+    "items": {
+      "localSupport": {
+        "title": "Lokalna podrška",
+        "description": "Tim stručnjaka u Srbiji dostupan za tehničku pomoć i savjetovanje"
+      },
+      "training": {
+        "title": "Obuka i certifikacija",
+        "description": "Profesionalni treninzi za maksimalno iskorištenje vaše opreme"
+      },
+      "fastDelivery": {
+        "title": "Brza isporuka",
+        "description": "Oprema na lageru spremna za hitne isporuke širom Srbije"
+      },
+      "warranty": {
+        "title": "Garancija i servis",
+        "description": "Ovlašćeni servisni centar sa originalnim rezervnim dijelovima"
+      },
+      "expertise": {
+        "title": "Stručnost",
+        "description": "Dekade iskustva u geodeziji i geoinformatici"
+      },
+      "partnership": {
+        "title": "Partnerstvo",
+        "description": "Dugoročna podrška i savjetovanje za vaše projekte"
+      }
+    }
+  },
+  "featuredProducts": {
+    "title": "Istaknuti proizvodi",
+    "subtitle": "Najpopularniji modeli iz naše ponude",
+    "viewAll": "Pogledajte sve proizvode",
+    "requestQuote": "Zatražite ponudu"
+  },
+  "industries": {
+    "title": "Industrije koje opslužujemo",
+    "subtitle": "Rješenja prilagođena vašim potrebama",
+    "construction": {
+      "title": "Građevinarstvo",
+      "description": "Precizna iskolčenja, praćenje gradnje i kontrola kvaliteta"
+    },
+    "infrastructure": {
+      "title": "Infrastruktura",
+      "description": "Projektovanje i nadzor puteva, mostova i tunela"
+    },
+    "mining": {
+      "title": "Rudarstvo",
+      "description": "Volumetrija, praćenje iskopa i sigurnosni monitoring"
+    },
+    "hydro": {
+      "title": "Hidrografija",
+      "description": "Batimetrija, mapiranje dna i hidrološka istraživanja"
+    },
+    "utilities": {
+      "title": "Komunalne djelatnosti",
+      "description": "Kartiranje podzemnih instalacija i asset management"
+    },
+    "agriculture": {
+      "title": "Precizna poljoprivreda",
+      "description": "Navođenje mašina i mapiranje prinosa"
+    }
+  },
+  "downloadCta": {
+    "title": "Preuzmite katalog proizvoda 2026",
+    "subtitle": "Kompletan pregled naše ponude sa tehničkim specifikacijama",
+    "cta": "Preuzmite PDF",
+    "emailPlaceholder": "Vaša email adresa",
+    "orDownload": "ili preuzmite direktno bez registracije"
+  },
+  "testimonials": {
+    "title": "Šta kažu naši klijenti",
+    "subtitle": "Više od 500 zadovoljnih korisnika u Srbiji"
+  },
+  "faq": {
+    "title": "Često postavljana pitanja",
+    "subtitle": "Odgovori na najčešća pitanja",
+    "items": {
+      "warranty": {
+        "question": "Kolika je garancija na opremu?",
+        "answer": "Sva SOUTH oprema dolazi sa standardnom garancijom od 2 godine. Za pojedine modele dostupno je produženje garancije."
+      },
+      "delivery": {
+        "question": "Koliko traje isporuka?",
+        "answer": "Oprema na lageru isporučuje se u roku od 1-3 radna dana. Za posebne narudžbe rok je 2-4 sedmice."
+      },
+      "training": {
+        "question": "Da li nudite obuku za korištenje opreme?",
+        "answer": "Da, nudimo besplatnu osnovnu obuku pri kupovini, kao i napredne treninge i certifikaciju."
+      },
+      "service": {
+        "question": "Gdje mogu servisirati opremu?",
+        "answer": "Imamo ovlašćeni servisni centar u Beogradu sa originalnim rezervnim dijelovima i certificiranim tehničarima."
+      },
+      "payment": {
+        "question": "Koje su mogućnosti plaćanja?",
+        "answer": "Nudimo plaćanje gotovinom, karticama, virmanom, kao i lizing opcije za pravna lica."
+      },
+      "rental": {
+        "question": "Da li je moguć iznajmljivanje opreme?",
+        "answer": "Da, nudimo kratkoročni i dugoročni najam opreme za projekte svih veličina."
+      }
+    }
+  },
+  "finalCta": {
+    "title": "Spremni za sljedeći korak?",
+    "subtitle": "Kontaktirajte nas za besplatnu konsultaciju i ponudu prilagođenu vašim potrebama",
+    "quote": "Zatražite ponudu",
+    "demo": "Zakažite demo",
+    "call": "Pozovite nas"
+  },
+  "footer": {
+    "description": "Ovlašćeni distributer SOUTH geodetske i mjerne opreme u Srbiji. Prodaja, servis, obuka i podrška.",
+    "products": "Proizvodi",
+    "company": "Kompanija",
+    "support": "Podrška",
+    "contact": "Kontakt",
+    "links": {
+      "gnss": "GNSS/RTK prijemnici",
+      "totalStations": "Totalne stanice",
+      "levels": "Nivelmani",
+      "drones": "Dronovi",
+      "lidar": "LiDAR skeneri",
+      "about": "O nama",
+      "news": "Novosti",
+      "careers": "Karijera",
+      "partners": "Partneri",
+      "downloads": "Preuzimanja",
+      "faq": "Česta pitanja",
+      "warranty": "Garancija",
+      "service": "Servis"
+    },
+    "copyright": "© {year} SOUTH Serbia. Sva prava zadržana.",
+    "privacy": "Privatnost",
+    "terms": "Uslovi korištenja"
+  },
+  "products": {
+    "title": "Proizvodi",
+    "subtitle": "Kompletna ponuda geodetske i mjerne opreme",
+    "searchPlaceholder": "Pretražite proizvode...",
+    "filterByCategory": "Filtrirajte po kategoriji",
+    "allCategories": "Sve kategorije",
+    "noProducts": "Nema proizvoda za prikaz",
+    "specs": "Specifikacije",
+    "highlights": "Karakteristike",
+    "downloads": "Preuzimanja",
+    "relatedProducts": "Srodni proizvodi",
+    "requestQuote": "Zatražite ponudu za ovaj proizvod"
+  },
+  "solutions": {
+    "title": "Rješenja",
+    "subtitle": "Kompletna rješenja za vaše profesionalne potrebe",
+    "surveying": {
+      "title": "Geodetska mjerenja",
+      "description": "Kompletna rješenja za terenska mjerenja i iskolčenja sa GNSS i totalnim stanicama"
+    },
+    "mapping": {
+      "title": "Kartiranje i GIS",
+      "description": "Prikupljanje prostornih podataka i integracija sa GIS sistemima"
+    },
+    "construction": {
+      "title": "Građevinska geodezija",
+      "description": "Iskolčenje, praćenje gradnje i kontrola geometrije konstrukcija"
+    },
+    "monitoring": {
+      "title": "Strukturni monitoring",
+      "description": "Kontinuirano praćenje deformacija mostova, brana i zgrada"
+    },
+    "uav": {
+      "title": "Dronsko kartiranje",
+      "description": "Fotogrametrija, LiDAR skeniranje i termalna analiza iz vazduha"
+    },
+    "marine": {
+      "title": "Hidrološka istraživanja",
+      "description": "Batimetrija, kartiranje dna i inspekcija podvodnih objekata"
+    }
+  },
+  "downloads": {
+    "title": "Centar za preuzimanja",
+    "subtitle": "Brošure, katalozi, priručnici, firmware i softver",
+    "filterByType": "Filtrirajte po tipu",
+    "allTypes": "Svi tipovi",
+    "types": {
+      "brochure": "Brošura",
+      "catalogue": "Katalog",
+      "manual": "Priručnik",
+      "firmware": "Firmware",
+      "software": "Softver"
+    },
+    "download": "Preuzmi",
+    "version": "Verzija",
+    "date": "Datum",
+    "size": "Veličina",
+    "language": "Jezik"
+  },
+  "support": {
+    "title": "Podrška",
+    "subtitle": "Sve što vam treba za uspješno korištenje SOUTH opreme",
+    "knowledgeBase": {
+      "title": "Baza znanja",
+      "gettingStarted": {
+        "title": "Početak rada",
+        "description": "Vodiči za brzi početak korištenja vaše nove opreme"
+      },
+      "tutorials": {
+        "title": "Video tutorijali",
+        "description": "Korak-po-korak video uputstva za napredne funkcije"
+      },
+      "troubleshooting": {
+        "title": "Rješavanje problema",
+        "description": "Odgovori na najčešće tehničke probleme i njihova rješenja"
+      }
+    },
+    "warranty": {
+      "title": "Garancija",
+      "description": "Informacije o garancijskim uslovima i procedurama"
+    },
+    "service": {
+      "title": "Servis i kalibracija",
+      "description": "Zakažite servis ili kalibraciju vaše opreme",
+      "cta": "Zakaži servis"
+    },
+    "contact": {
+      "title": "Kontaktirajte podršku",
+      "description": "Naš tim je dostupan za sva vaša pitanja",
+      "phone": "Telefon",
+      "email": "Email",
+      "hours": "Radno vrijeme"
+    }
+  },
+  "news": {
+    "title": "Novosti",
+    "subtitle": "Najnovije vijesti iz SOUTH Serbia",
+    "readMore": "Pročitajte više",
+    "backToNews": "Nazad na novosti",
+    "published": "Objavljeno",
+    "category": "Kategorija"
+  },
+  "about": {
+    "title": "O nama",
+    "subtitle": "SOUTH Serbia - Vaš partner u geodeziji",
+    "intro": "SOUTH Serbia je ovlašćeni distributer SOUTH geodetske i mjerne opreme za teritoriju Srbije. Sa višegodišnjim iskustvom u geodeziji i geoinformatici, pružamo kompletna rješenja za profesionalce.",
+    "mission": {
+      "title": "Naša misija",
+      "description": "Omogućiti geodetskim i građevinskim profesionalcima pristup vrhunskoj tehnologiji uz lokalnu podršku i ekspertizu."
+    },
+    "global": {
+      "title": "O SOUTH globalnoj kompaniji",
+      "description": "SOUTH Surveying & Mapping Technology je vodeći kineski proizvođač geodetske opreme osnovan 1989. godine. Sa preko 30 godina iskustva, SOUTH proizvodi se koriste u više od 100 zemalja širom svijeta."
+    },
+    "values": {
+      "title": "Naše vrijednosti",
+      "quality": {
+        "title": "Kvalitet",
+        "description": "Nudimo samo provjerenu opremu vrhunske kvalitete"
+      },
+      "support": {
+        "title": "Podrška",
+        "description": "Lokalni tim dostupan za sve vaše potrebe"
+      },
+      "innovation": {
+        "title": "Inovacija",
+        "description": "Pratimo najnovije tehnologije u geodeziji"
+      }
+    }
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Javite nam se - tu smo za vas",
+    "info": {
+      "title": "Kontakt informacije",
+      "address": "Adresa",
+      "phone": "Telefon",
+      "email": "Email",
+      "hours": "Radno vrijeme",
+      "hoursValue": "Pon - Pet: 09:00 - 17:00"
+    },
+    "form": {
+      "title": "Pošaljite poruku",
+      "name": "Ime i prezime",
+      "email": "Email adresa",
+      "phone": "Telefon (opciono)",
+      "company": "Kompanija (opciono)",
+      "subject": "Predmet",
+      "message": "Poruka",
+      "submit": "Pošaljite",
+      "success": "Hvala! Vaša poruka je poslata.",
+      "error": "Došlo je do greške. Pokušajte ponovo."
+    },
+    "dealer": {
+      "title": "Postanite partner",
+      "description": "Zainteresovani ste za distribuciju SOUTH opreme? Kontaktirajte nas za više informacija o partnerskim programima."
+    }
+  },
+  "requestQuote": {
+    "title": "Zatražite ponudu",
+    "subtitle": "Ispunite formular i javićemo vam se u najkraćem roku",
+    "form": {
+      "name": "Ime i prezime",
+      "email": "Email adresa",
+      "phone": "Telefon",
+      "company": "Kompanija",
+      "products": "Proizvodi koje razmatrate",
+      "productsPlaceholder": "Npr. GNSS prijemnik, totalna stanica...",
+      "quantity": "Okvirna količina",
+      "timeline": "Planirani rok nabavke",
+      "timelineOptions": {
+        "immediate": "Hitno (do 2 sedmice)",
+        "month": "U narednih mjesec dana",
+        "quarter": "U naredna 3 mjeseca",
+        "later": "Kasnije / istražujem opcije"
+      },
+      "message": "Dodatne napomene",
+      "submit": "Pošaljite zahtjev",
+      "success": "Hvala! Vaš zahtjev za ponudu je primljen. Javićemo vam se uskoro.",
+      "error": "Došlo je do greške. Pokušajte ponovo."
+    }
+  },
+  "bookDemo": {
+    "title": "Zakažite demonstraciju",
+    "subtitle": "Dogovorite besplatnu demonstraciju opreme uživo ili online",
+    "form": {
+      "name": "Ime i prezime",
+      "email": "Email adresa",
+      "phone": "Telefon",
+      "company": "Kompanija",
+      "products": "Proizvodi koje želite vidjeti",
+      "demoType": "Tip demonstracije",
+      "demoTypes": {
+        "onsite": "Na vašoj lokaciji",
+        "showroom": "U našem showroom-u",
+        "online": "Online prezentacija"
+      },
+      "preferredDate": "Željeni datum",
+      "preferredTime": "Željeno vrijeme",
+      "message": "Dodatne napomene",
+      "submit": "Zakažite demo",
+      "success": "Hvala! Vaš zahtjev za demo je primljen. Javićemo vam se za potvrdu termina.",
+      "error": "Došlo je do greške. Pokušajte ponovo."
+    }
+  },
+  "common": {
+    "learnMore": "Saznajte više",
+    "viewDetails": "Pogledajte detalje",
+    "loading": "Učitavanje...",
+    "error": "Došlo je do greške",
+    "required": "Obavezno polje",
+    "optional": "Opciono",
+    "submit": "Pošalji",
+    "cancel": "Odustani",
+    "back": "Nazad",
+    "next": "Dalje",
+    "close": "Zatvori",
+    "search": "Pretraži",
+    "filter": "Filtriraj",
+    "sort": "Sortiraj",
+    "all": "Sve"
+  }
+}

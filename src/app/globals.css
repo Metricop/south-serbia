@@ -1,26 +1,516 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================
+   SOUTH Serbia Design System
+   Liquid Glass on Dark + Warm Orange Accents
+   ============================================ */
 
 @theme inline {
+  /* Core colors */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-inter);
   --font-mono: var(--font-geist-mono);
+
+  /* shadcn mappings */
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  /* Radius system - pill-based */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+  --radius-4xl: 2.5rem;
+  --radius-full: 9999px;
+
+  /* Glass effect variables */
+  --glass-blur: 20px;
+  --glass-bg: var(--glass-background);
+  --glass-border: var(--glass-border-color);
+  --glass-highlight: var(--glass-highlight-color);
+
+  /* Glow variables */
+  --glow-primary: var(--glow-orange);
+  --glow-secondary: var(--glow-red);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ============================================
+   Dark Mode (Default) - SOUTH Brand
+   ============================================ */
+:root {
+  --radius: 1rem;
+
+  /* Core palette - Dark charcoal base */
+  --background: #0F0F12;
+  --background-2: #1E1C1D;
+  --foreground: #EAE2DE;
+
+  /* Card surfaces - translucent glass */
+  --card: rgba(255, 255, 255, 0.06);
+  --card-foreground: #EAE2DE;
+
+  /* Popover */
+  --popover: rgba(30, 28, 29, 0.95);
+  --popover-foreground: #EAE2DE;
+
+  /* Primary - Warm Orange (SOUTH accent) */
+  --primary: #D4754B;
+  --primary-foreground: #0F0F12;
+
+  /* Secondary - Glass style */
+  --secondary: rgba(255, 255, 255, 0.08);
+  --secondary-foreground: #EAE2DE;
+
+  /* Muted - Warm gray with good contrast */
+  --muted: rgba(255, 255, 255, 0.06);
+  --muted-foreground: rgba(234, 226, 222, 0.72);
+
+  /* Accent - Secondary orange */
+  --accent: #DA8F65;
+  --accent-foreground: #0F0F12;
+
+  /* Destructive - SOUTH Red */
+  --destructive: #E5484D;
+
+  /* Borders and inputs - subtle white */
+  --border: rgba(255, 255, 255, 0.12);
+  --input: rgba(255, 255, 255, 0.08);
+  --ring: #D4754B;
+
+  /* Charts - warm palette */
+  --chart-1: #D4754B;
+  --chart-2: #DA8F65;
+  --chart-3: #E5484D;
+  --chart-4: #EAE2DE;
+  --chart-5: rgba(234, 226, 222, 0.5);
+
+  /* Sidebar */
+  --sidebar: #1E1C1D;
+  --sidebar-foreground: #EAE2DE;
+  --sidebar-primary: #D4754B;
+  --sidebar-primary-foreground: #0F0F12;
+  --sidebar-accent: rgba(212, 117, 75, 0.15);
+  --sidebar-accent-foreground: #EAE2DE;
+  --sidebar-border: rgba(255, 255, 255, 0.12);
+  --sidebar-ring: #D4754B;
+
+  /* Glass effect */
+  --glass-background: rgba(255, 255, 255, 0.06);
+  --glass-border-color: rgba(255, 255, 255, 0.12);
+  --glass-highlight-color: rgba(255, 255, 255, 0.08);
+
+  /* Glow colors */
+  --glow-orange: rgba(212, 117, 75, 0.4);
+  --glow-red: rgba(229, 72, 77, 0.15);
+}
+
+/* ============================================
+   Light Mode - Professional variant
+   ============================================ */
+.light {
+  --background: #FAF9F8;
+  --background-2: #FFFFFF;
+  --foreground: #1E1C1D;
+
+  --card: rgba(255, 255, 255, 0.8);
+  --card-foreground: #1E1C1D;
+
+  --popover: rgba(255, 255, 255, 0.95);
+  --popover-foreground: #1E1C1D;
+
+  --primary: #C4663D;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: rgba(30, 28, 29, 0.06);
+  --secondary-foreground: #1E1C1D;
+
+  --muted: rgba(30, 28, 29, 0.04);
+  --muted-foreground: rgba(30, 28, 29, 0.64);
+
+  --accent: #D4754B;
+  --accent-foreground: #FFFFFF;
+
+  --destructive: #DC3D43;
+
+  --border: rgba(30, 28, 29, 0.12);
+  --input: rgba(30, 28, 29, 0.06);
+  --ring: #C4663D;
+
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #1E1C1D;
+  --sidebar-primary: #C4663D;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: rgba(196, 102, 61, 0.1);
+  --sidebar-accent-foreground: #1E1C1D;
+  --sidebar-border: rgba(30, 28, 29, 0.12);
+  --sidebar-ring: #C4663D;
+
+  --glass-background: rgba(255, 255, 255, 0.7);
+  --glass-border-color: rgba(30, 28, 29, 0.1);
+  --glass-highlight-color: rgba(255, 255, 255, 0.9);
+
+  --glow-orange: rgba(212, 117, 75, 0.15);
+  --glow-red: rgba(229, 72, 77, 0.05);
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  .light {
+    color-scheme: light;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Better focus states */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  /* Selection color */
+  ::selection {
+    background: rgba(212, 117, 75, 0.3);
+    color: var(--foreground);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ============================================
+   Component Styles
+   ============================================ */
+@layer components {
+  /* Glass Card - Liquid glass effect */
+  .glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-xl);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .glass-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      var(--glass-highlight) 0%,
+      transparent 40%
+    );
+    pointer-events: none;
+    border-radius: inherit;
+  }
+
+  /* Glass card with hover effect */
+  .glass-card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .glass-card-hover:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.18);
+    transform: translateY(-2px);
+  }
+
+  .light .glass-card-hover:hover {
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  }
+
+  /* Glow Backdrop - Orange gradient background */
+  .glow-backdrop {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+  }
+
+  .glow-backdrop::before {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140%;
+    height: 80%;
+    background: radial-gradient(
+      ellipse at center,
+      var(--glow-orange) 0%,
+      transparent 70%
+    );
+    filter: blur(80px);
+  }
+
+  .glow-backdrop::after {
+    content: '';
+    position: absolute;
+    bottom: -20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 50%;
+    background: radial-gradient(
+      ellipse at center,
+      var(--glow-red) 0%,
+      transparent 60%
+    );
+    filter: blur(60px);
+  }
+
+  /* Section container */
+  .section-container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Pill Button - Primary */
+  .btn-pill {
+    @apply inline-flex items-center justify-center gap-2;
+    @apply px-6 py-3 rounded-full;
+    @apply font-medium text-sm;
+    @apply transition-all duration-200;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+  }
+
+  .btn-pill-primary {
+    background: linear-gradient(135deg, #D4754B 0%, #DA8F65 100%);
+    color: #0F0F12;
+    box-shadow: 0 4px 16px rgba(212, 117, 75, 0.3);
+  }
+
+  .btn-pill-primary:hover {
+    background: linear-gradient(135deg, #DA8F65 0%, #D4754B 100%);
+    box-shadow: 0 6px 24px rgba(212, 117, 75, 0.4);
+    transform: translateY(-1px);
+  }
+
+  .btn-pill-primary:active {
+    transform: translateY(0);
+  }
+
+  /* Pill Button - Secondary/Ghost */
+  .btn-pill-secondary {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    color: var(--foreground);
+  }
+
+  .btn-pill-secondary:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .light .btn-pill-secondary {
+    background: rgba(30, 28, 29, 0.06);
+    border-color: rgba(30, 28, 29, 0.12);
+  }
+
+  .light .btn-pill-secondary:hover {
+    background: rgba(30, 28, 29, 0.1);
+  }
+
+  /* Icon Chip */
+  .icon-chip {
+    @apply inline-flex items-center justify-center;
+    @apply p-3 rounded-2xl;
+    background: rgba(212, 117, 75, 0.15);
+    color: #D4754B;
+    transition: all 0.2s ease;
+  }
+
+  .icon-chip:hover {
+    background: rgba(212, 117, 75, 0.25);
+  }
+
+  .light .icon-chip {
+    background: rgba(196, 102, 61, 0.1);
+    color: #C4663D;
+  }
+
+  /* Search Pill */
+  .search-pill {
+    @apply relative flex items-center;
+    @apply rounded-full;
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+  }
+
+  .search-pill input {
+    @apply w-full bg-transparent py-3 pl-11 pr-4;
+    @apply text-sm placeholder:text-muted-foreground;
+    @apply focus:outline-none;
+  }
+
+  .search-pill .search-icon {
+    @apply absolute left-4 text-muted-foreground;
+  }
+
+  /* Segmented Control */
+  .segmented-control {
+    @apply inline-flex p-1 rounded-full;
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+  }
+
+  .segmented-control button {
+    @apply px-4 py-2 rounded-full text-sm font-medium;
+    @apply transition-all duration-200;
+    color: var(--muted-foreground);
+  }
+
+  .segmented-control button[data-active="true"],
+  .segmented-control button:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--foreground);
+  }
+
+  .segmented-control button[data-active="true"] {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+
+  /* Badge/Chip */
+  .badge-pill {
+    @apply inline-flex items-center;
+    @apply px-3 py-1 rounded-full;
+    @apply text-xs font-medium;
+    background: rgba(212, 117, 75, 0.15);
+    color: #D4754B;
+  }
+
+  .light .badge-pill {
+    background: rgba(196, 102, 61, 0.1);
+    color: #C4663D;
+  }
+
+  /* Nav pill */
+  .nav-pill {
+    @apply px-4 py-2 rounded-full text-sm font-medium;
+    @apply transition-all duration-200;
+    color: var(--muted-foreground);
+  }
+
+  .nav-pill:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--foreground);
+  }
+
+  .nav-pill[data-active="true"] {
+    background: rgba(212, 117, 75, 0.15);
+    color: #D4754B;
+  }
+
+  .light .nav-pill:hover {
+    background: rgba(30, 28, 29, 0.06);
+  }
+
+  .light .nav-pill[data-active="true"] {
+    background: rgba(196, 102, 61, 0.1);
+    color: #C4663D;
+  }
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+@layer utilities {
+  /* Text gradient - warm orange */
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #D4754B 0%, #DA8F65 50%, #EAE2DE 100%);
+  }
+
+  .text-gradient-warm {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #D4754B 0%, #DA8F65 100%);
+  }
+
+  /* Glow effects */
+  .glow-orange {
+    box-shadow: 0 0 40px rgba(212, 117, 75, 0.3);
+  }
+
+  .glow-orange-sm {
+    box-shadow: 0 0 20px rgba(212, 117, 75, 0.2);
+  }
+
+  /* Hide scrollbar */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Background blur variants */
+  .blur-glass {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+
+  .blur-glass-sm {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .blur-glass-lg {
+    backdrop-filter: blur(28px);
+    -webkit-backdrop-filter: blur(28px);
+  }
 }

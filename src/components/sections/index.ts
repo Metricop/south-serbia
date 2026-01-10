@@ -1,0 +1,9 @@
+export { Hero } from './hero';
+export { CategoriesGrid } from './categories-grid';
+export { WhySouth } from './why-south';
+export { FeaturedProducts } from './featured-products';
+export { Industries } from './industries';
+export { DownloadCTA } from './download-cta';
+export { Testimonials } from './testimonials';
+export { FAQ } from './faq';
+export { FinalCTA } from './final-cta';
