@@ -58,10 +58,10 @@ export function Hero() {
                 return (
                   <div
                     key={item.key}
-                    className="flex flex-col items-center gap-2 text-[#6B6662] hover:text-[#D4754B] transition-colors group"
+                    className="flex flex-col items-center gap-2 text-muted-foreground hover:text-[#D4754B] transition-colors group"
                   >
-                    <div className="p-3 rounded-full bg-[rgba(255,255,255,0.06)] backdrop-blur-sm border border-[rgba(255,255,255,0.08)] group-hover:bg-[rgba(212,117,75,0.1)] group-hover:border-[rgba(212,117,75,0.3)] transition-all duration-200">
-                      <Icon className="h-5 w-5" />
+                    <div className="p-4 rounded-full bg-[rgba(255,255,255,0.06)] backdrop-blur-sm border border-[rgba(255,255,255,0.08)] group-hover:bg-[rgba(212,117,75,0.1)] group-hover:border-[rgba(212,117,75,0.3)] transition-all duration-200">
+                      <Icon className="h-7 w-7" />
                     </div>
                     <span className="text-xs font-medium">{t(`trust.${item.key}`)}</span>
                   </div>

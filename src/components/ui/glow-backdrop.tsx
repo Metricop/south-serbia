@@ -6,49 +6,13 @@ import { cn } from '@/lib/utils';
 interface GlowBackdropProps {
   className?: string;
   variant?: 'default' | 'subtle' | 'intense';
-  showEquipment?: boolean;
+  showBackground?: boolean;
 }
-
-// Using Unsplash images for survey/construction equipment - reliable CDN
-const equipmentImages = [
-  {
-    // Drone/UAV image
-    src: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=600&q=80',
-    alt: 'Survey Drone',
-    className: 'top-[5%] left-[2%] w-64 h-44 md:w-96 md:h-64',
-    blur: 'blur-md',
-    opacity: 0.15,
-  },
-  {
-    // Construction/Survey scene
-    src: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
-    alt: 'Construction Survey',
-    className: 'top-[35%] right-[0%] w-56 h-72 md:w-80 md:h-96',
-    blur: 'blur-lg',
-    opacity: 0.1,
-  },
-  {
-    // Technology/Equipment
-    src: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80',
-    alt: 'Survey Technology',
-    className: 'bottom-[5%] left-[5%] w-72 h-48 md:w-[28rem] md:h-72',
-    blur: 'blur-md',
-    opacity: 0.12,
-  },
-  {
-    // Aerial/Mapping view
-    src: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=600&q=80',
-    alt: 'Aerial Mapping',
-    className: 'bottom-[15%] right-[5%] w-48 h-48 md:w-72 md:h-72',
-    blur: 'blur-lg',
-    opacity: 0.08,
-  },
-];
 
 export function GlowBackdrop({
   className,
   variant = 'default',
-  showEquipment = true
+  showBackground = true
 }: GlowBackdropProps) {
   return (
     <div
@@ -58,34 +22,25 @@ export function GlowBackdrop({
       )}
       aria-hidden="true"
     >
-      {/* Equipment imagery - real photos with blur */}
-      {showEquipment && (
-        <>
-          {equipmentImages.map((img, index) => (
-            <div
-              key={index}
-              className={cn('absolute', img.className, img.blur)}
-              style={{ opacity: img.opacity }}
-            >
-              <Image
-                src={img.src}
-                alt={img.alt}
-                fill
-                className="object-cover grayscale"
-                sizes="(max-width: 768px) 300px, 500px"
-                unoptimized
-              />
-              {/* Orange tint overlay */}
-              <div
-                className="absolute inset-0"
-                style={{
-                  background: 'linear-gradient(135deg, rgba(212, 117, 75, 0.3) 0%, rgba(30, 28, 29, 0.5) 100%)',
-                  mixBlendMode: 'overlay'
-                }}
-              />
-            </div>
-          ))}
-        </>
+      {/* Main background image - southserbia.webp with minimal blur */}
+      {showBackground && (
+        <div className="absolute inset-0">
+          <Image
+            src="/images/southserbia.webp"
+            alt=""
+            fill
+            className="object-cover opacity-25"
+            sizes="100vw"
+            priority
+          />
+          {/* Dark overlay for better text contrast */}
+          <div
+            className="absolute inset-0"
+            style={{
+              background: 'linear-gradient(180deg, rgba(15, 15, 18, 0.7) 0%, rgba(15, 15, 18, 0.85) 50%, rgba(15, 15, 18, 0.95) 100%)',
+            }}
+          />
+        </div>
       )}
 
       {/* Primary orange glow at bottom */}

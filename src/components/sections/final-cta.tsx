@@ -51,7 +51,7 @@ export function FinalCTA() {
               className="w-full sm:w-auto text-white hover:bg-white/10"
             >
               <a href="tel:+381111234567">
-                <Phone className="mr-2 h-4 w-4" />
+                <Phone className="mr-2 h-5 w-5" />
                 {t('call')}
               </a>
             </Button>

@@ -52,19 +52,19 @@ export function Testimonials() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
           {testimonials.map((testimonial, index) => (
             <GlassCard key={index} className="flex flex-col">
-              <Quote className="h-8 w-8 text-[rgba(212,117,75,0.3)] mb-4" />
-              <p className="text-sm text-[#A39E9A] flex-1 mb-6">
+              <Quote className="h-10 w-10 text-[rgba(212,117,75,0.3)] mb-4" />
+              <p className="text-sm text-muted-foreground flex-1 mb-6">
                 &quot;{testimonial.quote}&quot;
               </p>
               <div className="flex items-center gap-3">
-                <div className="h-10 w-10 rounded-full bg-[rgba(212,117,75,0.1)] border border-[rgba(212,117,75,0.2)] flex items-center justify-center">
-                  <span className="text-sm font-semibold text-[#D4754B]">
+                <div className="h-12 w-12 rounded-full bg-[rgba(212,117,75,0.1)] border border-[rgba(212,117,75,0.2)] flex items-center justify-center">
+                  <span className="text-base font-semibold text-[#D4754B]">
                     {testimonial.author.charAt(0)}
                   </span>
                 </div>
                 <div>
-                  <p className="font-medium text-sm text-[#EAE2DE]">{testimonial.author}</p>
-                  <p className="text-xs text-[#6B6662]">
+                  <p className="font-medium text-sm text-foreground">{testimonial.author}</p>
+                  <p className="text-xs text-muted-foreground">
                     {testimonial.role}, {testimonial.company}
                   </p>
                 </div>
@@ -79,9 +79,9 @@ export function Testimonials() {
             {clientLogos.map((logo, index) => (
               <div
                 key={index}
-                className="h-12 px-6 flex items-center justify-center text-[#4A4744] border border-[rgba(255,255,255,0.06)] rounded-full bg-[rgba(255,255,255,0.03)] hover:border-[rgba(212,117,75,0.2)] hover:text-[#6B6662] transition-all duration-200"
+                className="h-12 px-6 flex items-center justify-center text-muted-foreground border border-[rgba(255,255,255,0.06)] rounded-full bg-[rgba(255,255,255,0.03)] hover:border-[rgba(212,117,75,0.2)] hover:text-foreground transition-all duration-200"
               >
-                <Building2 className="h-5 w-5 mr-2" />
+                <Building2 className="h-6 w-6 mr-2" />
                 <span className="text-sm">{logo}</span>
               </div>
             ))}

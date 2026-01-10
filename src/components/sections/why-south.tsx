@@ -37,13 +37,13 @@ export function WhySouth() {
             const Icon = item.icon;
             return (
               <GlassCard key={item.key} className="text-center">
-                <div className="inline-flex p-4 rounded-full bg-[rgba(212,117,75,0.1)] border border-[rgba(212,117,75,0.2)] text-[#D4754B] mb-4">
-                  <Icon className="h-8 w-8" />
+                <div className="inline-flex p-5 rounded-full bg-[rgba(212,117,75,0.1)] border border-[rgba(212,117,75,0.2)] text-[#D4754B] mb-4">
+                  <Icon className="h-10 w-10" />
                 </div>
-                <h3 className="text-lg font-semibold mb-2 text-[#EAE2DE]">
+                <h3 className="text-lg font-semibold mb-2 text-foreground">
                   {t(`items.${item.key}.title`)}
                 </h3>
-                <p className="text-sm text-[#6B6662]">
+                <p className="text-sm text-muted-foreground">
                   {t(`items.${item.key}.description`)}
                 </p>
               </GlassCard>

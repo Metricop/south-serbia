@@ -48,11 +48,11 @@ export function ProductCard({
           {product.category}
         </Badge>
         <Link href={`/products/${product.slug}`}>
-          <h3 className="font-semibold text-lg text-[#EAE2DE] hover:text-[#D4754B] transition-colors">
+          <h3 className="font-semibold text-lg text-foreground hover:text-[#D4754B] transition-colors">
             {product.name}
           </h3>
         </Link>
-        <p className="mt-2 text-sm text-[#6B6662] line-clamp-2 flex-1">
+        <p className="mt-2 text-sm text-muted-foreground line-clamp-2 flex-1">
           {product.shortDescription}
         </p>
         <div className="mt-4 flex gap-2">

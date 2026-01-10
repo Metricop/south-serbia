@@ -22,14 +22,14 @@ export function IndustryCard({
     <Link href={href} className={cn('block group', className)}>
       <GlassCard hover className="h-full">
         <div className="flex items-start gap-4">
-          <div className="shrink-0 p-3 rounded-full bg-[rgba(212,117,75,0.1)] border border-[rgba(212,117,75,0.2)] text-[#D4754B]">
-            <Icon className="h-6 w-6" />
+          <div className="shrink-0 p-4 rounded-full bg-[rgba(212,117,75,0.1)] border border-[rgba(212,117,75,0.2)] text-[#D4754B]">
+            <Icon className="h-8 w-8" />
           </div>
           <div className="flex-1 min-w-0">
-            <h3 className="font-semibold text-lg text-[#EAE2DE] group-hover:text-[#D4754B] transition-colors">
+            <h3 className="font-semibold text-lg text-foreground group-hover:text-[#D4754B] transition-colors">
               {title}
             </h3>
-            <p className="mt-1 text-sm text-[#6B6662] line-clamp-2">
+            <p className="mt-1 text-sm text-muted-foreground line-clamp-2">
               {description}
             </p>
             <div className="mt-3 flex items-center text-sm text-[#D4754B] opacity-0 group-hover:opacity-100 transition-opacity">
