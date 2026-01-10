@@ -3,7 +3,9 @@ import {
   Hero,
   CategoriesGrid,
   WhySouth,
+  ScrollStory,
   FeaturedProducts,
+  ProductShowcase,
   Industries,
   DownloadCTA,
   Testimonials,
@@ -24,7 +26,9 @@ export default async function HomePage({ params }: Props) {
       <Hero />
       <CategoriesGrid />
       <WhySouth />
+      <ScrollStory />
       <FeaturedProducts />
+      <ProductShowcase />
       <Industries />
       <DownloadCTA />
       <Testimonials />
