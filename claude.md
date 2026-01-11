@@ -11,6 +11,7 @@ Marketing website for SOUTH Serbia (south.rs) - the Serbian branch of SOUTH Surv
 - **Icons:** lucide-react
 - **i18n:** next-intl (sr-Latn + en)
 - **Typography:** next/font (Inter)
+- **Animations:** GSAP with ScrollTrigger
 
 ## Design System
 
@@ -42,7 +43,8 @@ src/
 ├── components/
 │   ├── ui/                # shadcn components (customized)
 │   ├── layout/            # Header, Footer, ThemeToggle, LocaleSwitcher
-│   ├── sections/          # Homepage sections
+│   ├── sections/          # Homepage sections (with GSAP animations)
+│   ├── animations/        # Reusable GSAP animation components
 │   ├── shared/            # Reusable components (GlassCard, ProductCard, etc.)
 │   ├── forms/             # Quote, Demo, Contact forms
 │   └── providers/         # ThemeProvider
@@ -54,6 +56,43 @@ src/
 ```
 
 ## Recent Changes (January 2026)
+
+### Animation System (GSAP + ScrollTrigger)
+Added comprehensive scroll-based animations inspired by voltpile.com:
+
+**Animation Components** (`src/components/animations/`):
+- `ScrambleText` - Character scramble effect on text
+- `FadeIn` - Scroll-triggered fade with direction options
+- `SlideIn` - Slide animations from any direction
+- `ParallaxSection` - Parallax scrolling effects
+- `Ticker` - Infinite horizontal marquee (used for client logos)
+- `TextReveal` - Text reveal on scroll
+- `SplitText` - Character-by-character animations
+- `MagneticButton` - Cursor-following magnetic hover effect
+- `AnimatedCounter` - Number counting animation
+- `StaggerChildren` - Staggered child element animations
+
+**Scroll Storytelling Sections**:
+- `ScrollStory` - Sticky device pinned on left, content scrolls on right
+- `ProductShowcase` - Alternating left/right product layouts with parallax
+
+**Floating Device Imagery**:
+- Hero: 4 floating device images with continuous float animations
+- WhySouth: Floating GNSS receiver on right side
+- DownloadCTA: Floating devices on both sides
+
+**Homepage Section Order**:
+1. Hero (floating devices, magnetic buttons)
+2. CategoriesGrid (stagger animations)
+3. WhySouth (floating device, card scale effects)
+4. ScrollStory (sticky scroll storytelling)
+5. FeaturedProducts (scale/opacity animations)
+6. ProductShowcase (alternating parallax layout)
+7. Industries (alternating slide directions)
+8. DownloadCTA (floating devices)
+9. Testimonials (3D perspective, ticker logos)
+10. FAQ (accordion animations)
+11. FinalCTA (scale/glow effects)
 
 ### UI Refactor - Brand Colors
 - Migrated from cyan/blue to warm orange palette
@@ -119,6 +158,10 @@ npm run lint     # ESLint check
 3. The header/footer use hardcoded colors because they're always on dark glass backgrounds
 4. Forms use server actions with console logging (ready for email/CRM integration)
 5. Map integration uses Leaflet/OpenStreetMap (free, no API key)
+6. GSAP animations use `gsap.context()` for proper cleanup - always return `ctx.revert()` in useEffect
+7. Use `ScrollTrigger.create()` with `once: true` for one-time entrance animations
+8. Floating device images use placeholder URLs - replace with actual product images
+9. For scroll-pinned elements, use `ScrollTrigger` with `pin: true` and `pinSpacing: false`
 
 ## Locales
 - `sr-Latn` - Serbian (Latin script) - Default
