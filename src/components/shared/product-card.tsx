@@ -30,12 +30,12 @@ export function ProductCard({
   return (
     <GlassCard hover className={cn('h-full flex flex-col', className)}>
       <Link href={`/products/${product.slug}`} className="block">
-        <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-[#1E1C1D] mb-4 border border-[rgba(255,255,255,0.06)]">
+        <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-transparent mb-4">
           <Image
             src={imageUrl}
             alt={product.name}
             fill
-            className="object-cover transition-transform duration-300 group-hover:scale-105"
+            className="object-contain transition-transform duration-300 group-hover:scale-105"
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           />
           {product.featured && (

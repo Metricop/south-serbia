@@ -41,12 +41,12 @@ export function ProductDetail({ product }: ProductDetailProps) {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 mb-12">
         {/* Image Gallery */}
         <div className="space-y-4">
-          <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-muted">
+          <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-transparent">
             <Image
               src={product.images[0] || '/images/placeholder-product.jpg'}
               alt={product.name}
               fill
-              className="object-cover"
+              className="object-contain"
               priority
               sizes="(max-width: 1024px) 100vw, 50vw"
             />
@@ -56,13 +56,13 @@ export function ProductDetail({ product }: ProductDetailProps) {
               {product.images.slice(1, 5).map((image, index) => (
                 <div
                   key={index}
-                  className="relative aspect-square rounded-lg overflow-hidden bg-muted"
+                  className="relative aspect-square rounded-lg overflow-hidden bg-transparent"
                 >
                   <Image
                     src={image}
                     alt={`${product.name} - ${index + 2}`}
                     fill
-                    className="object-cover"
+                    className="object-contain"
                     sizes="25vw"
                   />
                 </div>
