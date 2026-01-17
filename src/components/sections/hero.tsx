@@ -114,8 +114,8 @@ export function Hero() {
 
         </div>
 
-        {/* CTA Buttons - positioned in the middle */}
-        <div ref={buttonsRef} className="absolute left-1/2 top-[38%] -translate-x-1/2 -translate-y-1/2 flex flex-col sm:flex-row items-center justify-center gap-4">
+        {/* CTA Buttons - bottom on mobile, middle on desktop */}
+        <div ref={buttonsRef} className="absolute left-1/2 -translate-x-1/2 bottom-8 sm:bottom-auto sm:top-[38%] sm:-translate-y-1/2 flex flex-col sm:flex-row items-center justify-center gap-4 w-full px-4 sm:px-0 sm:w-auto">
           <MagneticButton strength={0.2}>
             <Button asChild size="2xl" className="w-full sm:w-auto">
               <Link href="/request-quote">{t('cta.quote')}</Link>
@@ -128,25 +128,25 @@ export function Hero() {
           </MagneticButton>
         </div>
 
-        {/* Category Circles - positioned at 80% height minus 200px */}
-        <div ref={categoriesRef} className="absolute left-1/2 -translate-x-1/2 top-[calc(80%-200px)] w-full max-w-4xl px-4">
-          <div className="grid grid-cols-3 sm:grid-cols-6 gap-4 sm:gap-6">
+        {/* Category Circles - hidden on mobile, positioned at 80% height minus 200px on desktop */}
+        <div ref={categoriesRef} className="hidden sm:block absolute left-1/2 -translate-x-1/2 top-[calc(80%-200px)] w-full max-w-4xl px-4">
+          <div className="grid grid-cols-6 gap-6">
               {categoryItems.map((item) => (
                 <Link
                   key={item.key}
                   href={item.href}
                   className="flex flex-col items-center gap-3 text-muted-foreground hover:text-[#d91f20] transition-all duration-300 group cursor-pointer"
                 >
-                  <div className="p-3 sm:p-4 rounded-full bg-[rgba(255,255,255,0.06)] backdrop-blur-sm border border-[rgba(255,255,255,0.1)] group-hover:bg-[rgba(217,31,32,0.15)] group-hover:border-[rgba(217,31,32,0.3)] group-hover:scale-110 transition-all duration-300 overflow-hidden">
+                  <div className="p-4 rounded-full bg-[rgba(255,255,255,0.06)] backdrop-blur-sm border border-[rgba(255,255,255,0.1)] group-hover:bg-[rgba(217,31,32,0.15)] group-hover:border-[rgba(217,31,32,0.3)] group-hover:scale-110 transition-all duration-300 overflow-hidden">
                     <Image
                       src={item.image}
                       alt={t(`categories.${item.key}`)}
                       width={80}
                       height={80}
-                      className="h-14 w-14 sm:h-20 sm:w-20 object-contain"
+                      className="h-20 w-20 object-contain"
                     />
                   </div>
-                  <span className="text-[10px] sm:text-xs font-medium tracking-wide text-center leading-tight">
+                  <span className="text-xs font-medium tracking-wide text-center leading-tight">
                     {t(`categories.${item.key}`)}
                   </span>
                 </Link>
