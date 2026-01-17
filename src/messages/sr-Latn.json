@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "SOUTH Serbia | Geodetska i mjerna oprema",
+    "title": "SOUTH Serbia | Geodetska i merna oprema",
     "description": "Ovlašćeni distributer SOUTH geodetske opreme u Srbiji. GNSS prijemnici, totalne stanice, nivelmani, dronovi, LiDAR i rešenja za monitoring."
   },
   "nav": {
@@ -40,7 +40,7 @@
     },
     "totalStations": {
       "title": "Totalne stanice",
-      "description": "Robotizovane i manuelne totalne stanice za profesionalna mjerenja"
+      "description": "Robotizovane i manuelne totalne stanice za profesionalna merenja"
     },
     "levels": {
       "title": "Nivelmani",
@@ -60,7 +60,7 @@
     },
     "monitoring": {
       "title": "Monitoring sistemi",
-      "description": "Kontinuirano praćenje deformacija i pomjeranja konstrukcija"
+      "description": "Kontinuirano praćenje deformacija i pomeranja konstrukcija"
     },
     "software": {
       "title": "GIS softver",
@@ -183,12 +183,12 @@
         "answer": "Oprema na lageru isporučuje se u roku od 1-3 radna dana. Za posebne narudžbe rok je 2-4 sedmice."
       },
       "training": {
-        "question": "Da li nudite obuku za korištenje opreme?",
+        "question": "Da li nudite obuku za korišćenje opreme?",
         "answer": "Da, nudimo besplatnu osnovnu obuku pri kupovini, kao i napredne treninge i certifikaciju."
       },
       "service": {
-        "question": "Gdje mogu servisirati opremu?",
-        "answer": "Imamo ovlašćeni servisni centar u Beogradu sa originalnim rezervnim dijelovima i certificiranim tehničarima."
+        "question": "Gde mogu servisirati opremu?",
+        "answer": "Imamo ovlašćeni servisni centar u Beogradu sa originalnim rezervnim delovima i sertifikovanim tehničarima."
       },
       "payment": {
         "question": "Koje su mogućnosti plaćanja?",
@@ -201,14 +201,14 @@
     }
   },
   "finalCta": {
-    "title": "Spremni za sljedeći korak?",
+    "title": "Spremni za sledeći korak?",
     "subtitle": "Kontaktirajte nas za besplatnu konsultaciju i ponudu prilagođenu vašim potrebama",
     "quote": "Zatražite ponudu",
     "demo": "Zakažite demo",
     "call": "Pozovite nas"
   },
   "footer": {
-    "description": "Ovlašćeni distributer SOUTH geodetske i mjerne opreme u Srbiji. Prodaja, servis, obuka i podrška.",
+    "description": "Ovlašćeni distributer SOUTH geodetske i merne opreme u Srbiji. Prodaja, servis, obuka i podrška.",
     "products": "Proizvodi",
     "company": "Kompanija",
     "support": "Podrška",
@@ -235,7 +235,7 @@
   },
   "products": {
     "title": "Proizvodi",
-    "subtitle": "Kompletna ponuda geodetske i mjerne opreme",
+    "subtitle": "Kompletna ponuda geodetske i merne opreme",
     "searchPlaceholder": "Pretražite proizvode...",
     "filterByCategory": "Filtrirajte po kategoriji",
     "allCategories": "Sve kategorije",
@@ -250,8 +250,8 @@
     "title": "Rešenja",
     "subtitle": "Kompletna rešenja za vaše profesionalne potrebe",
     "surveying": {
-      "title": "Geodetska mjerenja",
-      "description": "Kompletna rešenja za terenska mjerenja i iskolčenja sa GNSS i totalnim stanicama"
+      "title": "Geodetska merenja",
+      "description": "Kompletna rešenja za terenska merenja i iskolčenja sa GNSS i totalnim stanicama"
     },
     "mapping": {
       "title": "Kartiranje i GIS",
@@ -294,7 +294,7 @@
   },
   "support": {
     "title": "Podrška",
-    "subtitle": "Sve što vam treba za uspješno korištenje SOUTH opreme",
+    "subtitle": "Sve što vam treba za uspešno korišćenje SOUTH opreme",
     "knowledgeBase": {
       "title": "Baza znanja",
       "gettingStarted": {
@@ -306,7 +306,7 @@
         "description": "Korak-po-korak video uputstva za napredne funkcije"
       },
       "troubleshooting": {
-        "title": "Rješavanje problema",
+        "title": "Rešavanje problema",
         "description": "Odgovori na najčešće tehničke probleme i njihova rešenja"
       }
     },
@@ -324,12 +324,12 @@
       "description": "Naš tim je dostupan za sva vaša pitanja",
       "phone": "Telefon",
       "email": "Email",
-      "hours": "Radno vrijeme"
+      "hours": "Radno vreme"
     }
   },
   "news": {
     "title": "Novosti",
-    "subtitle": "Najnovije vijesti iz SOUTH Serbia",
+    "subtitle": "Najnovije vesti iz SOUTH Serbia",
     "readMore": "Pročitajte više",
     "backToNews": "Nazad na novosti",
     "published": "Objavljeno",
@@ -338,20 +338,20 @@
   "about": {
     "title": "O nama",
     "subtitle": "SOUTH Serbia - Vaš partner u geodeziji",
-    "intro": "SOUTH Serbia je ovlašćeni distributer SOUTH geodetske i mjerne opreme za teritoriju Srbije. Sa višegodišnjim iskustvom u geodeziji i geoinformatici, pružamo kompletna rešenja za profesionalce.",
+    "intro": "SOUTH Serbia je ovlašćeni distributer SOUTH geodetske i merne opreme za teritoriju Srbije. Sa višegodišnjim iskustvom u geodeziji i geoinformatici, pružamo kompletna rešenja za profesionalce.",
     "mission": {
       "title": "Naša misija",
       "description": "Omogućiti geodetskim i građevinskim profesionalcima pristup vrhunskoj tehnologiji uz lokalnu podršku i ekspertizu."
     },
     "global": {
       "title": "O SOUTH globalnoj kompaniji",
-      "description": "SOUTH Surveying & Mapping Technology je vodeći kineski proizvođač geodetske opreme osnovan 1989. godine. Sa preko 30 godina iskustva, SOUTH proizvodi se koriste u više od 100 zemalja širom svijeta."
+      "description": "SOUTH Surveying & Mapping Technology je vodeći kineski proizvođač geodetske opreme osnovan 1989. godine. Sa preko 30 godina iskustva, SOUTH proizvodi se koriste u više od 100 zemalja širom sveta."
     },
     "values": {
-      "title": "Naše vrijednosti",
+      "title": "Naše vrednosti",
       "quality": {
         "title": "Kvalitet",
-        "description": "Nudimo samo provjerenu opremu vrhunske kvalitete"
+        "description": "Nudimo samo proverenu opremu vrhunske kvaliteta"
       },
       "support": {
         "title": "Podrška",
@@ -371,7 +371,7 @@
       "address": "Adresa",
       "phone": "Telefon",
       "email": "Email",
-      "hours": "Radno vrijeme",
+      "hours": "Radno vreme",
       "hoursValue": "Pon - Pet: 09:00 - 17:00"
     },
     "form": {
@@ -405,8 +405,8 @@
       "timeline": "Planirani rok nabavke",
       "timelineOptions": {
         "immediate": "Hitno (do 2 sedmice)",
-        "month": "U narednih mjesec dana",
-        "quarter": "U naredna 3 mjeseca",
+        "month": "U narednih mesec dana",
+        "quarter": "U naredna 3 meseca",
         "later": "Kasnije / istražujem opcije"
       },
       "message": "Dodatne napomene",
@@ -423,7 +423,7 @@
       "email": "Email adresa",
       "phone": "Telefon",
       "company": "Kompanija",
-      "products": "Proizvodi koje želite vidjeti",
+      "products": "Proizvodi koje želite videti",
       "demoType": "Tip demonstracije",
       "demoTypes": {
         "onsite": "Na vašoj lokaciji",
@@ -431,7 +431,7 @@
         "online": "Online prezentacija"
       },
       "preferredDate": "Željeni datum",
-      "preferredTime": "Željeno vrijeme",
+      "preferredTime": "Željeno vreme",
       "message": "Dodatne napomene",
       "submit": "Zakažite demo",
       "success": "Hvala! Vaš zahtjev za demo je primljen. Javićemo vam se za potvrdu termina.",
