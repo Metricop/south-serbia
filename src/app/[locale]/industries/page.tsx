@@ -5,11 +5,11 @@ import { Button } from '@/components/ui/button';
 import { Link } from '@/i18n/navigation';
 import {
   Building2,
+  MapPin,
   Route,
   Mountain,
   Waves,
-  Power,
-  Wheat,
+  Compass,
   ArrowRight,
 } from 'lucide-react';
 
@@ -30,29 +30,29 @@ const industries = [
     products: ['gnss-rtk', 'total-stations', 'levels'],
   },
   {
-    key: 'infrastructure',
-    icon: Route,
-    products: ['gnss-rtk', 'total-stations', 'monitoring'],
-  },
-  {
-    key: 'mining',
-    icon: Mountain,
-    products: ['drones', 'gnss-rtk', 'monitoring'],
+    key: 'cadastre',
+    icon: MapPin,
+    products: ['gnss-rtk', 'total-stations', 'levels'],
   },
   {
     key: 'hydro',
     icon: Waves,
-    products: ['marine', 'gnss-rtk', 'drones'],
+    products: ['marine', 'gnss-rtk'],
   },
   {
-    key: 'utilities',
-    icon: Power,
-    products: ['gnss-rtk', 'software', 'controllers'],
+    key: 'infrastructure',
+    icon: Route,
+    products: ['gnss-rtk', 'total-stations', 'lidar'],
   },
   {
-    key: 'agriculture',
-    icon: Wheat,
-    products: ['gnss-rtk', 'drones', 'software'],
+    key: 'mining',
+    icon: Mountain,
+    products: ['gnss-rtk', 'lidar', 'total-stations'],
+  },
+  {
+    key: 'geodetic',
+    icon: Compass,
+    products: ['gnss-rtk', 'total-stations', 'controllers'],
   },
 ];
 

@@ -25,13 +25,10 @@ interface ProductCatalogProps {
 const categories: ProductCategory[] = [
   'gnss-rtk',
   'total-stations',
-  'levels',
-  'controllers',
-  'marine',
-  'drones',
   'lidar',
-  'monitoring',
-  'software',
+  'controllers',
+  'levels',
+  'marine',
 ];
 
 export function ProductCatalog({
