@@ -1,5 +1,9 @@
 'use server';
 
+import { resend, EMAIL_CONFIG } from '@/lib/resend';
+import { getContactAdminEmail } from '@/lib/emails/admin-emails';
+import { getContactAutoReply } from '@/lib/emails/user-emails';
+
 export interface ContactFormData {
   name: string;
   email: string;
@@ -35,14 +39,37 @@ export async function submitContactForm(
       };
     }
 
-    // Log the submission (in production, would send email or store in database)
+    // Log the submission
     console.log('Contact form submission:', {
       ...data,
       timestamp: new Date().toISOString(),
     });
 
-    // Simulate processing time
-    await new Promise((resolve) => setTimeout(resolve, 500));
+    // Send admin notification email
+    const adminEmailResult = await resend.emails.send({
+      from: EMAIL_CONFIG.from,
+      to: EMAIL_CONFIG.adminEmail,
+      replyTo: data.email,
+      subject: `New contact from ${data.name}: ${data.subject}`,
+      html: getContactAdminEmail(data),
+    });
+
+    if (adminEmailResult.error) {
+      console.error('Failed to send admin email:', adminEmailResult.error);
+    }
+
+    // Send auto-reply to user
+    const userEmailResult = await resend.emails.send({
+      from: EMAIL_CONFIG.from,
+      to: data.email,
+      replyTo: EMAIL_CONFIG.replyTo,
+      subject: 'Thank you for contacting SOUTH Serbia',
+      html: getContactAutoReply(data),
+    });
+
+    if (userEmailResult.error) {
+      console.error('Failed to send user auto-reply:', userEmailResult.error);
+    }
 
     return {
       success: true,

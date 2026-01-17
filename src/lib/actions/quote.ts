@@ -1,5 +1,9 @@
 'use server';
 
+import { resend, EMAIL_CONFIG } from '@/lib/resend';
+import { getQuoteAdminEmail } from '@/lib/emails/admin-emails';
+import { getQuoteAutoReply } from '@/lib/emails/user-emails';
+
 export interface QuoteFormData {
   name: string;
   email: string;
@@ -37,14 +41,37 @@ export async function submitQuoteRequest(
       };
     }
 
-    // Log the submission (in production, would send email or store in database)
+    // Log the submission
     console.log('Quote request submission:', {
       ...data,
       timestamp: new Date().toISOString(),
     });
 
-    // Simulate processing time
-    await new Promise((resolve) => setTimeout(resolve, 500));
+    // Send admin notification email
+    const adminEmailResult = await resend.emails.send({
+      from: EMAIL_CONFIG.from,
+      to: EMAIL_CONFIG.adminEmail,
+      replyTo: data.email,
+      subject: `Quote request from ${data.company} - ${data.products}`,
+      html: getQuoteAdminEmail(data),
+    });
+
+    if (adminEmailResult.error) {
+      console.error('Failed to send admin email:', adminEmailResult.error);
+    }
+
+    // Send auto-reply to user
+    const userEmailResult = await resend.emails.send({
+      from: EMAIL_CONFIG.from,
+      to: data.email,
+      replyTo: EMAIL_CONFIG.replyTo,
+      subject: 'Your SOUTH Serbia quote request has been received',
+      html: getQuoteAutoReply(data),
+    });
+
+    if (userEmailResult.error) {
+      console.error('Failed to send user auto-reply:', userEmailResult.error);
+    }
 
     return {
       success: true,
