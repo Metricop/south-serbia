@@ -394,6 +394,13 @@
   "requestQuote": {
     "title": "Request a Quote",
     "subtitle": "Fill out the form and we'll get back to you promptly",
+    "whyTitle": "Why request a quote?",
+    "benefits": {
+      "consultation": "Free consultation with our experts",
+      "solutions": "Customized solutions for your needs",
+      "pricing": "Competitive pricing and financing options",
+      "response": "Fast response within 24 hours"
+    },
     "form": {
       "name": "Full Name",
       "email": "Email Address",

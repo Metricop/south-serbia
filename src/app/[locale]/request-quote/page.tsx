@@ -21,12 +21,7 @@ export default async function RequestQuotePage({ params, searchParams }: Props) 
   setRequestLocale(locale);
   const t = await getTranslations('requestQuote');
 
-  const benefits = [
-    'Free consultation with our experts',
-    'Customized solutions for your needs',
-    'Competitive pricing and financing options',
-    'Fast response within 24 hours',
-  ];
+  const benefitKeys = ['consultation', 'solutions', 'pricing', 'response'] as const;
 
   return (
     <section className="py-16 lg:py-24">
@@ -37,12 +32,12 @@ export default async function RequestQuotePage({ params, searchParams }: Props) 
           {/* Benefits */}
           <div className="lg:col-span-1">
             <GlassCard>
-              <h3 className="font-semibold text-lg mb-4">Why request a quote?</h3>
+              <h3 className="font-semibold text-lg mb-4">{t('whyTitle')}</h3>
               <ul className="space-y-3">
-                {benefits.map((benefit, index) => (
-                  <li key={index} className="flex items-start gap-3">
+                {benefitKeys.map((key) => (
+                  <li key={key} className="flex items-start gap-3">
                     <CheckCircle className="h-5 w-5 text-primary shrink-0 mt-0.5" />
-                    <span className="text-sm text-muted-foreground">{benefit}</span>
+                    <span className="text-sm text-muted-foreground">{t(`benefits.${key}`)}</span>
                   </li>
                 ))}
               </ul>

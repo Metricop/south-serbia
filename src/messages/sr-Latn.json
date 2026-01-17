@@ -394,6 +394,13 @@
   "requestQuote": {
     "title": "Zatražite ponudu",
     "subtitle": "Ispunite formular i javićemo vam se u najkraćem roku",
+    "whyTitle": "Zašto zatražiti ponudu?",
+    "benefits": {
+      "consultation": "Besplatna konsultacija sa našim stručnjacima",
+      "solutions": "Prilagođena rešenja za vaše potrebe",
+      "pricing": "Konkurentne cene i opcije finansiranja",
+      "response": "Brz odgovor u roku od 24 sata"
+    },
     "form": {
       "name": "Ime i prezime",
       "email": "Email adresa",

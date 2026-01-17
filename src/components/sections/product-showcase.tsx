@@ -16,22 +16,22 @@ interface ShowcaseProduct {
 
 const showcaseProducts: ShowcaseProduct[] = [
   {
-    name: 'Galaxy G7',
-    tagline: 'Precision Redefined',
-    image: 'https://placehold.co/500x600/1E1C1D/d91f20?text=Galaxy+G7',
-    features: ['IMU Tilt Compensation', '1408 Channels', 'RTK 8mm Accuracy'],
+    name: 'ALPS1 GNSS',
+    tagline: 'Survey Made Simple',
+    image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-alps1-gnss-prijemnik-prednji-pogled.webp?v=1768649894',
+    features: ['800 Channels', 'Multi-Constellation Support', 'RTK 10mm + 1ppm Accuracy'],
   },
   {
-    name: 'N3 Total Station',
-    tagline: 'Survey Excellence',
-    image: 'https://placehold.co/500x600/1E1C1D/d91f20?text=N3+Station',
-    features: ['1" Angular Accuracy', '800m Reflectorless', 'Color Touchscreen'],
+    name: 'DL Series Nivelir',
+    tagline: 'Precision Leveling',
+    image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south_dl_serija_digitalni_nivelir.webp?v=1768649895',
+    features: ['0.3mm per km Accuracy', 'Electronic Bar-Code Reading', '10,000 Points Storage'],
   },
   {
-    name: 'DL7 Digital Level',
-    tagline: 'Leveling Perfected',
-    image: 'https://placehold.co/500x600/1E1C1D/d91f20?text=DL7+Level',
-    features: ['0.3mm Accuracy', 'IP67 Rated', 'USB Data Transfer'],
+    name: 'SLAM RTK ME',
+    tagline: 'Indoor-Outdoor Scanning',
+    image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-slam-rtk-me-gnss-slam-rucni-skener-bocni-pogled.webp?v=1768649894',
+    features: ['3cm SLAM Accuracy', 'Visual SLAM Technology', 'Seamless Environment Transition'],
   },
 ];
 
@@ -113,19 +113,15 @@ export function ProductShowcase() {
             >
               {/* Product Image */}
               <div className="showcase-image relative w-full lg:w-1/2 aspect-[4/5] max-w-md">
-                <div className="absolute inset-0 rounded-3xl overflow-hidden border border-[rgba(255,255,255,0.1)] shadow-2xl shadow-black/40">
-                  <Image
-                    src={product.image}
-                    alt={product.name}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                  />
-                  {/* Shine overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-transparent" />
-                </div>
-                {/* Floating glow */}
-                <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-3xl blur-2xl -z-10" />
+                <Image
+                  src={product.image}
+                  alt={product.name}
+                  fill
+                  className="object-contain drop-shadow-2xl"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
+                {/* Subtle ambient glow */}
+                <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-full blur-3xl -z-10" />
               </div>
 
               {/* Product Content */}

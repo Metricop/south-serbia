@@ -4,34 +4,34 @@ import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Image from 'next/image';
-import { Check, Zap, Shield, Globe } from 'lucide-react';
+import { Check, Zap, Shield, Crosshair, Target, Gauge } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const storySteps = [
   {
-    icon: Globe,
-    title: 'Global Precision',
-    description: 'Multi-constellation GNSS tracking with GPS, GLONASS, BeiDou, Galileo and QZSS for maximum satellite coverage anywhere in the world.',
-    highlight: 'RTK accuracy to 8mm horizontal',
+    icon: Crosshair,
+    title: 'Ultimate Precision',
+    description: 'Industry-leading 1" angular accuracy combined with 1mm + 1ppm distance measurement ensures your surveys meet the highest standards.',
+    highlight: '1" angle accuracy',
   },
   {
     icon: Zap,
-    title: 'IMU Technology',
-    description: 'Advanced Inertial Measurement Unit allows tilt measurements up to 60° without leveling the pole. Work faster, measure more.',
-    highlight: 'No more bubble leveling',
+    title: 'Blazing Fast Tracking',
+    description: 'Advanced robotic tracking at 45°/s keeps up with the fastest prism movements. Never lose lock on your target.',
+    highlight: '45°/s tracking speed',
+  },
+  {
+    icon: Target,
+    title: 'Extended Range',
+    description: 'Reach up to 5000m with prism measurements and 1000m reflectorless. Cover more ground with fewer setups.',
+    highlight: '5000m prism range',
   },
   {
     icon: Shield,
-    title: 'Built to Last',
-    description: 'IP68 rated housing withstands dust, water submersion, and extreme conditions. Surveyors trust SOUTH in any environment.',
-    highlight: 'IP68 waterproof rating',
-  },
-  {
-    icon: Check,
-    title: 'All-Day Power',
-    description: 'Hot-swappable dual batteries provide up to 16 hours of continuous operation. Never stop working due to power issues.',
-    highlight: '16+ hours battery life',
+    title: 'Built for the Field',
+    description: 'IP66 rated construction withstands dust, rain, and harsh job site conditions. The NS30 performs when conditions get tough.',
+    highlight: 'IP66 weather sealed',
   },
 ];
 
@@ -108,25 +108,19 @@ export function ScrollStory() {
       {/* Sticky Device */}
       <div
         ref={deviceRef}
-        className="absolute left-0 top-0 w-1/2 h-screen hidden lg:flex items-center justify-center"
+        className="absolute left-0 top-0 w-1/2 h-screen hidden lg:flex items-center justify-end pr-8"
         style={{ perspective: '1000px' }}
       >
-        <div className="device-image relative w-80 h-[500px] transform-gpu" style={{ transformStyle: 'preserve-3d' }}>
-          {/* Device frame */}
-          <div className="absolute inset-0 rounded-3xl overflow-hidden border-2 border-[rgba(255,255,255,0.15)] shadow-2xl shadow-[#d91f20]/20">
-            <Image
-              src="https://placehold.co/400x600/1E1C1D/d91f20?text=Galaxy+G7+Pro"
-              alt="SOUTH Galaxy G7 Pro"
-              fill
-              className="object-cover"
-              sizes="400px"
-            />
-            {/* Glass reflection */}
-            <div className="absolute inset-0 bg-gradient-to-br from-white/10 via-transparent to-transparent" />
-          </div>
-          {/* Ambient glow */}
-          <div className="absolute -inset-8 bg-[#d91f20]/20 rounded-full blur-3xl -z-10" />
-          <div className="absolute -inset-4 bg-[#e54647]/10 rounded-full blur-2xl -z-10" />
+        <div className="device-image relative w-[700px] h-[900px] transform-gpu" style={{ transformStyle: 'preserve-3d' }}>
+          <Image
+            src="https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-ns30-robotska-totalna-stanica-prednji-pogled.webp?v=1768649894"
+            alt="SOUTH NS30 Robotic Total Station"
+            fill
+            className="object-contain drop-shadow-2xl"
+            sizes="700px"
+          />
+          {/* Subtle ambient glow */}
+          <div className="absolute -inset-8 bg-[#d91f20]/10 rounded-full blur-3xl -z-10" />
         </div>
       </div>
 
@@ -137,10 +131,10 @@ export function ScrollStory() {
           <div>
             <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-4">Introducing</p>
             <h2 className="text-4xl lg:text-6xl font-bold text-foreground mb-6">
-              Galaxy G7 Pro
+              NS30 Total Station
             </h2>
             <p className="text-xl text-muted-foreground max-w-lg">
-              The most advanced GNSS receiver ever built. Scroll to discover what makes it extraordinary.
+              Advanced robotic total station with superior tracking performance. Scroll to discover what makes it extraordinary.
             </p>
           </div>
         </div>
