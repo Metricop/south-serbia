@@ -72,9 +72,9 @@ export function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative overflow-hidden min-h-screen flex flex-col pt-[130px] pb-12"
+      className="relative overflow-hidden"
     >
-      {/* Background Video */}
+      {/* Background Video - ONLY this layer is absolute */}
       <div className="absolute inset-0 z-0">
         <video
           autoPlay
@@ -92,12 +92,13 @@ export function Hero() {
         <div className="absolute inset-0 bg-[#0F0F12]/75" />
       </div>
 
-      <div className="section-container relative z-10 flex-1 flex flex-col">
-        <div className="max-w-4xl mx-auto text-center w-full">
+      {/* Content layer - ALL IN NORMAL DOCUMENT FLOW */}
+      <div className="relative z-10 min-h-[85svh] flex flex-col items-center justify-center py-20 sm:py-24 lg:py-28">
+        <div className="section-container flex flex-col items-center text-center gap-6 sm:gap-8">
           {/* Main heading */}
           <h1
             ref={titleRef}
-            className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl xl:text-7xl pb-2"
+            className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl"
           >
             <span className="block bg-gradient-to-r from-[#d91f20] via-[#e54647] to-[#d91f20] bg-clip-text text-transparent leading-tight">
               {t('title')}
@@ -107,52 +108,57 @@ export function Hero() {
           {/* Subtitle */}
           <p
             ref={subtitleRef}
-            className="mt-6 text-lg sm:text-xl lg:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed"
+            className="text-base sm:text-lg lg:text-xl xl:text-2xl text-muted-foreground max-w-2xl leading-relaxed px-4 sm:px-0"
           >
             {t('subtitle')}
           </p>
 
-        </div>
+          {/* CTA Buttons - IN FLOW with flex, not absolute */}
+          <div
+            ref={buttonsRef}
+            className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto px-4 sm:px-0 mt-2 sm:mt-4"
+          >
+            <MagneticButton strength={0.2}>
+              <Button asChild size="2xl" className="w-full sm:w-auto min-w-[200px]">
+                <Link href="/request-quote">{t('cta.quote')}</Link>
+              </Button>
+            </MagneticButton>
+            <MagneticButton strength={0.2}>
+              <Button asChild variant="secondary" size="2xl" className="w-full sm:w-auto min-w-[200px]">
+                <Link href="/book-demo">{t('cta.demo')}</Link>
+              </Button>
+            </MagneticButton>
+          </div>
 
-        {/* CTA Buttons - bottom on mobile, middle on desktop */}
-        <div ref={buttonsRef} className="absolute left-1/2 -translate-x-1/2 bottom-8 sm:bottom-auto sm:top-[38%] sm:-translate-y-1/2 flex flex-col sm:flex-row items-center justify-center gap-4 w-full px-4 sm:px-0 sm:w-auto">
-          <MagneticButton strength={0.2}>
-            <Button asChild size="2xl" className="w-full sm:w-auto">
-              <Link href="/request-quote">{t('cta.quote')}</Link>
-            </Button>
-          </MagneticButton>
-          <MagneticButton strength={0.2}>
-            <Button asChild variant="secondary" size="2xl" className="w-full sm:w-auto">
-              <Link href="/book-demo">{t('cta.demo')}</Link>
-            </Button>
-          </MagneticButton>
-        </div>
-
-        {/* Category Circles - hidden on mobile, positioned at 80% height minus 200px on desktop */}
-        <div ref={categoriesRef} className="hidden sm:block absolute left-1/2 -translate-x-1/2 top-[calc(80%-200px)] w-full max-w-4xl px-4">
-          <div className="grid grid-cols-6 gap-6">
+          {/* Category Circles - IN FLOW, hidden on mobile, shown on md+ */}
+          <div
+            ref={categoriesRef}
+            className="hidden md:block w-full max-w-5xl mt-8 lg:mt-12"
+          >
+            <div className="grid grid-cols-6 gap-3 lg:gap-6">
               {categoryItems.map((item) => (
                 <Link
                   key={item.key}
                   href={item.href}
-                  className="flex flex-col items-center gap-3 text-muted-foreground hover:text-[#d91f20] transition-all duration-300 group cursor-pointer"
+                  className="flex flex-col items-center gap-2 lg:gap-3 text-muted-foreground hover:text-[#d91f20] transition-all duration-300 group cursor-pointer"
                 >
-                  <div className="p-4 rounded-full bg-[rgba(255,255,255,0.06)] backdrop-blur-sm border border-[rgba(255,255,255,0.1)] group-hover:bg-[rgba(217,31,32,0.15)] group-hover:border-[rgba(217,31,32,0.3)] group-hover:scale-110 transition-all duration-300 overflow-hidden">
+                  <div className="p-2 lg:p-4 rounded-full bg-[rgba(255,255,255,0.06)] backdrop-blur-sm border border-[rgba(255,255,255,0.1)] group-hover:bg-[rgba(217,31,32,0.15)] group-hover:border-[rgba(217,31,32,0.3)] group-hover:scale-110 transition-all duration-300 overflow-hidden">
                     <Image
                       src={item.image}
                       alt={t(`categories.${item.key}`)}
                       width={80}
                       height={80}
-                      className="h-20 w-20 object-contain"
+                      className="h-10 w-10 lg:h-16 lg:w-16 xl:h-20 xl:w-20 object-contain"
                     />
                   </div>
-                  <span className="text-xs font-medium tracking-wide text-center leading-tight">
+                  <span className="text-[10px] lg:text-xs font-medium tracking-wide text-center leading-tight">
                     {t(`categories.${item.key}`)}
                   </span>
                 </Link>
               ))}
             </div>
           </div>
+        </div>
       </div>
 
       {/* Bottom gradient fade */}

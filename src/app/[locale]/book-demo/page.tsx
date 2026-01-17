@@ -39,9 +39,9 @@ export default async function BookDemoPage({ params }: Props) {
       <div className="section-container">
         <SectionHeader title={t('title')} subtitle={t('subtitle')} />
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-5xl mx-auto">
           {/* Demo Types */}
-          <div className="lg:col-span-1 space-y-4">
+          <div className="md:col-span-1 space-y-3 sm:space-y-4">
             {demoTypes.map((type, index) => {
               const Icon = type.icon;
               return (
@@ -61,7 +61,7 @@ export default async function BookDemoPage({ params }: Props) {
           </div>
 
           {/* Form */}
-          <div className="lg:col-span-2">
+          <div className="md:col-span-2">
             <GlassCard>
               <DemoForm />
             </GlassCard>

@@ -86,7 +86,7 @@ export function Testimonials() {
           <SectionHeader title={t('title')} subtitle={t('subtitle')} />
         </div>
 
-        <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16" style={{ perspective: '1000px' }}>
+        <div ref={gridRef} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-12 sm:mb-16" style={{ perspective: '1000px' }}>
           {testimonialKeys.map((key) => (
             <GlassCard key={key} className="flex flex-col group" hover>
               <Quote className="h-10 w-10 text-[rgba(217,31,32,0.3)] mb-4 group-hover:text-[rgba(217,31,32,0.5)] transition-colors duration-300" />

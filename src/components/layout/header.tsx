@@ -150,7 +150,7 @@ export function Header() {
                 </SheetTrigger>
                 <SheetContent
                   side="right"
-                  className="w-[300px] sm:w-[400px] bg-[#0F0F12] border-l border-[rgba(255,255,255,0.08)]"
+                  className="w-[85vw] max-w-[400px] bg-[#0F0F12] border-l border-[rgba(255,255,255,0.08)]"
                 >
                   <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
                   <div className="flex flex-col gap-4 mt-8">

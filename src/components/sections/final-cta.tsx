@@ -92,10 +92,10 @@ export function FinalCTA() {
       {/* Orange gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-[#d91f20] via-[#c41c1d] to-[#b01919]" />
 
-      {/* Background decoration */}
+      {/* Background decoration - responsive sizes */}
       <div ref={decorRef} className="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
-        <div className="absolute -top-1/2 -right-1/4 w-[600px] h-[600px] rounded-full bg-white blur-3xl will-change-transform" />
-        <div className="absolute -bottom-1/2 -left-1/4 w-[400px] h-[400px] rounded-full bg-white blur-3xl will-change-transform" />
+        <div className="absolute -top-1/4 -right-1/4 w-[200px] sm:w-[400px] lg:w-[600px] h-[200px] sm:h-[400px] lg:h-[600px] rounded-full bg-white blur-3xl will-change-transform" />
+        <div className="absolute -bottom-1/4 -left-1/4 w-[150px] sm:w-[300px] lg:w-[400px] h-[150px] sm:h-[300px] lg:h-[400px] rounded-full bg-white blur-3xl will-change-transform" />
       </div>
 
       <div className="section-container relative">

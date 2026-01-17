@@ -140,8 +140,8 @@ export function Footer() {
         </div>
 
         {/* Contact Info */}
-        <div className="mt-12 pt-8 border-t border-[rgba(255,255,255,0.06)]">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-[rgba(255,255,255,0.06)]">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <div className="flex items-center gap-3 text-sm text-[#6B6662]">
               <div className="flex items-center justify-center w-8 h-8 rounded-full bg-[rgba(217,31,32,0.1)] border border-[rgba(217,31,32,0.2)]">
                 <MapPin className="h-4 w-4 text-[#d91f20]" />

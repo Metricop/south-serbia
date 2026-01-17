@@ -52,18 +52,18 @@ export function ProductDetail({ product }: ProductDetailProps) {
             />
           </div>
           {product.images.length > 1 && (
-            <div className="grid grid-cols-4 gap-2">
+            <div className="grid grid-cols-3 sm:grid-cols-4 gap-2 sm:gap-3">
               {product.images.slice(1, 5).map((image, index) => (
                 <div
                   key={index}
-                  className="relative aspect-square rounded-lg overflow-hidden bg-transparent"
+                  className="relative aspect-square rounded-lg overflow-hidden bg-transparent cursor-pointer hover:ring-2 hover:ring-primary transition-all min-h-[60px]"
                 >
                   <Image
                     src={image}
                     alt={`${product.name} - ${index + 2}`}
                     fill
                     className="object-contain"
-                    sizes="25vw"
+                    sizes="(max-width: 640px) 33vw, 25vw"
                   />
                 </div>
               ))}
@@ -110,10 +110,10 @@ export function ProductDetail({ product }: ProductDetailProps) {
 
       {/* Tabs */}
       <Tabs defaultValue="highlights" className="mb-16">
-        <TabsList className="w-full justify-start">
-          <TabsTrigger value="highlights">{t('highlights')}</TabsTrigger>
-          <TabsTrigger value="specs">{t('specs')}</TabsTrigger>
-          <TabsTrigger value="downloads">{t('downloads')}</TabsTrigger>
+        <TabsList className="w-full justify-start overflow-x-auto">
+          <TabsTrigger value="highlights" className="min-h-[44px] px-4">{t('highlights')}</TabsTrigger>
+          <TabsTrigger value="specs" className="min-h-[44px] px-4">{t('specs')}</TabsTrigger>
+          <TabsTrigger value="downloads" className="min-h-[44px] px-4">{t('downloads')}</TabsTrigger>
         </TabsList>
 
         <TabsContent value="highlights" className="mt-6">
@@ -179,8 +179,8 @@ export function ProductDetail({ product }: ProductDetailProps) {
       {/* Related Products */}
       {relatedProducts.length > 0 && (
         <div>
-          <h2 className="text-2xl font-bold mb-6">{t('relatedProducts')}</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <h2 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6">{t('relatedProducts')}</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
             {relatedProducts.slice(0, 4).map((relatedProduct) => (
               <ProductCard
                 key={relatedProduct.slug}

@@ -96,7 +96,7 @@ export function FeaturedProducts() {
           <SectionHeader title={t('title')} subtitle={t('subtitle')} />
         </div>
 
-        <div ref={gridRef} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div ref={gridRef} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
           {featuredProducts.slice(0, 4).map((product) => (
             <ProductCard
               key={product.slug}

@@ -23,7 +23,7 @@ export default function ContactMap() {
     <MapContainer
       center={POSITION}
       zoom={14}
-      style={{ height: '400px', width: '100%' }}
+      className="h-[250px] sm:h-[300px] lg:h-[400px] w-full rounded-xl"
       scrollWheelZoom={false}
     >
       <TileLayer

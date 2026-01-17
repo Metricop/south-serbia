@@ -95,30 +95,30 @@ export function ProductShowcase() {
 
       <div className="section-container relative">
         {/* Section header */}
-        <div className="text-center mb-20">
-          <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-4">Featured Equipment</p>
-          <h2 className="text-3xl lg:text-5xl font-bold text-foreground">
+        <div className="text-center mb-12 lg:mb-20">
+          <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-3 sm:mb-4">Featured Equipment</p>
+          <h2 className="text-2xl sm:text-3xl lg:text-5xl font-bold text-foreground">
             Professional-Grade Surveying
           </h2>
         </div>
 
         {/* Products */}
-        <div ref={productsRef} className="space-y-32 lg:space-y-48">
+        <div ref={productsRef} className="space-y-16 sm:space-y-24 lg:space-y-48">
           {showcaseProducts.map((product, index) => (
             <div
               key={product.name}
               className={`showcase-card flex flex-col ${
                 index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
-              } items-center gap-12 lg:gap-20`}
+              } items-center gap-8 sm:gap-12 lg:gap-20`}
             >
               {/* Product Image */}
-              <div className="showcase-image relative w-full lg:w-1/2 aspect-[4/5] max-w-md">
+              <div className="showcase-image relative w-full lg:w-1/2 aspect-[4/5] max-w-xs sm:max-w-md">
                 <Image
                   src={product.image}
                   alt={product.name}
                   fill
                   className="object-contain drop-shadow-2xl"
-                  sizes="(max-width: 768px) 100vw, 50vw"
+                  sizes="(max-width: 640px) 80vw, (max-width: 1024px) 60vw, 50vw"
                 />
                 {/* Subtle ambient glow */}
                 <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-full blur-3xl -z-10" />
@@ -126,20 +126,20 @@ export function ProductShowcase() {
 
               {/* Product Content */}
               <div className="showcase-content w-full lg:w-1/2 text-center lg:text-left">
-                <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-2">
+                <p className="text-xs sm:text-sm uppercase tracking-widest text-[#d91f20] mb-2">
                   SOUTH {product.name}
                 </p>
-                <h3 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
+                <h3 className="text-2xl sm:text-3xl lg:text-5xl font-bold text-foreground mb-3 sm:mb-4">
                   {product.tagline}
                 </h3>
-                <div className="space-y-3 mt-8">
+                <div className="space-y-2 sm:space-y-3 mt-4 sm:mt-8">
                   {product.features.map((feature, i) => (
                     <div
                       key={i}
-                      className="showcase-feature flex items-center gap-3 text-muted-foreground"
+                      className="showcase-feature flex items-center justify-center lg:justify-start gap-2 sm:gap-3 text-muted-foreground"
                     >
-                      <div className="w-2 h-2 rounded-full bg-[#d91f20]" />
-                      <span className="text-lg">{feature}</span>
+                      <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#d91f20] shrink-0" />
+                      <span className="text-sm sm:text-base lg:text-lg">{feature}</span>
                     </div>
                   ))}
                 </div>

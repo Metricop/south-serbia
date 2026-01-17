@@ -105,19 +105,19 @@ export function ScrollStory() {
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#0F0F12] via-[#1E1C1D] to-[#0F0F12]" />
 
-      {/* Sticky Device */}
+      {/* Sticky Device - responsive sizing */}
       <div
         ref={deviceRef}
-        className="absolute left-0 top-0 w-1/2 h-screen hidden lg:flex items-center justify-end pr-8"
+        className="absolute left-0 top-0 w-1/2 h-screen hidden lg:flex items-center justify-end pr-4 xl:pr-8"
         style={{ perspective: '1000px' }}
       >
-        <div className="device-image relative w-[700px] h-[900px] transform-gpu" style={{ transformStyle: 'preserve-3d' }}>
+        <div className="device-image relative w-full max-w-[400px] xl:max-w-[550px] 2xl:max-w-[700px] aspect-[7/9] transform-gpu" style={{ transformStyle: 'preserve-3d' }}>
           <Image
             src="https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-ns30-robotska-totalna-stanica-prednji-pogled.webp?v=1768649894"
             alt="SOUTH NS30 Robotic Total Station"
             fill
             className="object-contain drop-shadow-2xl"
-            sizes="700px"
+            sizes="(max-width: 1280px) 400px, (max-width: 1536px) 550px, 700px"
           />
           {/* Subtle ambient glow */}
           <div className="absolute -inset-8 bg-[#d91f20]/10 rounded-full blur-3xl -z-10" />

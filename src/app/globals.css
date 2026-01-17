@@ -209,6 +209,14 @@
     font-feature-settings: "rlig" 1, "calt" 1;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    min-width: 320px;
+  }
+
+  /* Prevent horizontal overflow on all elements */
+  #__next,
+  main {
+    overflow-x: hidden;
   }
 
   /* Better focus states */
@@ -309,9 +317,40 @@
     filter: blur(60px);
   }
 
-  /* Section container */
+  /* Section container - mobile-first with safe padding */
   .section-container {
     @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+    width: 100%;
+  }
+
+  /* Responsive text utilities */
+  .text-responsive-sm {
+    @apply text-sm sm:text-base;
+  }
+
+  .text-responsive-base {
+    @apply text-base sm:text-lg;
+  }
+
+  .text-responsive-lg {
+    @apply text-lg sm:text-xl lg:text-2xl;
+  }
+
+  .text-responsive-xl {
+    @apply text-xl sm:text-2xl lg:text-3xl;
+  }
+
+  .text-responsive-2xl {
+    @apply text-2xl sm:text-3xl lg:text-4xl;
+  }
+
+  .text-responsive-3xl {
+    @apply text-3xl sm:text-4xl lg:text-5xl;
+  }
+
+  /* Touch-friendly spacing */
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px];
   }
 
   /* Pill Button - Primary */
