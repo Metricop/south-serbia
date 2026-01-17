@@ -127,13 +127,25 @@ export function ScrollStory() {
       {/* Scrolling Content */}
       <div ref={stepsRef} className="relative lg:ml-[50%] lg:w-1/2 px-6 lg:px-16">
         {/* Intro */}
-        <div className="min-h-screen flex items-center">
-          <div>
+        <div className="min-h-screen flex flex-col justify-center">
+          {/* Mobile Product Image - shown only on mobile/tablet */}
+          <div className="lg:hidden relative w-full max-w-[280px] sm:max-w-[320px] mx-auto mb-8 aspect-[7/9]">
+            <Image
+              src="https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-ns30-robotska-totalna-stanica-prednji-pogled.webp?v=1768649894"
+              alt="SOUTH NS30 Robotic Total Station"
+              fill
+              className="object-contain drop-shadow-2xl"
+              sizes="(max-width: 640px) 280px, 320px"
+            />
+            <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-full blur-3xl -z-10" />
+          </div>
+
+          <div className="text-center lg:text-left">
             <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-4">Introducing</p>
-            <h2 className="text-4xl lg:text-6xl font-bold text-foreground mb-6">
+            <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold text-foreground mb-4 sm:mb-6">
               NS30 Total Station
             </h2>
-            <p className="text-xl text-muted-foreground max-w-lg">
+            <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-lg mx-auto lg:mx-0">
               Advanced robotic total station with superior tracking performance. Scroll to discover what makes it extraordinary.
             </p>
           </div>
