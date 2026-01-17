@@ -410,14 +410,28 @@
         "later": "Kasnije / istražujem opcije"
       },
       "message": "Dodatne napomene",
-      "submit": "Pošaljite zahtjev",
-      "success": "Hvala! Vaš zahtjev za ponudu je primljen. Javićemo vam se uskoro.",
+      "submit": "Pošaljite zahtev",
+      "success": "Hvala! Vaš zahtev za ponudu je primljen. Javićemo vam se uskoro.",
       "error": "Došlo je do greške. Pokušajte ponovo."
     }
   },
   "bookDemo": {
     "title": "Zakažite demonstraciju",
     "subtitle": "Dogovorite besplatnu demonstraciju opreme uživo ili online",
+    "cards": {
+      "onsite": {
+        "title": "Demonstracija na terenu",
+        "description": "Dolazimo na vašu lokaciju sa opremom za praktično testiranje"
+      },
+      "showroom": {
+        "title": "Poseta showroom-u",
+        "description": "Posetite naš showroom u Beogradu za sveobuhvatnu demonstraciju"
+      },
+      "online": {
+        "title": "Online prezentacija",
+        "description": "Pridružite se video pozivu za prezentaciju proizvoda i odgovore na pitanja"
+      }
+    },
     "form": {
       "name": "Ime i prezime",
       "email": "Email adresa",
@@ -425,6 +439,7 @@
       "company": "Kompanija",
       "products": "Proizvodi koje želite videti",
       "demoType": "Tip demonstracije",
+      "demoTypePlaceholder": "Izaberite tip demonstracije",
       "demoTypes": {
         "onsite": "Na vašoj lokaciji",
         "showroom": "U našem showroom-u",
@@ -434,7 +449,7 @@
       "preferredTime": "Željeno vreme",
       "message": "Dodatne napomene",
       "submit": "Zakažite demo",
-      "success": "Hvala! Vaš zahtjev za demo je primljen. Javićemo vam se za potvrdu termina.",
+      "success": "Hvala! Vaš zahtev za demo je primljen. Javićemo vam se za potvrdu termina.",
       "error": "Došlo je do greške. Pokušajte ponovo."
     }
   },

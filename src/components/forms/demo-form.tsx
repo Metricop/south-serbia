@@ -83,7 +83,7 @@ export function DemoForm() {
         <Label>{t('demoType')} *</Label>
         <Select value={demoType} onValueChange={setDemoType} required>
           <SelectTrigger>
-            <SelectValue placeholder="Select demo type" />
+            <SelectValue placeholder={t('demoTypePlaceholder')} />
           </SelectTrigger>
           <SelectContent>
             <SelectItem value="onsite">{t('demoTypes.onsite')}</SelectItem>

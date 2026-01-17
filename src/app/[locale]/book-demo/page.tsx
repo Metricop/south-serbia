@@ -21,19 +21,16 @@ export default async function BookDemoPage({ params }: Props) {
 
   const demoTypes = [
     {
+      key: 'onsite',
       icon: MapPin,
-      title: 'On-site Demo',
-      description: 'We come to your location with equipment for hands-on testing',
     },
     {
+      key: 'showroom',
       icon: Users,
-      title: 'Showroom Visit',
-      description: 'Visit our Belgrade showroom for a comprehensive demonstration',
     },
     {
+      key: 'online',
       icon: Video,
-      title: 'Online Presentation',
-      description: 'Join a video call for product presentations and Q&A',
     },
   ];
 
@@ -54,8 +51,8 @@ export default async function BookDemoPage({ params }: Props) {
                       <Icon className="h-5 w-5" />
                     </div>
                     <div>
-                      <h3 className="font-semibold">{type.title}</h3>
-                      <p className="text-sm text-muted-foreground">{type.description}</p>
+                      <h3 className="font-semibold">{t(`cards.${type.key}.title`)}</h3>
+                      <p className="text-sm text-muted-foreground">{t(`cards.${type.key}.description`)}</p>
                     </div>
                   </div>
                 </GlassCard>

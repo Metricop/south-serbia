@@ -418,6 +418,20 @@
   "bookDemo": {
     "title": "Book a Demo",
     "subtitle": "Schedule a free equipment demonstration in person or online",
+    "cards": {
+      "onsite": {
+        "title": "On-site Demo",
+        "description": "We come to your location with equipment for hands-on testing"
+      },
+      "showroom": {
+        "title": "Showroom Visit",
+        "description": "Visit our Belgrade showroom for a comprehensive demonstration"
+      },
+      "online": {
+        "title": "Online Presentation",
+        "description": "Join a video call for product presentations and Q&A"
+      }
+    },
     "form": {
       "name": "Full Name",
       "email": "Email Address",
@@ -425,6 +439,7 @@
       "company": "Company",
       "products": "Products you want to see",
       "demoType": "Demo Type",
+      "demoTypePlaceholder": "Select demo type",
       "demoTypes": {
         "onsite": "At your location",
         "showroom": "In our showroom",
