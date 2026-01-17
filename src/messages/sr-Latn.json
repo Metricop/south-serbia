@@ -1,11 +1,11 @@
 {
   "metadata": {
     "title": "SOUTH Serbia | Geodetska i mjerna oprema",
-    "description": "Ovlašćeni distributer SOUTH geodetske opreme u Srbiji. GNSS prijemnici, totalne stanice, nivelmani, dronovi, LiDAR i rješenja za monitoring."
+    "description": "Ovlašćeni distributer SOUTH geodetske opreme u Srbiji. GNSS prijemnici, totalne stanice, nivelmani, dronovi, LiDAR i rešenja za monitoring."
   },
   "nav": {
     "products": "Proizvodi",
-    "solutions": "Rješenja",
+    "solutions": "Rešenja",
     "industries": "Industrije",
     "downloads": "Preuzimanja",
     "support": "Podrška",
@@ -16,24 +16,24 @@
     "bookDemo": "Zakažite demo"
   },
   "hero": {
-    "title": "Preciznost koja pokreće vaš uspjeh",
-    "subtitle": "Profesionalna geodetska oprema vrhunske tačnosti sa lokalnom podrškom, obukom i servisom u Srbiji.",
+    "title": "SOUTH geodetska oprema u Srbiji",
+    "subtitle": "Profesionalni GNSS sistemi, totalne stanice i geodetska oprema za pouzdana i precizna merenja",
     "cta": {
       "quote": "Zatražite ponudu",
       "demo": "Zakažite demo"
     },
-    "trust": {
-      "gnss": "GNSS/RTK",
+    "categories": {
+      "gnss": "GNSS / RTK prijemnici",
       "totalStations": "Totalne stanice",
-      "drones": "Dronovi",
-      "lidar": "LiDAR",
-      "monitoring": "Monitoring",
-      "marine": "Marin"
+      "levels": "Digitalni i optički niveliri",
+      "drones": "Dronovi za mapiranje",
+      "marine": "Hidrografska oprema",
+      "lidar": "LiDAR skeneri"
     }
   },
   "categories": {
     "title": "Naša ponuda",
-    "subtitle": "Kompletna rješenja za geodeziju i kartiranje",
+    "subtitle": "Kompletna rešenja za geodeziju i kartiranje",
     "gnss": {
       "title": "GNSS/RTK prijemnici",
       "description": "Visokoprecizni GNSS prijemnici za centimetarsku tačnost u realnom vremenu"
@@ -56,7 +56,7 @@
     },
     "marine": {
       "title": "Marin oprema",
-      "description": "Hidrološka i batimetrijska rješenja za istraživanje vodenih površina"
+      "description": "Hidrološka i batimetrijska rešenja za istraživanje vodenih površina"
     },
     "monitoring": {
       "title": "Monitoring sistemi",
@@ -69,31 +69,31 @@
   },
   "whySouth": {
     "title": "Zašto SOUTH Serbia?",
-    "subtitle": "Više od prodaje opreme - vaš partner u uspjehu",
+    "subtitle": "Više od prodaje opreme — pouzdan partner za geodetske i inženjerske projekte u Srbiji. Kombinujemo globalnu tehnologiju brenda SOUTH sa lokalnom podrškom, stručnim savetovanjem i fleksibilnim uslovima saradnje.",
     "items": {
       "localSupport": {
         "title": "Lokalna podrška",
-        "description": "Tim stručnjaka u Srbiji dostupan za tehničku pomoć i savjetovanje"
+        "description": "Tim stručnjaka u Srbiji dostupan za tehničku podršku, savetovanje i brzu pomoć tokom rada na terenu."
       },
-      "training": {
-        "title": "Obuka i certifikacija",
-        "description": "Profesionalni treninzi za maksimalno iskorištenje vaše opreme"
+      "flexiblePayment": {
+        "title": "Fleksibilni modeli plaćanja",
+        "description": "Mogućnost odloženog plaćanja i finansiranja opreme kroz prilagođene lizing opcije, u skladu sa potrebama vašeg poslovanja."
       },
       "fastDelivery": {
         "title": "Brza isporuka",
-        "description": "Oprema na lageru spremna za hitne isporuke širom Srbije"
+        "description": "Oprema dostupna na lageru ili sa kratkim rokovima isporuke, spremna za hitne projekte širom Srbije."
       },
       "warranty": {
         "title": "Garancija i servis",
-        "description": "Ovlašćeni servisni centar sa originalnim rezervnim dijelovima"
+        "description": "Ovlašćeni servis i podrška uz originalne rezervne delove, osiguravaju pouzdan i dugotrajan rad opreme."
       },
       "expertise": {
         "title": "Stručnost",
-        "description": "Dekade iskustva u geodeziji i geoinformatici"
+        "description": "Dugogodišnje iskustvo u geodeziji, kartiranju i inženjerskim projektima, uz razumevanje realnih potreba na terenu."
       },
       "partnership": {
         "title": "Partnerstvo",
-        "description": "Dugoročna podrška i savjetovanje za vaše projekte"
+        "description": "Dugoročna saradnja, tehnička podrška i savetovanje tokom celog životnog ciklusa opreme."
       }
     }
   },
@@ -105,30 +105,37 @@
   },
   "industries": {
     "title": "Industrije koje opslužujemo",
-    "subtitle": "Rješenja prilagođena vašim potrebama",
+    "subtitle": "Pouzdana geodetska rešenja prilagođena realnim potrebama profesionalaca u građevinarstvu, infrastrukturi, katastru i specijalizovanim inženjerskim projektima u Srbiji.",
+    "learnMore": "Saznajte više",
     "construction": {
       "title": "Građevinarstvo",
-      "description": "Precizna iskolčenja, praćenje gradnje i kontrola kvaliteta"
+      "subtitle": "Geodetska oprema za građevinarstvo",
+      "description": "Precizna GNSS i totalna rešenja za iskolčenje objekata, kontrolu izvođenja radova, as-built snimanja i nadzor kvaliteta na svim vrstama građevinskih projekata u Srbiji."
+    },
+    "cadastre": {
+      "title": "Katastarska geodezija",
+      "subtitle": "Oprema za katastarsku i inženjersku geodeziju",
+      "description": "GNSS RTK sistemi, totalne stanice i niveliri za katastarska merenja, parcelaciju, obnovu premera i izradu geodetsko-tehničke dokumentacije u skladu sa propisima Republike Srbije."
+    },
+    "hydro": {
+      "title": "Hidrografija i vodoprivreda",
+      "subtitle": "Hidrografska i batimetrijska merenja",
+      "description": "Specijalizovana GNSS i autonomna rešenja za batimetriju, regulaciju vodotokova, akumulacije, kanale i hidrotehničke projekte."
     },
     "infrastructure": {
       "title": "Infrastruktura",
-      "description": "Projektovanje i nadzor puteva, mostova i tunela"
+      "subtitle": "Geodetska rešenja za infrastrukturne projekte",
+      "description": "Napredna geodetska oprema za projektovanje, izgradnju i kontrolu puteva, železnica, mostova i tunela, uz visoku tačnost i pouzdanost na velikim trasama."
     },
     "mining": {
-      "title": "Rudarstvo",
-      "description": "Volumetrija, praćenje iskopa i sigurnosni monitoring"
+      "title": "Rudarstvo i kamenolomi",
+      "subtitle": "Geodetska oprema za rudarstvo i kamenolome",
+      "description": "Rešenja za volumetriju iskopa, praćenje kosina, kontrolu napredovanja radova i 3D dokumentaciju u površinskim kopovima i kamenolomima."
     },
-    "hydro": {
-      "title": "Hidrografija",
-      "description": "Batimetrija, mapiranje dna i hidrološka istraživanja"
-    },
-    "utilities": {
-      "title": "Komunalne djelatnosti",
-      "description": "Kartiranje podzemnih instalacija i asset management"
-    },
-    "agriculture": {
-      "title": "Precizna poljoprivreda",
-      "description": "Navođenje mašina i mapiranje prinosa"
+    "geodetic": {
+      "title": "Geodetske i projektantske firme",
+      "subtitle": "Rešenja za profesionalne geodetske firme",
+      "description": "Kompletna oprema za svakodnevni rad geodetskih i projektantskih kancelarija – od terenskih merenja do precizne obrade i kontrole podataka."
     }
   },
   "downloadCta": {
@@ -139,8 +146,29 @@
     "orDownload": "ili preuzmite direktno bez registracije"
   },
   "testimonials": {
-    "title": "Šta kažu naši klijenti",
-    "subtitle": "Više od 500 zadovoljnih korisnika u Srbiji"
+    "title": "Šta kažu naši klijenti širom sveta",
+    "subtitle": "Više stotina profesionalnih korisnika u Evropi, Aziji i na Bliskom istoku oslanja se na SOUTH rešenja.",
+    "trustedBy": "Veruju nam vodeće kompanije",
+    "items": {
+      "testimonial1": {
+        "quote": "Izuzetna preciznost opreme i pouzdana tehnička podrška. SOUTH GNSS sistemi su značajno unapredili našu efikasnost na terenu.",
+        "author": "Michael R.",
+        "role": "Senior Survey Engineer",
+        "company": "GeoAxis Consulting (Germany)"
+      },
+      "testimonial2": {
+        "quote": "Koristimo SOUTH totalne stanice i GNSS prijemnike na infrastrukturnim projektima velikih razmera. Stabilnost i tačnost sistema su na visokom profesionalnom nivou.",
+        "author": "Luca B.",
+        "role": "Head of Surveying",
+        "company": "TerraBuild Group (Italy)"
+      },
+      "testimonial3": {
+        "quote": "Brza isporuka, kvalitetna oprema i jasna tehnička dokumentacija. SOUTH je dugoročni partner na našim projektima mapiranja i monitoringa.",
+        "author": "Ahmad K.",
+        "role": "Project Director",
+        "company": "Horizon Mapping Solutions (UAE)"
+      }
+    }
   },
   "faq": {
     "title": "Često postavljana pitanja",
@@ -201,8 +229,9 @@
       "service": "Servis"
     },
     "copyright": "© {year} SOUTH Serbia. Sva prava zadržana.",
-    "privacy": "Privatnost",
-    "terms": "Uslovi korištenja"
+    "privacy": "Politika privatnosti",
+    "cookies": "Kolačići",
+    "terms": "Uslovi korišćenja"
   },
   "products": {
     "title": "Proizvodi",
@@ -218,11 +247,11 @@
     "requestQuote": "Zatražite ponudu za ovaj proizvod"
   },
   "solutions": {
-    "title": "Rješenja",
-    "subtitle": "Kompletna rješenja za vaše profesionalne potrebe",
+    "title": "Rešenja",
+    "subtitle": "Kompletna rešenja za vaše profesionalne potrebe",
     "surveying": {
       "title": "Geodetska mjerenja",
-      "description": "Kompletna rješenja za terenska mjerenja i iskolčenja sa GNSS i totalnim stanicama"
+      "description": "Kompletna rešenja za terenska mjerenja i iskolčenja sa GNSS i totalnim stanicama"
     },
     "mapping": {
       "title": "Kartiranje i GIS",
@@ -278,7 +307,7 @@
       },
       "troubleshooting": {
         "title": "Rješavanje problema",
-        "description": "Odgovori na najčešće tehničke probleme i njihova rješenja"
+        "description": "Odgovori na najčešće tehničke probleme i njihova rešenja"
       }
     },
     "warranty": {
@@ -309,7 +338,7 @@
   "about": {
     "title": "O nama",
     "subtitle": "SOUTH Serbia - Vaš partner u geodeziji",
-    "intro": "SOUTH Serbia je ovlašćeni distributer SOUTH geodetske i mjerne opreme za teritoriju Srbije. Sa višegodišnjim iskustvom u geodeziji i geoinformatici, pružamo kompletna rješenja za profesionalce.",
+    "intro": "SOUTH Serbia je ovlašćeni distributer SOUTH geodetske i mjerne opreme za teritoriju Srbije. Sa višegodišnjim iskustvom u geodeziji i geoinformatici, pružamo kompletna rešenja za profesionalce.",
     "mission": {
       "title": "Naša misija",
       "description": "Omogućiti geodetskim i građevinskim profesionalcima pristup vrhunskoj tehnologiji uz lokalnu podršku i ekspertizu."
@@ -425,5 +454,140 @@
     "filter": "Filtriraj",
     "sort": "Sortiraj",
     "all": "Sve"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Politika privatnosti",
+      "lastUpdated": "Poslednja izmena: januar 2026.",
+      "intro": "SOUTH Serbia posvećena je zaštiti vaše privatnosti. Ova politika opisuje kako prikupljamo, koristimo i štitimo vaše lične podatke kada koristite našu veb stranicu i usluge.",
+      "sections": {
+        "dataCollection": {
+          "title": "Podaci koje prikupljamo",
+          "content": "Prikupljamo sledeće vrste podataka:",
+          "items": {
+            "contact": "Kontakt informacije (ime, email, telefon, naziv kompanije) koje nam dostavljate putem formi",
+            "technical": "Tehničke podatke (IP adresa, tip pregledača, operativni sistem) automatski prikupljene prilikom posete",
+            "usage": "Podatke o korišćenju (stranice koje posećujete, vreme provedeno na sajtu, interakcije)"
+          }
+        },
+        "dataUse": {
+          "title": "Kako koristimo vaše podatke",
+          "content": "Vaše podatke koristimo za:",
+          "items": {
+            "service": "Pružanje usluga i odgovaranje na vaše upite",
+            "communication": "Slanje informacija o proizvodima, uslugama i promocijama",
+            "improvement": "Poboljšanje naše veb stranice i korisničkog iskustva",
+            "legal": "Ispunjavanje zakonskih obaveza"
+          }
+        },
+        "dataSharing": {
+          "title": "Deljenje podataka",
+          "content": "Ne prodajemo vaše lične podatke trećim stranama. Podatke možemo deliti sa pouzdanim partnerima koji nam pomažu u pružanju usluga, uvek u skladu sa ovom politikom privatnosti i važećim zakonima."
+        },
+        "dataSecurity": {
+          "title": "Sigurnost podataka",
+          "content": "Primenjujemo odgovarajuće tehničke i organizacione mere za zaštitu vaših podataka od neovlašćenog pristupa, gubitka ili zloupotrebe. Naši sistemi su zaštićeni savremenim bezbednosnim protokolima."
+        },
+        "rights": {
+          "title": "Vaša prava",
+          "content": "U skladu sa Zakonom o zaštiti podataka o ličnosti Republike Srbije, imate pravo da:",
+          "items": {
+            "access": "Zatražite uvid u podatke koje imamo o vama",
+            "correction": "Zatražite ispravku netačnih podataka",
+            "deletion": "Zatražite brisanje vaših podataka",
+            "objection": "Uložite prigovor na obradu vaših podataka"
+          }
+        },
+        "contact": {
+          "title": "Kontakt",
+          "content": "Za sva pitanja vezana za privatnost, obratite nam se na info@south.rs ili pozovite +381 11 123 4567."
+        }
+      }
+    },
+    "terms": {
+      "title": "Uslovi korišćenja",
+      "lastUpdated": "Poslednja izmena: januar 2026.",
+      "intro": "Dobrodošli na SOUTH Serbia. Korišćenjem naše veb stranice i usluga, prihvatate sledeće uslove. Molimo vas da ih pažljivo pročitate.",
+      "sections": {
+        "acceptance": {
+          "title": "Prihvatanje uslova",
+          "content": "Pristupanjem i korišćenjem ove veb stranice, potvrđujete da ste pročitali, razumeli i prihvatili ove uslove korišćenja. Ako se ne slažete sa bilo kojim delom uslova, ne biste trebali koristiti našu stranicu."
+        },
+        "services": {
+          "title": "Naše usluge",
+          "content": "SOUTH Serbia pruža informacije o geodetskoj opremi, prodaju opreme, tehničku podršku, servisne usluge i obuku. Zadržavamo pravo da u bilo kom trenutku izmenimo ili ukinemo bilo koju uslugu bez prethodne najave."
+        },
+        "products": {
+          "title": "Proizvodi i narudžbine",
+          "content": "Informacije o proizvodima na našoj stranici su informativne prirode. Za tačne cene i dostupnost, kontaktirajte nas direktno.",
+          "items": {
+            "availability": "Dostupnost proizvoda podložna je promeni bez prethodne najave",
+            "pricing": "Cene su podložne promeni i potvrđuju se pri naručivanju",
+            "warranty": "Garancijski uslovi definisani su za svaki proizvod posebno"
+          }
+        },
+        "intellectualProperty": {
+          "title": "Intelektualna svojina",
+          "content": "Sav sadržaj na ovoj stranici, uključujući tekstove, slike, logotipe i softver, vlasništvo je SOUTH Serbia ili naših licencodavaca. Neovlašćeno kopiranje, distribucija ili modifikacija sadržaja je strogo zabranjeno."
+        },
+        "liability": {
+          "title": "Ograničenje odgovornosti",
+          "content": "SOUTH Serbia ne odgovara za bilo kakvu direktnu, indirektnu ili posledičnu štetu nastalu korišćenjem naše veb stranice. Trudimo se da sve informacije budu tačne, ali ne garantujemo potpunost ili ažurnost sadržaja."
+        },
+        "governing": {
+          "title": "Merodavno pravo",
+          "content": "Ovi uslovi regulisani su zakonima Republike Srbije. Za sve sporove nadležni su sudovi u Beogradu."
+        },
+        "changes": {
+          "title": "Izmene uslova",
+          "content": "Zadržavamo pravo da izmenimo ove uslove u bilo kom trenutku. Nastavkom korišćenja stranice nakon izmena, prihvatate nove uslove."
+        },
+        "contact": {
+          "title": "Kontakt",
+          "content": "Za pitanja vezana za uslove korišćenja, kontaktirajte nas na info@south.rs."
+        }
+      }
+    },
+    "cookies": {
+      "title": "Politika kolačića",
+      "lastUpdated": "Poslednja izmena: januar 2026.",
+      "intro": "Ova veb stranica koristi kolačiće kako bi vam pružila bolje korisničko iskustvo. Ovde možete saznati više o tome šta su kolačići i kako ih koristimo.",
+      "sections": {
+        "what": {
+          "title": "Šta su kolačići?",
+          "content": "Kolačići su male tekstualne datoteke koje se čuvaju na vašem uređaju kada posetite veb stranicu. Oni pomažu stranici da zapamti vaše postavke i preference, čineći vaše sledeće posete efikasnijim."
+        },
+        "types": {
+          "title": "Vrste kolačića koje koristimo",
+          "content": "Na našoj stranici koristimo sledeće vrste kolačića:",
+          "items": {
+            "essential": {
+              "name": "Neophodni kolačići",
+              "description": "Ovi kolačići su neophodni za funkcionisanje stranice. Omogućavaju osnovne funkcije kao što su navigacija i pristup bezbednim delovima stranice."
+            },
+            "analytics": {
+              "name": "Analitički kolačići",
+              "description": "Pomažu nam da razumemo kako posetioci koriste našu stranicu, koje stranice posećuju najčešće i da li nailaze na greške. Ovi podaci nam pomažu da poboljšamo stranicu."
+            },
+            "functional": {
+              "name": "Funkcionalni kolačići",
+              "description": "Omogućavaju poboljšanu funkcionalnost i personalizaciju, kao što su pamćenje vašeg jezika i regiona."
+            }
+          }
+        },
+        "management": {
+          "title": "Upravljanje kolačićima",
+          "content": "Možete kontrolisati i brisati kolačiće putem postavki vašeg pregledača. Napomena: isključivanje kolačića može uticati na funkcionalnost stranice."
+        },
+        "thirdParty": {
+          "title": "Kolačići trećih strana",
+          "content": "Neki kolačići mogu biti postavljeni od strane trećih strana (npr. Google Analytics) za analizu posećenosti. Ovi partneri imaju sopstvene politike privatnosti."
+        },
+        "contact": {
+          "title": "Kontakt",
+          "content": "Za pitanja o kolačićima, kontaktirajte nas na info@south.rs."
+        }
+      }
+    }
   }
 }

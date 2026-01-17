@@ -9,7 +9,7 @@ const pillButtonVariants = cva(
     variants: {
       variant: {
         default:
-          'bg-gradient-to-r from-[#D4754B] to-[#DA8F65] text-[#0F0F12] shadow-[0_4px_16px_rgba(212,117,75,0.3)] hover:shadow-[0_6px_24px_rgba(212,117,75,0.4)] hover:-translate-y-0.5 active:translate-y-0',
+          'bg-gradient-to-r from-[#d91f20] to-[#e54647] text-white shadow-[0_4px_16px_rgba(217,31,32,0.3)] hover:shadow-[0_6px_24px_rgba(217,31,32,0.4)] hover:-translate-y-0.5 active:translate-y-0',
         secondary:
           'bg-[rgba(255,255,255,0.06)] backdrop-blur-sm border border-[rgba(255,255,255,0.12)] text-foreground hover:bg-[rgba(255,255,255,0.12)] hover:border-[rgba(255,255,255,0.2)]',
         ghost:

@@ -7,7 +7,6 @@ import {
   FeaturedProducts,
   ProductShowcase,
   Industries,
-  DownloadCTA,
   Testimonials,
   FAQ,
   FinalCTA,
@@ -30,7 +29,6 @@ export default async function HomePage({ params }: Props) {
       <FeaturedProducts />
       <ProductShowcase />
       <Industries />
-      <DownloadCTA />
       <Testimonials />
       <FAQ />
       <FinalCTA />

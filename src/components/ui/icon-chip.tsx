@@ -7,7 +7,7 @@ const iconChipVariants = cva(
   {
     variants: {
       variant: {
-        default: 'bg-[rgba(212,117,75,0.15)] text-[#D4754B] hover:bg-[rgba(212,117,75,0.25)]',
+        default: 'bg-[rgba(217,31,32,0.15)] text-[#d91f20] hover:bg-[rgba(217,31,32,0.25)]',
         muted: 'bg-[rgba(255,255,255,0.06)] text-muted-foreground hover:bg-[rgba(255,255,255,0.1)]',
         glass: 'bg-[rgba(255,255,255,0.06)] backdrop-blur-sm border border-[rgba(255,255,255,0.12)] text-foreground',
       },

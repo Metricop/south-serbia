@@ -9,10 +9,10 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Image from 'next/image';
 import {
   Headphones,
-  GraduationCap,
+  CreditCard,
   Truck,
-  Shield,
-  Users,
+  ShieldCheck,
+  Award,
   Handshake,
 } from 'lucide-react';
 
@@ -20,10 +20,10 @@ gsap.registerPlugin(ScrollTrigger);
 
 const items = [
   { key: 'localSupport', icon: Headphones },
-  { key: 'training', icon: GraduationCap },
+  { key: 'flexiblePayment', icon: CreditCard },
   { key: 'fastDelivery', icon: Truck },
-  { key: 'warranty', icon: Shield },
-  { key: 'expertise', icon: Users },
+  { key: 'warranty', icon: ShieldCheck },
+  { key: 'expertise', icon: Award },
   { key: 'partnership', icon: Handshake },
 ];
 
@@ -120,7 +120,7 @@ export function WhySouth() {
       >
         <div className="relative w-full h-full rounded-3xl overflow-hidden border border-[rgba(255,255,255,0.1)] shadow-2xl shadow-black/40 transform-gpu">
           <Image
-            src="https://placehold.co/300x400/1E1C1D/D4754B?text=GNSS+Receiver"
+            src="https://placehold.co/300x400/1E1C1D/d91f20?text=GNSS+Receiver"
             alt="SOUTH GNSS Receiver"
             fill
             className="object-cover"
@@ -129,7 +129,7 @@ export function WhySouth() {
           <div className="absolute inset-0 bg-gradient-to-t from-[rgba(15,15,18,0.8)] via-transparent to-transparent" />
         </div>
         {/* Glow effect */}
-        <div className="absolute -inset-8 bg-[#D4754B]/15 rounded-full blur-3xl -z-10" />
+        <div className="absolute -inset-8 bg-[#d91f20]/15 rounded-full blur-3xl -z-10" />
       </div>
 
       <div className="section-container relative z-10">
@@ -142,7 +142,7 @@ export function WhySouth() {
             const Icon = item.icon;
             return (
               <GlassCard key={item.key} className="text-center group" hover>
-                <div className="inline-flex p-5 rounded-full bg-[rgba(212,117,75,0.1)] border border-[rgba(212,117,75,0.2)] text-[#D4754B] mb-4 group-hover:scale-110 group-hover:bg-[rgba(212,117,75,0.15)] transition-all duration-300">
+                <div className="inline-flex p-5 rounded-full bg-white border border-[rgba(255,255,255,0.3)] text-[#d91f20] mb-4 group-hover:scale-110 group-hover:bg-[rgba(255,255,255,0.9)] transition-all duration-300 shadow-lg shadow-black/10">
                   <Icon className="h-10 w-10" />
                 </div>
                 <h3 className="text-lg font-semibold mb-2 text-foreground">

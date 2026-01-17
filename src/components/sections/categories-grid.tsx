@@ -6,28 +6,16 @@ import { SectionHeader } from '@/components/shared/section-header';
 import { CategoryCard } from '@/components/shared/category-card';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import {
-  Satellite,
-  Target,
-  Ruler,
-  Plane,
-  ScanLine,
-  Anchor,
-  Activity,
-  Monitor,
-} from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const categories = [
-  { key: 'gnss', icon: Satellite, href: '/products?category=gnss-rtk' },
-  { key: 'totalStations', icon: Target, href: '/products?category=total-stations' },
-  { key: 'levels', icon: Ruler, href: '/products?category=levels' },
-  { key: 'drones', icon: Plane, href: '/products?category=drones' },
-  { key: 'lidar', icon: ScanLine, href: '/products?category=lidar' },
-  { key: 'marine', icon: Anchor, href: '/products?category=marine' },
-  { key: 'monitoring', icon: Activity, href: '/products?category=monitoring' },
-  { key: 'software', icon: Monitor, href: '/products?category=software' },
+  { key: 'gnss', image: '/images/147.png', href: '/products?category=gnss-rtk' },
+  { key: 'totalStations', image: '/images/152.png', href: '/products?category=total-stations' },
+  { key: 'levels', image: '/images/148.png', href: '/products?category=levels' },
+  { key: 'drones', image: '/images/149.png', href: '/products?category=drones' },
+  { key: 'marine', image: '/images/150.png', href: '/products?category=marine' },
+  { key: 'lidar', image: '/images/151.png', href: '/products?category=lidar' },
 ];
 
 export function CategoriesGrid() {
@@ -77,13 +65,13 @@ export function CategoriesGrid() {
           <SectionHeader title={t('title')} subtitle={t('subtitle')} />
         </div>
 
-        <div ref={gridRef} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div ref={gridRef} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {categories.map((category) => (
             <CategoryCard
               key={category.key}
               title={t(`${category.key}.title`)}
               description={t(`${category.key}.description`)}
-              icon={category.icon}
+              image={category.image}
               href={category.href}
             />
           ))}

@@ -11,31 +11,12 @@ import { Building2, Quote } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const testimonials = [
-  {
-    quote: 'Excellent equipment and outstanding local support. The SOUTH team in Serbia resolved our technical issues within hours.',
-    author: 'Milan P.',
-    company: 'GeoTech Solutions',
-    role: 'Survey Manager',
-  },
-  {
-    quote: 'We equipped our entire team with SOUTH GNSS receivers. The accuracy and reliability have exceeded our expectations.',
-    author: 'Ana S.',
-    company: 'BuildRight Construction',
-    role: 'Chief Surveyor',
-  },
-  {
-    quote: 'Professional training and fast delivery. SOUTH Serbia is our trusted partner for all surveying equipment needs.',
-    author: 'Marko N.',
-    company: 'InfraMap d.o.o.',
-    role: 'Director',
-  },
-];
+const testimonialKeys = ['testimonial1', 'testimonial2', 'testimonial3'];
 
 const clientLogos = [
-  'GeoTech Solutions',
-  'BuildRight',
-  'InfraMap',
+  'GeoAxis Consulting',
+  'TerraBuild Group',
+  'Horizon Mapping',
   'SurveyPro',
   'TerraScan',
   'MapWorks',
@@ -106,22 +87,22 @@ export function Testimonials() {
         </div>
 
         <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16" style={{ perspective: '1000px' }}>
-          {testimonials.map((testimonial, index) => (
-            <GlassCard key={index} className="flex flex-col group" hover>
-              <Quote className="h-10 w-10 text-[rgba(212,117,75,0.3)] mb-4 group-hover:text-[rgba(212,117,75,0.5)] transition-colors duration-300" />
+          {testimonialKeys.map((key) => (
+            <GlassCard key={key} className="flex flex-col group" hover>
+              <Quote className="h-10 w-10 text-[rgba(217,31,32,0.3)] mb-4 group-hover:text-[rgba(217,31,32,0.5)] transition-colors duration-300" />
               <p className="text-sm text-muted-foreground flex-1 mb-6 leading-relaxed">
-                &quot;{testimonial.quote}&quot;
+                {t(`items.${key}.quote`)}
               </p>
               <div className="flex items-center gap-3">
-                <div className="h-12 w-12 rounded-full bg-[rgba(212,117,75,0.1)] border border-[rgba(212,117,75,0.2)] flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-base font-semibold text-[#D4754B]">
-                    {testimonial.author.charAt(0)}
+                <div className="h-12 w-12 rounded-full bg-[rgba(217,31,32,0.1)] border border-[rgba(217,31,32,0.2)] flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-base font-semibold text-[#d91f20]">
+                    {t(`items.${key}.author`).charAt(0)}
                   </span>
                 </div>
                 <div>
-                  <p className="font-medium text-sm text-foreground">{testimonial.author}</p>
+                  <p className="font-medium text-sm text-foreground">{t(`items.${key}.author`)}</p>
                   <p className="text-xs text-muted-foreground">
-                    {testimonial.role}, {testimonial.company}
+                    {t(`items.${key}.role`)}, {t(`items.${key}.company`)}
                   </p>
                 </div>
               </div>
@@ -131,13 +112,13 @@ export function Testimonials() {
 
         <div ref={logosRef} className="border-t border-[rgba(255,255,255,0.06)] pt-12">
           <p className="text-center text-xs uppercase tracking-widest text-muted-foreground mb-8">
-            Trusted by leading companies
+            {t('trustedBy')}
           </p>
           <Ticker speed={40} pauseOnHover gap={48}>
             {clientLogos.map((logo, index) => (
               <div
                 key={index}
-                className="h-12 px-6 flex items-center justify-center text-muted-foreground border border-[rgba(255,255,255,0.06)] rounded-full bg-[rgba(255,255,255,0.03)] hover:border-[rgba(212,117,75,0.2)] hover:text-foreground transition-all duration-200 whitespace-nowrap"
+                className="h-12 px-6 flex items-center justify-center text-muted-foreground border border-[rgba(255,255,255,0.06)] rounded-full bg-[rgba(255,255,255,0.03)] hover:border-[rgba(217,31,32,0.2)] hover:text-foreground transition-all duration-200 whitespace-nowrap"
               >
                 <Building2 className="h-5 w-5 mr-2" />
                 <span className="text-sm font-medium">{logo}</span>

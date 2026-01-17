@@ -19,20 +19,20 @@ Marketing website for SOUTH Serbia (south.rs) - the Serbian branch of SOUTH Surv
 - **Background:** `#0F0F12` (deep charcoal)
 - **Background 2:** `#1E1C1D` (elevated surfaces)
 - **Foreground:** `#EAE2DE` (warm cream text)
-- **Primary:** `#D4754B` (warm orange - SOUTH brand)
-- **Accent:** `#DA8F65` (secondary orange)
+- **Primary:** `#d91f20` (SOUTH red - brand color)
+- **Accent:** `#e54647` (lighter red)
 - **Muted foreground:** `rgba(234, 226, 222, 0.72)`
-- **Destructive:** `#E5484D` (SOUTH red)
+- **Destructive:** `#E5484D`
 
 ### Light Mode
 - **Background:** `#FAF9F8`
 - **Foreground:** `#1E1C1D`
-- **Primary:** `#C4663D`
+- **Primary:** `#c41c1d`
 - **Card foreground:** `#1E1C1D` (dark text on light cards)
 
 ### Key Design Decisions
 1. **Glass morphism** - Cards use backdrop blur with semi-transparent backgrounds
-2. **Warm orange accents** - All interactive elements use the SOUTH brand orange
+2. **SOUTH red accents** - All interactive elements use the SOUTH brand red (#d91f20)
 3. **Theme-aware text** - Use `text-foreground` and `text-muted-foreground` for automatic theme adaptation
 4. **Pill-shaped buttons** - Rounded-full buttons throughout
 
@@ -56,6 +56,41 @@ src/
 ```
 
 ## Recent Changes (January 2026)
+
+### Hero Section Redesign
+- **Video background** from Shopify CDN with 75% dark overlay
+- **Layout restructuring**: Heading/subtitle at top, CTA buttons in middle (38% from top), category circles below (80% - 200px)
+- **Category circles** with product images linking to product categories
+- **Larger CTA buttons** using new `2xl` size
+- **MagneticButton** wrapper for hover effects
+
+### Why SOUTH Section
+- **White icon circles** with subtle shadow for contrast
+- Six trust features: Local Support, Flexible Payment, Fast Delivery, Warranty, Expertise, Partnership
+
+### Downloads Page
+- Updated with **27 actual PDF links** from Shopify CDN
+- Categories: GNSS Receivers, Total Stations, Data Collectors, LiDAR, Marine/USV, Levels
+- Links open in new browser tab
+
+### Legal Modals
+- Created `LegalModal` component (`src/components/shared/legal-modal.tsx`)
+- **Privacy Policy**, **Terms of Service**, **Cookie Policy** content
+- Full Serbian (sr-Latn) and English translations
+- Integrated into footer as modal triggers
+
+### Industries Section
+- Updated with 6 industries: Construction, Cadastre, Hydro, Infrastructure, Mining, Geodetic
+- New card structure with H3 subtitles for SEO
+- Full translations with detailed descriptions
+
+### Testimonials
+- Updated with international clients (Germany, Italy, UAE)
+- Translation-driven content structure
+
+### Button Sizes
+- Added `2xl` size: `h-14 px-10 text-lg`
+- Added `3xl` size: `h-16 px-12 text-xl`
 
 ### Animation System (GSAP + ScrollTrigger)
 Added comprehensive scroll-based animations inspired by voltpile.com:
@@ -95,14 +130,14 @@ Added comprehensive scroll-based animations inspired by voltpile.com:
 11. FinalCTA (scale/glow effects)
 
 ### UI Refactor - Brand Colors
-- Migrated from cyan/blue to warm orange palette
+- Updated to SOUTH brand red (#d91f20) palette
 - Updated all components to use SOUTH brand colors
 - Fixed text contrast issues throughout
 
 ### Background System
 - `GlowBackdrop` component uses `/images/southserbia.webp` as main background
 - 25% opacity with dark gradient overlay for text contrast
-- Orange glow effects at bottom of viewport
+- Red glow effects at bottom of viewport
 
 ### Text Contrast Fixes
 All card components now use theme-aware classes:
@@ -128,11 +163,11 @@ All card components now use theme-aware classes:
 
 ### GlowBackdrop (`src/components/ui/glow-backdrop.tsx`)
 - Shows southserbia.webp background image
-- Orange glow effects
+- Red glow effects
 - Used in locale layout
 
 ### Button Variants
-- `default` - Orange gradient with dark text
+- `default` - Red gradient with white text
 - `secondary` - Glass style with light text
 - `outline` - Transparent with border
 - `ghost` - No background
@@ -168,3 +203,14 @@ npm run lint     # ESLint check
 - `en` - English
 
 Translation files are in `src/messages/`.
+
+## Additional Files
+
+### websitecopy.md
+Superprompt for creating a Metricop-style one-pager B2B surveying equipment website. Contains:
+- Complete design system (colors, typography, spacing)
+- Component specifications
+- One-pager section structure with anchor navigation
+- GSAP animation examples
+- Scroll spy implementation
+- File structure for single-page app

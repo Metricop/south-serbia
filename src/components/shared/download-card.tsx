@@ -59,7 +59,7 @@ export function DownloadCard({ download, labels }: DownloadCardProps) {
           </div>
           <div className="mt-4">
             <Button asChild size="sm" variant="outline">
-              <a href={download.url} download>
+              <a href={download.url} target="_blank" rel="noopener noreferrer">
                 <DownloadIcon className="mr-2 h-4 w-4" />
                 {labels.download}
               </a>

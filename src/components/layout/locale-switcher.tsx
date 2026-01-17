@@ -24,8 +24,8 @@ export function LocaleSwitcher() {
 
   return (
     <Select value={locale} onValueChange={handleLocaleChange}>
-      <SelectTrigger className="w-auto h-9 gap-1.5 border-[rgba(255,255,255,0.08)] bg-transparent px-3 hover:bg-[rgba(255,255,255,0.06)] text-[#A39E9A] hover:text-[#EAE2DE]">
-        <Globe className="h-4 w-4" />
+      <SelectTrigger className="w-auto h-auto gap-1 !border-0 !bg-transparent !backdrop-blur-none !p-0 !shadow-none !ring-0 focus:!ring-0 focus-visible:!ring-0 focus-visible:!border-0 !rounded-none text-[#a0a0a0] hover:text-white text-xs [&>svg:last-child]:h-3 [&>svg:last-child]:w-3 [&>svg:last-child]:opacity-70">
+        <Globe className="h-3 w-3" />
         <SelectValue />
       </SelectTrigger>
       <SelectContent align="end">

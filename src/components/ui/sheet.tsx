@@ -74,7 +74,7 @@ function SheetContent({
         {...props}
       >
         {children}
-        <SheetPrimitive.Close className="absolute top-4 right-4 rounded-full p-2 opacity-70 transition-all hover:opacity-100 hover:bg-[rgba(255,255,255,0.08)] focus:ring-2 focus:ring-[#D4754B] focus:ring-offset-2 focus:ring-offset-[#0F0F12] focus:outline-hidden disabled:pointer-events-none text-[#A39E9A] hover:text-[#EAE2DE]">
+        <SheetPrimitive.Close className="absolute top-4 right-4 rounded-full p-2 opacity-70 transition-all hover:opacity-100 hover:bg-[rgba(255,255,255,0.08)] focus:ring-2 focus:ring-[#d91f20] focus:ring-offset-2 focus:ring-offset-[#0F0F12] focus:outline-hidden disabled:pointer-events-none text-[#A39E9A] hover:text-[#EAE2DE]">
           <XIcon className="size-4" />
           <span className="sr-only">Close</span>
         </SheetPrimitive.Close>

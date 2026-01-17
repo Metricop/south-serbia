@@ -95,7 +95,7 @@ export function EquipmentBackdrop({ className }: { className?: string }) {
       <div
         className="absolute top-[8%] left-[3%] w-32 h-40 md:w-48 md:h-56 opacity-[0.04] blur-xl"
         style={{
-          background: 'radial-gradient(ellipse at center, #D4754B 0%, transparent 70%)',
+          background: 'radial-gradient(ellipse at center, #d91f20 0%, transparent 70%)',
           borderRadius: '30% 70% 70% 30% / 30% 30% 70% 70%',
         }}
       />
@@ -104,7 +104,7 @@ export function EquipmentBackdrop({ className }: { className?: string }) {
       <div
         className="absolute top-[35%] right-[5%] w-36 h-48 md:w-52 md:h-64 opacity-[0.05] blur-xl"
         style={{
-          background: 'radial-gradient(ellipse at center, #DA8F65 0%, transparent 70%)',
+          background: 'radial-gradient(ellipse at center, #e54647 0%, transparent 70%)',
           clipPath: 'polygon(50% 0%, 100% 35%, 85% 100%, 15% 100%, 0% 35%)',
         }}
       />
@@ -113,7 +113,7 @@ export function EquipmentBackdrop({ className }: { className?: string }) {
       <div
         className="absolute bottom-[12%] left-[10%] w-48 h-24 md:w-72 md:h-36 opacity-[0.04] blur-xl"
         style={{
-          background: 'radial-gradient(ellipse at center, #D4754B 0%, transparent 70%)',
+          background: 'radial-gradient(ellipse at center, #d91f20 0%, transparent 70%)',
         }}
       />
 

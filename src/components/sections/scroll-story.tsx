@@ -113,9 +113,9 @@ export function ScrollStory() {
       >
         <div className="device-image relative w-80 h-[500px] transform-gpu" style={{ transformStyle: 'preserve-3d' }}>
           {/* Device frame */}
-          <div className="absolute inset-0 rounded-3xl overflow-hidden border-2 border-[rgba(255,255,255,0.15)] shadow-2xl shadow-[#D4754B]/20">
+          <div className="absolute inset-0 rounded-3xl overflow-hidden border-2 border-[rgba(255,255,255,0.15)] shadow-2xl shadow-[#d91f20]/20">
             <Image
-              src="https://placehold.co/400x600/1E1C1D/D4754B?text=Galaxy+G7+Pro"
+              src="https://placehold.co/400x600/1E1C1D/d91f20?text=Galaxy+G7+Pro"
               alt="SOUTH Galaxy G7 Pro"
               fill
               className="object-cover"
@@ -125,8 +125,8 @@ export function ScrollStory() {
             <div className="absolute inset-0 bg-gradient-to-br from-white/10 via-transparent to-transparent" />
           </div>
           {/* Ambient glow */}
-          <div className="absolute -inset-8 bg-[#D4754B]/20 rounded-full blur-3xl -z-10" />
-          <div className="absolute -inset-4 bg-[#DA8F65]/10 rounded-full blur-2xl -z-10" />
+          <div className="absolute -inset-8 bg-[#d91f20]/20 rounded-full blur-3xl -z-10" />
+          <div className="absolute -inset-4 bg-[#e54647]/10 rounded-full blur-2xl -z-10" />
         </div>
       </div>
 
@@ -135,7 +135,7 @@ export function ScrollStory() {
         {/* Intro */}
         <div className="min-h-screen flex items-center">
           <div>
-            <p className="text-sm uppercase tracking-widest text-[#D4754B] mb-4">Introducing</p>
+            <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-4">Introducing</p>
             <h2 className="text-4xl lg:text-6xl font-bold text-foreground mb-6">
               Galaxy G7 Pro
             </h2>
@@ -151,7 +151,7 @@ export function ScrollStory() {
           return (
             <div key={index} className="story-step min-h-screen flex items-center">
               <div className="max-w-lg">
-                <div className="step-icon inline-flex p-4 rounded-2xl bg-[rgba(212,117,75,0.15)] border border-[rgba(212,117,75,0.3)] text-[#D4754B] mb-6">
+                <div className="step-icon inline-flex p-4 rounded-2xl bg-[rgba(217,31,32,0.15)] border border-[rgba(217,31,32,0.3)] text-[#d91f20] mb-6">
                   <Icon className="h-8 w-8" />
                 </div>
                 <div className="step-content">
@@ -162,9 +162,9 @@ export function ScrollStory() {
                     {step.description}
                   </p>
                 </div>
-                <div className="step-highlight inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[rgba(212,117,75,0.1)] border border-[rgba(212,117,75,0.2)]">
-                  <Check className="h-5 w-5 text-[#D4754B]" />
-                  <span className="text-[#D4754B] font-medium">{step.highlight}</span>
+                <div className="step-highlight inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[rgba(217,31,32,0.1)] border border-[rgba(217,31,32,0.2)]">
+                  <Check className="h-5 w-5 text-[#d91f20]" />
+                  <span className="text-[#d91f20] font-medium">{step.highlight}</span>
                 </div>
               </div>
             </div>

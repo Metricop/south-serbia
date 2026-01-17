@@ -16,19 +16,19 @@
     "bookDemo": "Book Demo"
   },
   "hero": {
-    "title": "Precision that drives your success",
-    "subtitle": "Professional surveying equipment with exceptional accuracy, local support, training and service in Serbia.",
+    "title": "SOUTH Surveying Equipment in Serbia",
+    "subtitle": "Professional GNSS systems, total stations and surveying equipment for reliable and precise measurements",
     "cta": {
       "quote": "Request a Quote",
       "demo": "Book a Demo"
     },
-    "trust": {
-      "gnss": "GNSS/RTK",
+    "categories": {
+      "gnss": "GNSS / RTK Receivers",
       "totalStations": "Total Stations",
-      "drones": "Drones",
-      "lidar": "LiDAR",
-      "monitoring": "Monitoring",
-      "marine": "Marine"
+      "levels": "Digital & Optical Levels",
+      "drones": "Mapping Drones",
+      "marine": "Hydrographic Equipment",
+      "lidar": "LiDAR Scanners"
     }
   },
   "categories": {
@@ -69,31 +69,31 @@
   },
   "whySouth": {
     "title": "Why SOUTH Serbia?",
-    "subtitle": "More than equipment sales - your partner in success",
+    "subtitle": "More than equipment sales — a reliable partner for surveying and engineering projects in Serbia. We combine global technology with local expertise, service and support.",
     "items": {
       "localSupport": {
         "title": "Local Support",
-        "description": "Expert team in Serbia available for technical assistance and consultation"
+        "description": "Expert team in Serbia available for telephone, email and field support. Quick response without waiting for foreign service centers."
       },
-      "training": {
-        "title": "Training & Certification",
-        "description": "Professional training to maximize your equipment utilization"
+      "flexiblePayment": {
+        "title": "Flexible Payment Options",
+        "description": "Financing, leasing and installment plans tailored for businesses. We help you get top equipment within your budget."
       },
       "fastDelivery": {
         "title": "Fast Delivery",
-        "description": "Equipment in stock ready for urgent deliveries across Serbia"
+        "description": "Most equipment in stock in Serbia. Fast delivery across the country, often within 24-48 hours."
       },
       "warranty": {
         "title": "Warranty & Service",
-        "description": "Authorized service center with original spare parts"
+        "description": "Authorized service, calibration and certified repairs. Full spare parts support and loaner equipment during repairs."
       },
       "expertise": {
         "title": "Expertise",
-        "description": "Decades of experience in surveying and geoinformatics"
+        "description": "Our team includes experienced surveyors and engineers who understand your needs. We recommend the optimal equipment for each project."
       },
       "partnership": {
         "title": "Partnership",
-        "description": "Long-term support and consulting for your projects"
+        "description": "We build long-term relationships. From initial consultation through after-sales support, we are with you every step of the way."
       }
     }
   },
@@ -105,30 +105,37 @@
   },
   "industries": {
     "title": "Industries We Serve",
-    "subtitle": "Solutions tailored to your needs",
+    "subtitle": "Reliable surveying solutions tailored to the real needs of professionals in construction, infrastructure, cadastre and specialized engineering projects in Serbia.",
+    "learnMore": "Learn more",
     "construction": {
       "title": "Construction",
-      "description": "Precise stakeout, construction monitoring and quality control"
+      "subtitle": "Surveying Equipment for Construction",
+      "description": "Precise GNSS and total station solutions for building stakeout, construction monitoring, as-built surveys and quality control on all types of construction projects in Serbia."
+    },
+    "cadastre": {
+      "title": "Cadastral Surveying",
+      "subtitle": "Equipment for Cadastral and Engineering Surveying",
+      "description": "GNSS RTK systems, total stations and levels for cadastral measurements, parcelation, survey renewal and preparation of geodetic-technical documentation in accordance with Serbian regulations."
+    },
+    "hydro": {
+      "title": "Hydrography & Water Management",
+      "subtitle": "Hydrographic and Bathymetric Measurements",
+      "description": "Specialized GNSS and autonomous solutions for bathymetry, watercourse regulation, reservoirs, canals and hydrotechnical projects."
     },
     "infrastructure": {
       "title": "Infrastructure",
-      "description": "Design and supervision of roads, bridges and tunnels"
+      "subtitle": "Surveying Solutions for Infrastructure Projects",
+      "description": "Advanced surveying equipment for design, construction and control of roads, railways, bridges and tunnels, with high accuracy and reliability on large routes."
     },
     "mining": {
-      "title": "Mining",
-      "description": "Volumetrics, excavation monitoring and safety monitoring"
+      "title": "Mining & Quarries",
+      "subtitle": "Surveying Equipment for Mining and Quarries",
+      "description": "Solutions for excavation volumetrics, slope monitoring, work progress control and 3D documentation in open-pit mines and quarries."
     },
-    "hydro": {
-      "title": "Hydrography",
-      "description": "Bathymetry, seabed mapping and hydrological surveys"
-    },
-    "utilities": {
-      "title": "Utilities",
-      "description": "Underground infrastructure mapping and asset management"
-    },
-    "agriculture": {
-      "title": "Precision Agriculture",
-      "description": "Machine guidance and yield mapping"
+    "geodetic": {
+      "title": "Surveying & Engineering Firms",
+      "subtitle": "Solutions for Professional Surveying Firms",
+      "description": "Complete equipment for daily operations of surveying and engineering offices – from field measurements to precise data processing and control."
     }
   },
   "downloadCta": {
@@ -139,8 +146,29 @@
     "orDownload": "or download directly without registration"
   },
   "testimonials": {
-    "title": "What Our Clients Say",
-    "subtitle": "Over 500 satisfied customers in Serbia"
+    "title": "What Our Clients Say Worldwide",
+    "subtitle": "Hundreds of professional users in Europe, Asia and the Middle East rely on SOUTH solutions.",
+    "trustedBy": "Trusted by leading companies",
+    "items": {
+      "testimonial1": {
+        "quote": "Exceptional equipment precision and reliable technical support. SOUTH GNSS systems have significantly improved our field efficiency.",
+        "author": "Michael R.",
+        "role": "Senior Survey Engineer",
+        "company": "GeoAxis Consulting (Germany)"
+      },
+      "testimonial2": {
+        "quote": "We use SOUTH total stations and GNSS receivers on large-scale infrastructure projects. The stability and accuracy of the systems are at a high professional level.",
+        "author": "Luca B.",
+        "role": "Head of Surveying",
+        "company": "TerraBuild Group (Italy)"
+      },
+      "testimonial3": {
+        "quote": "Fast delivery, quality equipment and clear technical documentation. SOUTH is a long-term partner on our mapping and monitoring projects.",
+        "author": "Ahmad K.",
+        "role": "Project Director",
+        "company": "Horizon Mapping Solutions (UAE)"
+      }
+    }
   },
   "faq": {
     "title": "Frequently Asked Questions",
@@ -202,6 +230,7 @@
     },
     "copyright": "© {year} SOUTH Serbia. All rights reserved.",
     "privacy": "Privacy Policy",
+    "cookies": "Cookies",
     "terms": "Terms of Service"
   },
   "products": {
@@ -425,5 +454,140 @@
     "filter": "Filter",
     "sort": "Sort",
     "all": "All"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "lastUpdated": "Last updated: January 2026",
+      "intro": "SOUTH Serbia is committed to protecting your privacy. This policy describes how we collect, use and protect your personal data when you use our website and services.",
+      "sections": {
+        "dataCollection": {
+          "title": "Data We Collect",
+          "content": "We collect the following types of data:",
+          "items": {
+            "contact": "Contact information (name, email, phone, company name) that you provide through forms",
+            "technical": "Technical data (IP address, browser type, operating system) automatically collected during visits",
+            "usage": "Usage data (pages you visit, time spent on site, interactions)"
+          }
+        },
+        "dataUse": {
+          "title": "How We Use Your Data",
+          "content": "We use your data to:",
+          "items": {
+            "service": "Provide services and respond to your inquiries",
+            "communication": "Send information about products, services and promotions",
+            "improvement": "Improve our website and user experience",
+            "legal": "Fulfill legal obligations"
+          }
+        },
+        "dataSharing": {
+          "title": "Data Sharing",
+          "content": "We do not sell your personal data to third parties. We may share data with trusted partners who help us provide services, always in accordance with this privacy policy and applicable laws."
+        },
+        "dataSecurity": {
+          "title": "Data Security",
+          "content": "We implement appropriate technical and organizational measures to protect your data from unauthorized access, loss or misuse. Our systems are protected by modern security protocols."
+        },
+        "rights": {
+          "title": "Your Rights",
+          "content": "In accordance with the Personal Data Protection Law of the Republic of Serbia, you have the right to:",
+          "items": {
+            "access": "Request access to data we hold about you",
+            "correction": "Request correction of inaccurate data",
+            "deletion": "Request deletion of your data",
+            "objection": "Object to processing of your data"
+          }
+        },
+        "contact": {
+          "title": "Contact",
+          "content": "For any privacy-related questions, contact us at info@south.rs or call +381 11 123 4567."
+        }
+      }
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "lastUpdated": "Last updated: January 2026",
+      "intro": "Welcome to SOUTH Serbia. By using our website and services, you accept the following terms. Please read them carefully.",
+      "sections": {
+        "acceptance": {
+          "title": "Acceptance of Terms",
+          "content": "By accessing and using this website, you confirm that you have read, understood and accepted these terms of service. If you disagree with any part of the terms, you should not use our website."
+        },
+        "services": {
+          "title": "Our Services",
+          "content": "SOUTH Serbia provides information about surveying equipment, equipment sales, technical support, service and training. We reserve the right to modify or discontinue any service at any time without prior notice."
+        },
+        "products": {
+          "title": "Products and Orders",
+          "content": "Product information on our website is for informational purposes. For accurate pricing and availability, please contact us directly.",
+          "items": {
+            "availability": "Product availability is subject to change without prior notice",
+            "pricing": "Prices are subject to change and are confirmed upon ordering",
+            "warranty": "Warranty terms are defined for each product separately"
+          }
+        },
+        "intellectualProperty": {
+          "title": "Intellectual Property",
+          "content": "All content on this website, including texts, images, logos and software, is the property of SOUTH Serbia or our licensors. Unauthorized copying, distribution or modification of content is strictly prohibited."
+        },
+        "liability": {
+          "title": "Limitation of Liability",
+          "content": "SOUTH Serbia is not liable for any direct, indirect or consequential damages arising from the use of our website. We strive to keep all information accurate, but we do not guarantee the completeness or currency of content."
+        },
+        "governing": {
+          "title": "Governing Law",
+          "content": "These terms are governed by the laws of the Republic of Serbia. Courts in Belgrade have jurisdiction over all disputes."
+        },
+        "changes": {
+          "title": "Changes to Terms",
+          "content": "We reserve the right to modify these terms at any time. By continuing to use the website after changes, you accept the new terms."
+        },
+        "contact": {
+          "title": "Contact",
+          "content": "For questions regarding terms of service, contact us at info@south.rs."
+        }
+      }
+    },
+    "cookies": {
+      "title": "Cookie Policy",
+      "lastUpdated": "Last updated: January 2026",
+      "intro": "This website uses cookies to provide you with a better user experience. Here you can learn more about what cookies are and how we use them.",
+      "sections": {
+        "what": {
+          "title": "What Are Cookies?",
+          "content": "Cookies are small text files stored on your device when you visit a website. They help the site remember your settings and preferences, making your subsequent visits more efficient."
+        },
+        "types": {
+          "title": "Types of Cookies We Use",
+          "content": "We use the following types of cookies on our website:",
+          "items": {
+            "essential": {
+              "name": "Essential Cookies",
+              "description": "These cookies are necessary for the website to function. They enable basic features such as navigation and access to secure areas of the site."
+            },
+            "analytics": {
+              "name": "Analytics Cookies",
+              "description": "They help us understand how visitors use our website, which pages they visit most often and whether they encounter errors. This data helps us improve the site."
+            },
+            "functional": {
+              "name": "Functional Cookies",
+              "description": "They enable enhanced functionality and personalization, such as remembering your language and region."
+            }
+          }
+        },
+        "management": {
+          "title": "Managing Cookies",
+          "content": "You can control and delete cookies through your browser settings. Note: disabling cookies may affect the functionality of the website."
+        },
+        "thirdParty": {
+          "title": "Third-Party Cookies",
+          "content": "Some cookies may be set by third parties (e.g., Google Analytics) for traffic analysis. These partners have their own privacy policies."
+        },
+        "contact": {
+          "title": "Contact",
+          "content": "For questions about cookies, contact us at info@south.rs."
+        }
+      }
+    }
   }
 }

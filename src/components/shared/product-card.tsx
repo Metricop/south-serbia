@@ -15,7 +15,7 @@ interface ProductCardProps {
 // Helper to get placeholder image URL
 function getPlaceholderImage(productName: string): string {
   // Use placehold.co with survey equipment themed colors
-  return `https://placehold.co/600x450/1E1C1D/D4754B?text=${encodeURIComponent(productName.replace(/\s+/g, '+'))}`;
+  return `https://placehold.co/600x450/1E1C1D/d91f20?text=${encodeURIComponent(productName.replace(/\s+/g, '+'))}`;
 }
 
 export function ProductCard({
@@ -48,7 +48,7 @@ export function ProductCard({
           {product.category}
         </Badge>
         <Link href={`/products/${product.slug}`}>
-          <h3 className="font-semibold text-lg text-foreground hover:text-[#D4754B] transition-colors">
+          <h3 className="font-semibold text-lg text-foreground hover:text-[#d91f20] transition-colors">
             {product.name}
           </h3>
         </Link>

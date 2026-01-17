@@ -90,7 +90,7 @@ export function FinalCTA() {
   return (
     <section ref={sectionRef} className="py-20 lg:py-28 relative overflow-hidden">
       {/* Orange gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#D4754B] via-[#C4684A] to-[#B85B43]" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#d91f20] via-[#c41c1d] to-[#b01919]" />
 
       {/* Background decoration */}
       <div ref={decorRef} className="absolute inset-0 overflow-hidden pointer-events-none opacity-20">

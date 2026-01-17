@@ -43,7 +43,7 @@ function SelectTrigger({
         "text-[#EAE2DE] placeholder:text-[#6B6662]",
         "[&_svg:not([class*='text-'])]:text-[#A39E9A]",
         "transition-all duration-200 outline-none",
-        "focus-visible:border-[rgba(212,117,75,0.5)] focus-visible:ring-1 focus-visible:ring-[rgba(212,117,75,0.3)]",
+        "focus-visible:border-[rgba(217,31,32,0.5)] focus-visible:ring-1 focus-visible:ring-[rgba(217,31,32,0.3)]",
         "disabled:cursor-not-allowed disabled:opacity-50",
         "data-[size=default]:h-10 data-[size=sm]:h-9",
         "*:data-[slot=select-value]:line-clamp-1 *:data-[slot=select-value]:flex *:data-[slot=select-value]:items-center *:data-[slot=select-value]:gap-2",
@@ -125,7 +125,7 @@ function SelectItem({
       className={cn(
         "relative flex w-full cursor-default items-center gap-2 rounded-lg py-2 pr-8 pl-3 text-sm outline-hidden select-none",
         "text-[#EAE2DE]",
-        "focus:bg-[rgba(212,117,75,0.15)] focus:text-[#D4754B]",
+        "focus:bg-[rgba(217,31,32,0.15)] focus:text-[#d91f20]",
         "data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
         "[&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 [&_svg:not([class*='text-'])]:text-[#A39E9A]",
         "*:[span]:last:flex *:[span]:last:items-center *:[span]:last:gap-2",
@@ -138,7 +138,7 @@ function SelectItem({
         className="absolute right-2 flex size-3.5 items-center justify-center"
       >
         <SelectPrimitive.ItemIndicator>
-          <CheckIcon className="size-4 text-[#D4754B]" />
+          <CheckIcon className="size-4 text-[#d91f20]" />
         </SelectPrimitive.ItemIndicator>
       </span>
       <SelectPrimitive.ItemText>{children}</SelectPrimitive.ItemText>

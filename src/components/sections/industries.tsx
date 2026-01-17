@@ -8,22 +8,22 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
   Building2,
+  MapPin,
+  Waves,
   Route,
   Mountain,
-  Waves,
-  Power,
-  Wheat,
+  Compass,
 } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const industries = [
   { key: 'construction', icon: Building2, href: '/industries#construction' },
+  { key: 'cadastre', icon: MapPin, href: '/industries#cadastre' },
+  { key: 'hydro', icon: Waves, href: '/industries#hydro' },
   { key: 'infrastructure', icon: Route, href: '/industries#infrastructure' },
   { key: 'mining', icon: Mountain, href: '/industries#mining' },
-  { key: 'hydro', icon: Waves, href: '/industries#hydro' },
-  { key: 'utilities', icon: Power, href: '/industries#utilities' },
-  { key: 'agriculture', icon: Wheat, href: '/industries#agriculture' },
+  { key: 'geodetic', icon: Compass, href: '/industries#geodetic' },
 ];
 
 export function Industries() {
@@ -83,9 +83,11 @@ export function Industries() {
             <IndustryCard
               key={industry.key}
               title={t(`${industry.key}.title`)}
+              subtitle={t(`${industry.key}.subtitle`)}
               description={t(`${industry.key}.description`)}
               icon={industry.icon}
               href={industry.href}
+              learnMore={t('learnMore')}
             />
           ))}
         </div>

@@ -18,19 +18,19 @@ const showcaseProducts: ShowcaseProduct[] = [
   {
     name: 'Galaxy G7',
     tagline: 'Precision Redefined',
-    image: 'https://placehold.co/500x600/1E1C1D/D4754B?text=Galaxy+G7',
+    image: 'https://placehold.co/500x600/1E1C1D/d91f20?text=Galaxy+G7',
     features: ['IMU Tilt Compensation', '1408 Channels', 'RTK 8mm Accuracy'],
   },
   {
     name: 'N3 Total Station',
     tagline: 'Survey Excellence',
-    image: 'https://placehold.co/500x600/1E1C1D/D4754B?text=N3+Station',
+    image: 'https://placehold.co/500x600/1E1C1D/d91f20?text=N3+Station',
     features: ['1" Angular Accuracy', '800m Reflectorless', 'Color Touchscreen'],
   },
   {
     name: 'DL7 Digital Level',
     tagline: 'Leveling Perfected',
-    image: 'https://placehold.co/500x600/1E1C1D/D4754B?text=DL7+Level',
+    image: 'https://placehold.co/500x600/1E1C1D/d91f20?text=DL7+Level',
     features: ['0.3mm Accuracy', 'IP67 Rated', 'USB Data Transfer'],
   },
 ];
@@ -96,7 +96,7 @@ export function ProductShowcase() {
       <div className="section-container relative">
         {/* Section header */}
         <div className="text-center mb-20">
-          <p className="text-sm uppercase tracking-widest text-[#D4754B] mb-4">Featured Equipment</p>
+          <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-4">Featured Equipment</p>
           <h2 className="text-3xl lg:text-5xl font-bold text-foreground">
             Professional-Grade Surveying
           </h2>
@@ -125,12 +125,12 @@ export function ProductShowcase() {
                   <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-transparent" />
                 </div>
                 {/* Floating glow */}
-                <div className="absolute -inset-4 bg-[#D4754B]/10 rounded-3xl blur-2xl -z-10" />
+                <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-3xl blur-2xl -z-10" />
               </div>
 
               {/* Product Content */}
               <div className="showcase-content w-full lg:w-1/2 text-center lg:text-left">
-                <p className="text-sm uppercase tracking-widest text-[#D4754B] mb-2">
+                <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-2">
                   SOUTH {product.name}
                 </p>
                 <h3 className="text-4xl lg:text-5xl font-bold text-foreground mb-4">
@@ -142,7 +142,7 @@ export function ProductShowcase() {
                       key={i}
                       className="showcase-feature flex items-center gap-3 text-muted-foreground"
                     >
-                      <div className="w-2 h-2 rounded-full bg-[#D4754B]" />
+                      <div className="w-2 h-2 rounded-full bg-[#d91f20]" />
                       <span className="text-lg">{feature}</span>
                     </div>
                   ))}
