@@ -161,7 +161,7 @@ Implemented full light/dark theme support with light mode as default:
 - Buttons, badges, inputs all support both themes
 
 **CategoryCard Icon Circles:**
-- Light mode: Darker background (`#F5E6E6`), strong red border (`#B91C1C`, 2px)
+- Light mode: Darker background (`#E8D0D0`), strong red border (`#B91C1C`, 2px)
 - Dark mode: Subtle red tint background, lighter border
 
 **ProductCard Buttons:**
