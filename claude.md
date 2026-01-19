@@ -15,26 +15,30 @@ Marketing website for SOUTH Serbia (south.rs) - the Serbian branch of SOUTH Surv
 
 ## Design System
 
-### Color Palette (Dark Mode Default)
-- **Background:** `#0F0F12` (deep charcoal)
-- **Background 2:** `#1E1C1D` (elevated surfaces)
-- **Foreground:** `#EAE2DE` (warm cream text)
-- **Primary:** `#d91f20` (SOUTH red - brand color)
-- **Accent:** `#e54647` (lighter red)
-- **Muted foreground:** `rgba(234, 226, 222, 0.72)`
-- **Destructive:** `#E5484D`
+### Color Palette (Light Mode - Default)
+- **Background:** `#FFFFFF` (pure white)
+- **Background 2:** `#F8F9FA` (elevated surfaces)
+- **Foreground:** `#111111` (near black for high contrast)
+- **Primary:** `#B91C1C` (SOUTH red - darker for contrast)
+- **Muted foreground:** `#475569` (readable gray)
+- **Border:** `#D1D5DB` (visible borders)
+- **Secondary:** `#F1F5F9` (light gray backgrounds)
 
-### Light Mode
-- **Background:** `#FAF9F8`
-- **Foreground:** `#1E1C1D`
-- **Primary:** `#c41c1d`
-- **Card foreground:** `#1E1C1D` (dark text on light cards)
+### Dark Mode
+- **Background:** `#0F0F12` (deep charcoal)
+- **Background 2:** `#1A1A1E` (elevated surfaces)
+- **Foreground:** `#F5F5F5` (off-white text)
+- **Primary:** `#D91F20` (SOUTH red - brighter)
+- **Muted foreground:** `#A1A1AA`
+- **Border:** `#2A2A2E`
 
 ### Key Design Decisions
-1. **Glass morphism** - Cards use backdrop blur with semi-transparent backgrounds
-2. **SOUTH red accents** - All interactive elements use the SOUTH brand red (#d91f20)
-3. **Theme-aware text** - Use `text-foreground` and `text-muted-foreground` for automatic theme adaptation
+1. **Light mode default** - Professional, high-contrast light theme (inspired by Leica Geosystems)
+2. **Theme-aware components** - All components support both light and dark modes
+3. **SOUTH red accents** - All interactive elements use the SOUTH brand red
 4. **Pill-shaped buttons** - Rounded-full buttons throughout
+5. **High contrast** - Dark text (#111111) on light backgrounds for readability
+6. **Glass cards** - Solid white in light mode, glass effect in dark mode
 
 ## Project Structure
 ```
@@ -134,16 +138,32 @@ Added comprehensive scroll-based animations inspired by voltpile.com:
 - Updated all components to use SOUTH brand colors
 - Fixed text contrast issues throughout
 
-### Background System
-- `GlowBackdrop` component uses `/images/southserbia.webp` as main background
-- 25% opacity with dark gradient overlay for text contrast
-- Red glow effects at bottom of viewport
+### Theme System Overhaul
+Implemented full light/dark theme support with light mode as default:
 
-### Text Contrast Fixes
-All card components now use theme-aware classes:
-- Titles: `text-foreground` (adapts to dark/light)
-- Descriptions: `text-muted-foreground`
-- This replaced hardcoded colors like `text-[#EAE2DE]`
+**Light Mode (Default):**
+- Pure white backgrounds (`#FFFFFF`)
+- High contrast dark text (`#111111`)
+- Visible borders (`#D1D5DB`)
+- Solid red buttons (`#B91C1C`)
+- Clean card design with subtle shadows
+
+**Dark Mode:**
+- Deep charcoal backgrounds (`#0F0F12`)
+- Light text (`#F5F5F5`)
+- Glass effect cards with backdrop blur
+- Brighter red accents (`#D91F20`)
+
+**Theme-aware Components:**
+- Header: Dark top bar (brand), theme-aware main nav
+- Footer: `bg-muted` adapts to theme
+- All section backgrounds use theme variables
+- Buttons, badges, inputs all support both themes
+
+### Background System
+- **Light mode:** Clean solid background via `GlowBackdrop`
+- **Dark mode:** `/images/southserbia.webp` with 25% opacity and dark overlay
+- Red glow effects at bottom (dark mode only)
 
 ### Icon Sizes (Homepage)
 - Hero trust icons: `h-7 w-7`
@@ -162,15 +182,16 @@ All card components now use theme-aware classes:
 ```
 
 ### GlowBackdrop (`src/components/ui/glow-backdrop.tsx`)
-- Shows southserbia.webp background image
-- Red glow effects
+- **Light mode:** Clean solid `#FFFFFF` background with subtle red gradient at bottom
+- **Dark mode:** Shows southserbia.webp background image with dark overlay and red glow effects
 - Used in locale layout
 
-### Button Variants
-- `default` - Red gradient with white text
-- `secondary` - Glass style with light text
-- `outline` - Transparent with border
-- `ghost` - No background
+### Button Variants (Theme-aware)
+- `default` - Solid red `#B91C1C` with white text, shadow
+- `secondary` - Light: gray `#F1F5F9` with dark text | Dark: glass style with light text
+- `outline` - Light: dark `#1F2937` border, fills on hover | Dark: light border
+- `ghost` - Subtle hover background
+- `link` - Red underline link style
 
 ## Image Configuration
 Remote patterns configured in `next.config.ts`:
@@ -188,15 +209,18 @@ npm run lint     # ESLint check
 ```
 
 ## Notes for Future Development
-1. Always use `text-foreground` / `text-muted-foreground` for text that should adapt to theme
-2. Keep icon sizes consistent within sections (see sizes above)
-3. The header/footer use hardcoded colors because they're always on dark glass backgrounds
-4. Forms use server actions with console logging (ready for email/CRM integration)
-5. Map integration uses Leaflet/OpenStreetMap (free, no API key)
-6. GSAP animations use `gsap.context()` for proper cleanup - always return `ctx.revert()` in useEffect
-7. Use `ScrollTrigger.create()` with `once: true` for one-time entrance animations
-8. Floating device images use placeholder URLs - replace with actual product images
-9. For scroll-pinned elements, use `ScrollTrigger` with `pin: true` and `pinSpacing: false`
+1. **Theme system:** Light mode is default. Use `dark:` prefix for dark mode overrides
+2. **Text colors:** Use theme-aware classes or explicit light/dark variants:
+   - Light: `text-[#111111]` / `text-[#475569]` (muted)
+   - Dark: `dark:text-[#F5F5F5]` / `dark:text-[#A1A1AA]` (muted)
+3. **Header:** Top bar stays dark in both themes. Main nav is theme-aware
+4. **Hero section:** Always has dark overlay (70%) for video visibility in both themes
+5. **Glass cards:** Solid white with border in light mode, glass effect in dark mode
+6. **Map:** Uses Leaflet/OpenStreetMap - Address: Generala Černjajeva 14, 18100 Niš
+7. **Forms:** Use server actions with Resend email integration
+8. **GSAP:** Use `gsap.context()` for cleanup - always return `ctx.revert()` in useEffect
+9. **ScrollTrigger:** Use `once: true` for one-time entrance animations
+10. **Locale prefix:** Set to `'always'` in routing.ts to maintain locale in URLs
 
 ## Locales
 - `sr-Latn` - Serbian (Latin script) - Default
