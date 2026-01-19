@@ -155,10 +155,19 @@ Implemented full light/dark theme support with light mode as default:
 - Brighter red accents (`#D91F20`)
 
 **Theme-aware Components:**
-- Header: Dark top bar (brand), theme-aware main nav
+- Header: Dark top bar (brand), light gray main nav (`#F3F4F6`) in both themes
 - Footer: `bg-muted` adapts to theme
 - All section backgrounds use theme variables
 - Buttons, badges, inputs all support both themes
+
+**CategoryCard Icon Circles:**
+- Light mode: Darker background (`#F5E6E6`), strong red border (`#B91C1C`, 2px)
+- Dark mode: Subtle red tint background, lighter border
+
+**ProductCard Buttons:**
+- Uses `flex-wrap` for responsive layout
+- Minimum width `90px` per button
+- Buttons stack vertically on narrow cards
 
 ### Background System
 - **Light mode:** Clean solid background via `GlowBackdrop`
@@ -213,7 +222,7 @@ npm run lint     # ESLint check
 2. **Text colors:** Use theme-aware classes or explicit light/dark variants:
    - Light: `text-[#111111]` / `text-[#475569]` (muted)
    - Dark: `dark:text-[#F5F5F5]` / `dark:text-[#A1A1AA]` (muted)
-3. **Header:** Top bar stays dark in both themes. Main nav is theme-aware
+3. **Header:** Top bar stays dark in both themes. Main nav uses light gray (`#F3F4F6`) in both themes
 4. **Hero section:** Always has dark overlay (70%) for video visibility in both themes
 5. **Glass cards:** Solid white with border in light mode, glass effect in dark mode
 6. **Map:** Uses Leaflet/OpenStreetMap - Address: Generala Černjajeva 14, 18100 Niš

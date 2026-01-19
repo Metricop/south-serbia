@@ -131,7 +131,7 @@ export function Header() {
 
             {/* Desktop Actions */}
             <div className="hidden lg:flex items-center gap-3">
-              <Button variant="outline" size="sm" asChild>
+              <Button variant="outline" size="sm" asChild className="border-[#1F2937] text-[#1F2937] hover:bg-[#1F2937] hover:text-white dark:border-[#1F2937] dark:text-[#1F2937] dark:hover:bg-[#1F2937] dark:hover:text-white">
                 <Link href="/book-demo">{t('bookDemo')}</Link>
               </Button>
               <Button size="sm" asChild>

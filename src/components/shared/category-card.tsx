@@ -25,7 +25,7 @@ export function CategoryCard({
     <Link href={href} className={cn('block group', className)}>
       <GlassCard hover className="h-full">
         <div className="flex flex-col items-start gap-4">
-          <div className="p-3 rounded-full bg-[#F5E6E6] dark:bg-[rgba(217,31,32,0.1)] border-2 border-[#B91C1C] dark:border-[rgba(217,31,32,0.3)] group-hover:bg-[#EED5D5] dark:group-hover:bg-[rgba(217,31,32,0.2)] group-hover:border-[#991B1B] dark:group-hover:border-[rgba(217,31,32,0.5)] transition-all duration-200 overflow-hidden">
+          <div className="p-3 rounded-full bg-[#E8D0D0] dark:bg-[rgba(217,31,32,0.1)] border-2 border-[#B91C1C] dark:border-[rgba(217,31,32,0.3)] group-hover:bg-[#DBBFBF] dark:group-hover:bg-[rgba(217,31,32,0.2)] group-hover:border-[#991B1B] dark:group-hover:border-[rgba(217,31,32,0.5)] transition-all duration-200 overflow-hidden">
             {image ? (
               <Image
                 src={image}
