@@ -47,7 +47,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full">
-      {/* Top Bar - Dark with white text */}
+      {/* Top Bar - Always dark for brand consistency */}
       <div className="bg-[#1a1a1a] border-b border-[rgba(255,255,255,0.08)]">
         <div className="section-container">
           <div className="flex h-9 items-center justify-between">
@@ -75,7 +75,7 @@ export function Header() {
               </div>
             </div>
 
-            {/* Right side - Theme toggle (optional, can be moved) */}
+            {/* Right side - Theme toggle */}
             <div className="hidden md:flex items-center">
               <ThemeToggle />
             </div>
@@ -89,8 +89,8 @@ export function Header() {
         </div>
       </div>
 
-      {/* Main Navigation - Light background */}
-      <div className="bg-[rgb(244,246,252)] border-b border-[rgba(0,0,0,0.08)]">
+      {/* Main Navigation - Theme-aware */}
+      <div className="bg-white dark:bg-[#1a1a1e] border-b border-border">
         <div className="section-container">
           <div className="flex h-16 items-center justify-between">
             {/* Logo */}
@@ -103,7 +103,7 @@ export function Header() {
                 className="h-8 w-auto object-contain"
                 priority
               />
-              <span className="text-lg font-semibold text-[#333]">
+              <span className="text-lg font-semibold text-foreground">
                 {locale === 'sr-Latn' ? 'Srbija' : 'Serbia'}
               </span>
             </Link>
@@ -117,10 +117,10 @@ export function Header() {
                     key={item.key}
                     href={item.href}
                     className={cn(
-                      'px-4 py-2 text-sm font-medium rounded-full transition-all duration-200',
+                      'px-4 py-2 text-sm font-semibold rounded-full transition-all duration-200',
                       isActive
-                        ? 'bg-[rgba(217,31,32,0.1)] text-[#d91f20]'
-                        : 'text-[#333] hover:text-[#111] hover:bg-[rgba(0,0,0,0.05)]'
+                        ? 'bg-[#FEE2E2] text-[#991B1B] dark:bg-primary/10 dark:text-primary'
+                        : 'text-[#1F2937] hover:text-[#111111] hover:bg-[#F3F4F6] dark:text-[#D1D5DB] dark:hover:text-white dark:hover:bg-[rgba(255,255,255,0.08)]'
                     )}
                   >
                     {t(item.key)}
@@ -131,7 +131,7 @@ export function Header() {
 
             {/* Desktop Actions */}
             <div className="hidden lg:flex items-center gap-3">
-              <Button variant="outline" size="sm" asChild className="border-[#333] text-[#333] hover:bg-[#333] hover:text-white">
+              <Button variant="outline" size="sm" asChild>
                 <Link href="/book-demo">{t('bookDemo')}</Link>
               </Button>
               <Button size="sm" asChild>
@@ -143,14 +143,14 @@ export function Header() {
             <div className="flex lg:hidden items-center gap-2">
               <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
                 <SheetTrigger asChild>
-                  <Button variant="ghost" size="icon" className="text-[#333] hover:bg-[rgba(0,0,0,0.05)]">
+                  <Button variant="ghost" size="icon" className="text-foreground">
                     <Menu className="h-6 w-6" />
                     <span className="sr-only">Toggle menu</span>
                   </Button>
                 </SheetTrigger>
                 <SheetContent
                   side="right"
-                  className="w-[85vw] max-w-[400px] bg-[#0F0F12] border-l border-[rgba(255,255,255,0.08)]"
+                  className="w-[85vw] max-w-[400px] bg-background border-l border-border"
                 >
                   <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
                   <div className="flex flex-col gap-4 mt-8">
@@ -165,8 +165,8 @@ export function Header() {
                             className={cn(
                               'px-4 py-3 text-base font-medium rounded-full transition-all duration-200',
                               isActive
-                                ? 'bg-[rgba(217,31,32,0.15)] text-[#d91f20]'
-                                : 'text-[#A39E9A] hover:text-[#EAE2DE] hover:bg-[rgba(255,255,255,0.06)]'
+                                ? 'bg-primary/10 text-primary'
+                                : 'text-muted-foreground hover:text-foreground hover:bg-muted'
                             )}
                           >
                             {t(item.key)}
@@ -174,7 +174,7 @@ export function Header() {
                         );
                       })}
                     </nav>
-                    <div className="flex flex-col gap-3 mt-4 pt-4 border-t border-[rgba(255,255,255,0.08)]">
+                    <div className="flex flex-col gap-3 mt-4 pt-4 border-t border-border">
                       <Button variant="secondary" asChild className="w-full">
                         <Link href="/book-demo" onClick={() => setMobileOpen(false)}>
                           {t('bookDemo')}

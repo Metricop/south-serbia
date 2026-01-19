@@ -68,122 +68,142 @@
 }
 
 /* ============================================
-   Dark Mode (Default) - SOUTH Brand
+   Light Mode (Default) - Clean Professional
+   High contrast, dark text on white backgrounds
    ============================================ */
 :root {
   --radius: 1rem;
 
-  /* Core palette - Dark charcoal base */
-  --background: #0F0F12;
-  --background-2: #1E1C1D;
-  --foreground: #EAE2DE;
+  /* Core palette - Pure white base with strong dark text */
+  --background: #FFFFFF;
+  --background-2: #F8F9FA;
+  --foreground: #111111;
 
-  /* Card surfaces - translucent glass */
-  --card: rgba(255, 255, 255, 0.06);
-  --card-foreground: #EAE2DE;
+  /* Card surfaces - clean white with dark text */
+  --card: #FFFFFF;
+  --card-foreground: #111111;
 
   /* Popover */
-  --popover: rgba(30, 28, 29, 0.95);
-  --popover-foreground: #EAE2DE;
+  --popover: #FFFFFF;
+  --popover-foreground: #111111;
 
-  /* Primary - SOUTH Red */
-  --primary: #d91f20;
+  /* Primary - SOUTH Red (darker for better contrast) */
+  --primary: #B91C1C;
   --primary-foreground: #FFFFFF;
 
-  /* Secondary - Glass style */
-  --secondary: rgba(255, 255, 255, 0.08);
-  --secondary-foreground: #EAE2DE;
+  /* Secondary - Darker gray for visibility */
+  --secondary: #F1F5F9;
+  --secondary-foreground: #0F172A;
 
-  /* Muted - Warm gray with good contrast */
-  --muted: rgba(255, 255, 255, 0.06);
-  --muted-foreground: rgba(234, 226, 222, 0.72);
+  /* Muted - Much darker muted text for readability */
+  --muted: #F1F5F9;
+  --muted-foreground: #475569;
 
-  /* Accent - Lighter red */
-  --accent: #e54647;
+  /* Accent - SOUTH Red */
+  --accent: #B91C1C;
   --accent-foreground: #FFFFFF;
 
-  /* Destructive - SOUTH Red */
-  --destructive: #E5484D;
+  /* Destructive */
+  --destructive: #DC2626;
 
-  /* Borders and inputs - subtle white */
-  --border: rgba(255, 255, 255, 0.12);
-  --input: rgba(255, 255, 255, 0.08);
-  --ring: #d91f20;
+  /* Borders and inputs - more visible */
+  --border: #D1D5DB;
+  --input: #F1F5F9;
+  --ring: #B91C1C;
 
   /* Charts - red palette */
-  --chart-1: #d91f20;
-  --chart-2: #e54647;
-  --chart-3: #E5484D;
-  --chart-4: #EAE2DE;
-  --chart-5: rgba(234, 226, 222, 0.5);
+  --chart-1: #B91C1C;
+  --chart-2: #DC2626;
+  --chart-3: #EF4444;
+  --chart-4: #111111;
+  --chart-5: #475569;
 
   /* Sidebar */
-  --sidebar: #1E1C1D;
-  --sidebar-foreground: #EAE2DE;
-  --sidebar-primary: #d91f20;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #111111;
+  --sidebar-primary: #B91C1C;
   --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: rgba(217, 31, 32, 0.15);
-  --sidebar-accent-foreground: #EAE2DE;
-  --sidebar-border: rgba(255, 255, 255, 0.12);
-  --sidebar-ring: #d91f20;
+  --sidebar-accent: rgba(185, 28, 28, 0.1);
+  --sidebar-accent-foreground: #111111;
+  --sidebar-border: #D1D5DB;
+  --sidebar-ring: #B91C1C;
 
-  /* Glass effect */
-  --glass-background: rgba(255, 255, 255, 0.06);
-  --glass-border-color: rgba(255, 255, 255, 0.12);
-  --glass-highlight-color: rgba(255, 255, 255, 0.08);
+  /* Glass effect - light mode uses solid backgrounds with shadows */
+  --glass-background: rgba(255, 255, 255, 0.98);
+  --glass-border-color: rgba(0, 0, 0, 0.1);
+  --glass-highlight-color: rgba(255, 255, 255, 1);
 
-  /* Glow colors */
-  --glow-red: rgba(217, 31, 32, 0.4);
-  --glow-red-soft: rgba(217, 31, 32, 0.15);
+  /* Glow colors - subtle in light mode */
+  --glow-red: rgba(185, 28, 28, 0.1);
+  --glow-red-soft: rgba(185, 28, 28, 0.05);
 }
 
 /* ============================================
-   Light Mode - Professional variant
+   Dark Mode - Premium Dark Theme
    ============================================ */
-.light {
-  --background: #FAF9F8;
-  --background-2: #FFFFFF;
-  --foreground: #1E1C1D;
+.dark {
+  /* Core palette - Deep charcoal */
+  --background: #0F0F12;
+  --background-2: #1A1A1E;
+  --foreground: #F5F5F5;
 
-  --card: rgba(255, 255, 255, 0.8);
-  --card-foreground: #1E1C1D;
+  /* Card surfaces - subtle elevation */
+  --card: #1A1A1E;
+  --card-foreground: #F5F5F5;
 
-  --popover: rgba(255, 255, 255, 0.95);
-  --popover-foreground: #1E1C1D;
+  /* Popover */
+  --popover: #1A1A1E;
+  --popover-foreground: #F5F5F5;
 
-  --primary: #c41c1d;
+  /* Primary - SOUTH Red (brighter for dark mode) */
+  --primary: #D91F20;
   --primary-foreground: #FFFFFF;
 
-  --secondary: rgba(30, 28, 29, 0.06);
-  --secondary-foreground: #1E1C1D;
+  /* Secondary */
+  --secondary: #2A2A2E;
+  --secondary-foreground: #F5F5F5;
 
-  --muted: rgba(30, 28, 29, 0.04);
-  --muted-foreground: rgba(30, 28, 29, 0.64);
+  /* Muted */
+  --muted: #2A2A2E;
+  --muted-foreground: #A1A1AA;
 
-  --accent: #d91f20;
+  /* Accent */
+  --accent: #E54647;
   --accent-foreground: #FFFFFF;
 
-  --destructive: #DC3D43;
+  /* Destructive */
+  --destructive: #EF4444;
 
-  --border: rgba(30, 28, 29, 0.12);
-  --input: rgba(30, 28, 29, 0.06);
-  --ring: #c41c1d;
+  /* Borders and inputs */
+  --border: #2A2A2E;
+  --input: #2A2A2E;
+  --ring: #D91F20;
 
-  --sidebar: #FFFFFF;
-  --sidebar-foreground: #1E1C1D;
-  --sidebar-primary: #c41c1d;
+  /* Charts */
+  --chart-1: #D91F20;
+  --chart-2: #E54647;
+  --chart-3: #EF4444;
+  --chart-4: #F5F5F5;
+  --chart-5: #A1A1AA;
+
+  /* Sidebar */
+  --sidebar: #1A1A1E;
+  --sidebar-foreground: #F5F5F5;
+  --sidebar-primary: #D91F20;
   --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: rgba(196, 28, 29, 0.1);
-  --sidebar-accent-foreground: #1E1C1D;
-  --sidebar-border: rgba(30, 28, 29, 0.12);
-  --sidebar-ring: #c41c1d;
+  --sidebar-accent: rgba(217, 31, 32, 0.15);
+  --sidebar-accent-foreground: #F5F5F5;
+  --sidebar-border: #2A2A2E;
+  --sidebar-ring: #D91F20;
 
-  --glass-background: rgba(255, 255, 255, 0.7);
-  --glass-border-color: rgba(30, 28, 29, 0.1);
-  --glass-highlight-color: rgba(255, 255, 255, 0.9);
+  /* Glass effect - dark mode uses transparency */
+  --glass-background: rgba(26, 26, 30, 0.8);
+  --glass-border-color: rgba(255, 255, 255, 0.08);
+  --glass-highlight-color: rgba(255, 255, 255, 0.05);
 
-  --glow-red: rgba(217, 31, 32, 0.15);
-  --glow-red-soft: rgba(217, 31, 32, 0.05);
+  /* Glow colors - more visible in dark mode */
+  --glow-red: rgba(217, 31, 32, 0.3);
+  --glow-red-soft: rgba(217, 31, 32, 0.12);
 }
 
 /* ============================================
@@ -196,11 +216,11 @@
 
   html {
     scroll-behavior: smooth;
-    color-scheme: dark;
+    color-scheme: light;
   }
 
-  .light {
-    color-scheme: light;
+  .dark {
+    color-scheme: dark;
   }
 
   body {
@@ -236,15 +256,22 @@
    Component Styles
    ============================================ */
 @layer components {
-  /* Glass Card - Liquid glass effect */
+  /* Glass Card - Clean card effect */
   .glass-card {
-    background: var(--glass-bg);
-    backdrop-filter: blur(var(--glass-blur));
-    -webkit-backdrop-filter: blur(var(--glass-blur));
-    border: 1px solid var(--glass-border);
+    background: #FFFFFF;
+    border: 1px solid #E5E7EB;
     border-radius: var(--radius-xl);
     position: relative;
     overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+
+  .dark .glass-card {
+    background: rgba(26, 26, 30, 0.9);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: none;
   }
 
   .glass-card::before {
@@ -253,11 +280,21 @@
     inset: 0;
     background: linear-gradient(
       180deg,
-      var(--glass-highlight) 0%,
+      rgba(255, 255, 255, 0.5) 0%,
       transparent 40%
     );
     pointer-events: none;
     border-radius: inherit;
+    opacity: 0;
+  }
+
+  .dark .glass-card::before {
+    opacity: 1;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.05) 0%,
+      transparent 40%
+    );
   }
 
   /* Glass card with hover effect */
@@ -265,15 +302,19 @@
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
+  /* Light mode (default) - cards lift with stronger shadow */
   .glass-card-hover:hover {
-    background: rgba(255, 255, 255, 0.1);
-    border-color: rgba(255, 255, 255, 0.18);
-    transform: translateY(-2px);
+    background: #FFFFFF;
+    border-color: #D1D5DB;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.08);
   }
 
-  .light .glass-card-hover:hover {
-    background: rgba(255, 255, 255, 0.9);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  /* Dark mode - cards brighten */
+  .dark .glass-card-hover:hover {
+    background: #2A2A2E;
+    border-color: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
   }
 
   /* Glow Backdrop - Orange gradient background */
@@ -380,24 +421,24 @@
 
   /* Pill Button - Secondary/Ghost */
   .btn-pill-secondary {
-    background: var(--glass-bg);
-    backdrop-filter: blur(12px);
-    border: 1px solid var(--glass-border);
+    background: var(--secondary);
+    border: 1px solid var(--border);
     color: var(--foreground);
   }
 
   .btn-pill-secondary:hover {
-    background: rgba(255, 255, 255, 0.12);
-    border-color: rgba(255, 255, 255, 0.2);
+    background: var(--muted);
+    border-color: var(--border);
   }
 
-  .light .btn-pill-secondary {
-    background: rgba(30, 28, 29, 0.06);
-    border-color: rgba(30, 28, 29, 0.12);
+  .dark .btn-pill-secondary {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.1);
   }
 
-  .light .btn-pill-secondary:hover {
-    background: rgba(30, 28, 29, 0.1);
+  .dark .btn-pill-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.15);
   }
 
   /* Icon Chip */
@@ -483,23 +524,25 @@
     color: var(--muted-foreground);
   }
 
+  /* Light mode (default) */
   .nav-pill:hover {
-    background: rgba(255, 255, 255, 0.08);
+    background: rgba(0, 0, 0, 0.04);
     color: var(--foreground);
   }
 
   .nav-pill[data-active="true"] {
-    background: rgba(217, 31, 32, 0.15);
-    color: #d91f20;
-  }
-
-  .light .nav-pill:hover {
-    background: rgba(30, 28, 29, 0.06);
-  }
-
-  .light .nav-pill[data-active="true"] {
     background: rgba(196, 28, 29, 0.1);
-    color: #c41c1d;
+    color: #C41C1D;
+  }
+
+  /* Dark mode */
+  .dark .nav-pill:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .dark .nav-pill[data-active="true"] {
+    background: rgba(217, 31, 32, 0.15);
+    color: #D91F20;
   }
 }
 

@@ -112,7 +112,7 @@ export function FinalCTA() {
               <Button
                 asChild
                 size="xl"
-                className="w-full sm:w-auto bg-[#0F0F12] text-[#EAE2DE] hover:bg-[#1E1C1D] shadow-[0_4px_16px_rgba(0,0,0,0.3)]"
+                className="w-full sm:w-auto bg-background text-foreground hover:bg-background/90 shadow-[0_4px_16px_rgba(0,0,0,0.3)]"
               >
                 <Link href="/request-quote">{t('quote')}</Link>
               </Button>

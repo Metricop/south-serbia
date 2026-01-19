@@ -86,9 +86,9 @@ export function FAQ() {
                 key={item.id}
                 value={item.id}
                 data-accordion-item
-                className="rounded-xl sm:rounded-2xl px-4 sm:px-6 border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] backdrop-blur-sm data-[state=open]:border-[rgba(217,31,32,0.2)] data-[state=open]:bg-[rgba(255,255,255,0.06)] transition-all duration-300"
+                className="rounded-xl sm:rounded-2xl px-4 sm:px-6 border border-border bg-secondary/30 backdrop-blur-sm data-[state=open]:border-primary/20 data-[state=open]:bg-secondary/50 transition-all duration-300"
               >
-                <AccordionTrigger className="hover:no-underline text-left py-4 sm:py-6 text-sm sm:text-base text-foreground hover:text-[#d91f20] [&[data-state=open]]:text-[#d91f20] transition-colors duration-200 min-h-[48px]">
+                <AccordionTrigger className="hover:no-underline text-left py-4 sm:py-6 text-sm sm:text-base text-foreground hover:text-primary [&[data-state=open]]:text-primary transition-colors duration-200 min-h-[48px]">
                   {t(item.questionKey)}
                 </AccordionTrigger>
                 <AccordionContent className="pb-4 sm:pb-6 text-sm sm:text-base text-muted-foreground">

@@ -58,7 +58,7 @@ export function ProductCard({
       </Link>
       <div className="flex-1 flex flex-col">
         <Link href={`/products/${product.slug}`}>
-          <h3 className="font-semibold text-lg text-foreground hover:text-[#d91f20] transition-colors">
+          <h3 className="font-semibold text-lg text-foreground hover:text-primary transition-colors">
             {product.name}
           </h3>
         </Link>

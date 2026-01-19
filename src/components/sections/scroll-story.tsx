@@ -85,8 +85,8 @@ export function ScrollStory() {
 
   return (
     <section ref={sectionRef} className="relative min-h-[400vh]">
-      {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0F0F12] via-[#1E1C1D] to-[#0F0F12]" />
+      {/* Background - theme aware */}
+      <div className="absolute inset-0 bg-gradient-to-b from-muted via-secondary to-muted" />
 
       {/* Sticky Device - responsive sizing */}
       <div
@@ -103,7 +103,7 @@ export function ScrollStory() {
             sizes="(max-width: 1280px) 400px, (max-width: 1536px) 550px, 700px"
           />
           {/* Subtle ambient glow */}
-          <div className="absolute -inset-8 bg-[#d91f20]/10 rounded-full blur-3xl -z-10" />
+          <div className="absolute -inset-8 bg-primary/10 rounded-full blur-3xl -z-10" />
         </div>
       </div>
 
@@ -120,11 +120,11 @@ export function ScrollStory() {
               className="object-contain drop-shadow-2xl"
               sizes="(max-width: 640px) 280px, 320px"
             />
-            <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-full blur-3xl -z-10" />
+            <div className="absolute -inset-4 bg-primary/10 rounded-full blur-3xl -z-10" />
           </div>
 
           <div className="text-center lg:text-left">
-            <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-4">{t('introducing')}</p>
+            <p className="text-sm uppercase tracking-widest text-primary mb-4">{t('introducing')}</p>
             <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold text-foreground mb-4 sm:mb-6">
               {t('title')}
             </h2>
@@ -140,7 +140,7 @@ export function ScrollStory() {
           return (
             <div key={index} className="story-step min-h-screen flex items-center">
               <div className="max-w-lg">
-                <div className="step-icon inline-flex p-4 rounded-2xl bg-[rgba(217,31,32,0.15)] border border-[rgba(217,31,32,0.3)] text-[#d91f20] mb-6">
+                <div className="step-icon inline-flex p-4 rounded-2xl bg-primary/15 border border-primary/30 text-primary mb-6">
                   <Icon className="h-8 w-8" />
                 </div>
                 <div className="step-content">
@@ -151,9 +151,9 @@ export function ScrollStory() {
                     {t(`steps.${stepKey}.description`)}
                   </p>
                 </div>
-                <div className="step-highlight inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[rgba(217,31,32,0.1)] border border-[rgba(217,31,32,0.2)]">
-                  <Check className="h-5 w-5 text-[#d91f20]" />
-                  <span className="text-[#d91f20] font-medium">{t(`steps.${stepKey}.highlight`)}</span>
+                <div className="step-highlight inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20">
+                  <Check className="h-5 w-5 text-primary" />
+                  <span className="text-primary font-medium">{t(`steps.${stepKey}.highlight`)}</span>
                 </div>
               </div>
             </div>

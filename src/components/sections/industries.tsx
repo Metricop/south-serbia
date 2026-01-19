@@ -71,7 +71,7 @@ export function Industries() {
 
   return (
     <section ref={sectionRef} className="py-20 lg:py-28 relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[rgba(30,28,29,0.5)] to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-muted/50 to-transparent pointer-events-none" />
 
       <div className="section-container relative">
         <div ref={headerRef}>

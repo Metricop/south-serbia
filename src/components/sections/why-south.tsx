@@ -69,7 +69,7 @@ export function WhySouth() {
 
   return (
     <section ref={sectionRef} className="py-20 lg:py-28 relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[rgba(30,28,29,0.5)] to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-muted/50 to-transparent pointer-events-none" />
 
       <div className="section-container relative z-10">
         <div ref={headerRef}>
@@ -81,7 +81,7 @@ export function WhySouth() {
             const Icon = item.icon;
             return (
               <GlassCard key={item.key} className="text-center group" hover>
-                <div className="inline-flex p-5 rounded-full bg-white border border-[rgba(255,255,255,0.3)] text-[#d91f20] mb-4 group-hover:scale-110 group-hover:bg-[rgba(255,255,255,0.9)] transition-all duration-300 shadow-lg shadow-black/10">
+                <div className="inline-flex p-5 rounded-full bg-white dark:bg-white/10 border border-border text-primary mb-4 group-hover:scale-110 group-hover:bg-primary/5 dark:group-hover:bg-white/20 transition-all duration-300 shadow-lg shadow-black/5 dark:shadow-black/20">
                   <Icon className="h-10 w-10" />
                 </div>
                 <h3 className="text-lg font-semibold mb-2 text-foreground">

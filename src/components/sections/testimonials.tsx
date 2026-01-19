@@ -79,7 +79,7 @@ export function Testimonials() {
 
   return (
     <section ref={sectionRef} className="py-20 lg:py-28 relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[rgba(30,28,29,0.5)] to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-muted/50 to-transparent pointer-events-none" />
 
       <div className="section-container relative">
         <div ref={headerRef}>
@@ -89,13 +89,13 @@ export function Testimonials() {
         <div ref={gridRef} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-12 sm:mb-16" style={{ perspective: '1000px' }}>
           {testimonialKeys.map((key) => (
             <GlassCard key={key} className="flex flex-col group" hover>
-              <Quote className="h-10 w-10 text-[rgba(217,31,32,0.3)] mb-4 group-hover:text-[rgba(217,31,32,0.5)] transition-colors duration-300" />
+              <Quote className="h-10 w-10 text-primary/30 mb-4 group-hover:text-primary/50 transition-colors duration-300" />
               <p className="text-sm text-muted-foreground flex-1 mb-6 leading-relaxed">
                 {t(`items.${key}.quote`)}
               </p>
               <div className="flex items-center gap-3">
-                <div className="h-12 w-12 rounded-full bg-[rgba(217,31,32,0.1)] border border-[rgba(217,31,32,0.2)] flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-base font-semibold text-[#d91f20]">
+                <div className="h-12 w-12 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-base font-semibold text-primary">
                     {t(`items.${key}.author`).charAt(0)}
                   </span>
                 </div>
@@ -110,7 +110,7 @@ export function Testimonials() {
           ))}
         </div>
 
-        <div ref={logosRef} className="border-t border-[rgba(255,255,255,0.06)] pt-12">
+        <div ref={logosRef} className="border-t border-border pt-12">
           <p className="text-center text-xs uppercase tracking-widest text-muted-foreground mb-8">
             {t('trustedBy')}
           </p>
@@ -118,7 +118,7 @@ export function Testimonials() {
             {clientLogos.map((logo, index) => (
               <div
                 key={index}
-                className="h-12 px-6 flex items-center justify-center text-muted-foreground border border-[rgba(255,255,255,0.06)] rounded-full bg-[rgba(255,255,255,0.03)] hover:border-[rgba(217,31,32,0.2)] hover:text-foreground transition-all duration-200 whitespace-nowrap"
+                className="h-12 px-6 flex items-center justify-center text-muted-foreground border border-border rounded-full bg-secondary/50 hover:border-primary/20 hover:text-foreground transition-all duration-200 whitespace-nowrap"
               >
                 <Building2 className="h-5 w-5 mr-2" />
                 <span className="text-sm font-medium">{logo}</span>

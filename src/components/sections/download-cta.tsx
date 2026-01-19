@@ -113,7 +113,7 @@ export function DownloadCTA() {
         ref={leftDeviceRef}
         className="absolute left-[5%] top-1/2 -translate-y-1/2 w-28 h-36 lg:w-36 lg:h-48 hidden lg:block pointer-events-none"
       >
-        <div className="relative w-full h-full rounded-2xl overflow-hidden border border-[rgba(255,255,255,0.1)] shadow-xl shadow-black/30 transform-gpu">
+        <div className="relative w-full h-full rounded-2xl overflow-hidden border border-border shadow-xl shadow-black/10 dark:shadow-black/30 transform-gpu">
           <Image
             src="https://placehold.co/200x280/1E1C1D/d91f20?text=Level"
             alt="SOUTH Digital Level"
@@ -121,9 +121,9 @@ export function DownloadCTA() {
             className="object-cover"
             sizes="150px"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[rgba(15,15,18,0.7)] to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/30 dark:from-black/70 to-transparent" />
         </div>
-        <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-full blur-2xl -z-10" />
+        <div className="absolute -inset-4 bg-primary/10 rounded-full blur-2xl -z-10" />
       </div>
 
       {/* Right floating device */}
@@ -131,7 +131,7 @@ export function DownloadCTA() {
         ref={rightDeviceRef}
         className="absolute right-[5%] top-1/2 -translate-y-1/2 w-28 h-36 lg:w-36 lg:h-48 hidden lg:block pointer-events-none"
       >
-        <div className="relative w-full h-full rounded-2xl overflow-hidden border border-[rgba(255,255,255,0.1)] shadow-xl shadow-black/30 transform-gpu">
+        <div className="relative w-full h-full rounded-2xl overflow-hidden border border-border shadow-xl shadow-black/10 dark:shadow-black/30 transform-gpu">
           <Image
             src="https://placehold.co/200x280/1E1C1D/d91f20?text=Station"
             alt="SOUTH Total Station"
@@ -139,15 +139,15 @@ export function DownloadCTA() {
             className="object-cover"
             sizes="150px"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[rgba(15,15,18,0.7)] to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/30 dark:from-black/70 to-transparent" />
         </div>
-        <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-full blur-2xl -z-10" />
+        <div className="absolute -inset-4 bg-primary/10 rounded-full blur-2xl -z-10" />
       </div>
 
       <div className="section-container relative z-10">
         <div ref={cardRef}>
           <GlassCard className="max-w-4xl mx-auto text-center" padding="lg" hover>
-            <div className="floating-icon inline-flex p-5 rounded-full bg-[rgba(217,31,32,0.1)] border border-[rgba(217,31,32,0.2)] text-[#d91f20] mb-6">
+            <div className="floating-icon inline-flex p-5 rounded-full bg-primary/10 border border-primary/20 text-primary mb-6">
               <Book className="h-12 w-12" />
             </div>
 
@@ -177,7 +177,7 @@ export function DownloadCTA() {
               <a
                 href="/downloads/south-catalogue-2026.pdf"
                 download
-                className="underline hover:text-[#d91f20] transition-colors"
+                className="underline hover:text-primary transition-colors"
               >
                 {t('orDownload')}
               </a>

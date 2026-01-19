@@ -88,8 +88,8 @@ export function Hero() {
             type="video/mp4"
           />
         </video>
-        {/* Dark overlay */}
-        <div className="absolute inset-0 bg-[#0F0F12]/75" />
+        {/* Overlay - dark in both modes for video contrast */}
+        <div className="absolute inset-0 bg-[#0F0F12]/70 dark:bg-[#0F0F12]/75" />
       </div>
 
       {/* Content layer - ALL IN NORMAL DOCUMENT FLOW */}
@@ -108,7 +108,7 @@ export function Hero() {
           {/* Subtitle */}
           <p
             ref={subtitleRef}
-            className="text-base sm:text-lg lg:text-xl xl:text-2xl text-muted-foreground max-w-2xl leading-relaxed px-4 sm:px-0"
+            className="text-base sm:text-lg lg:text-xl xl:text-2xl text-white/80 max-w-2xl leading-relaxed px-4 sm:px-0"
           >
             {t('subtitle')}
           </p>
@@ -124,7 +124,7 @@ export function Hero() {
               </Button>
             </MagneticButton>
             <MagneticButton strength={0.2}>
-              <Button asChild variant="secondary" size="2xl" className="w-full sm:w-auto min-w-[200px]">
+              <Button asChild variant="secondary" size="2xl" className="w-full sm:w-auto min-w-[200px] !bg-white/10 !border-white/20 !text-white hover:!bg-white/20">
                 <Link href="/book-demo">{t('cta.demo')}</Link>
               </Button>
             </MagneticButton>
@@ -140,9 +140,9 @@ export function Hero() {
                 <Link
                   key={item.key}
                   href={item.href}
-                  className="flex flex-col items-center gap-2 lg:gap-3 text-muted-foreground hover:text-[#d91f20] transition-all duration-300 group cursor-pointer"
+                  className="flex flex-col items-center gap-2 lg:gap-3 text-white/70 hover:text-[#EF4444] transition-all duration-300 group cursor-pointer"
                 >
-                  <div className="p-2 lg:p-4 rounded-full bg-[rgba(255,255,255,0.06)] backdrop-blur-sm border border-[rgba(255,255,255,0.1)] group-hover:bg-[rgba(217,31,32,0.15)] group-hover:border-[rgba(217,31,32,0.3)] group-hover:scale-110 transition-all duration-300 overflow-hidden">
+                  <div className="p-2 lg:p-4 rounded-full bg-white/10 backdrop-blur-sm border border-white/10 group-hover:bg-[rgba(217,31,32,0.15)] group-hover:border-[rgba(217,31,32,0.3)] group-hover:scale-110 transition-all duration-300 overflow-hidden">
                     <Image
                       src={item.image}
                       alt={t(`categories.${item.key}`)}
@@ -162,7 +162,7 @@ export function Hero() {
       </div>
 
       {/* Bottom gradient fade */}
-      <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[#0F0F12] to-transparent pointer-events-none z-0" />
+      <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-background to-transparent pointer-events-none z-0" />
     </section>
   );
 }
