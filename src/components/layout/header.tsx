@@ -89,8 +89,8 @@ export function Header() {
         </div>
       </div>
 
-      {/* Main Navigation - Theme-aware */}
-      <div className="bg-white dark:bg-[#1a1a1e] border-b border-border">
+      {/* Main Navigation - Light gray in both themes */}
+      <div className="bg-[#F3F4F6] border-b border-[#E5E7EB]">
         <div className="section-container">
           <div className="flex h-16 items-center justify-between">
             {/* Logo */}
@@ -103,7 +103,7 @@ export function Header() {
                 className="h-8 w-auto object-contain"
                 priority
               />
-              <span className="text-lg font-semibold text-foreground">
+              <span className="text-lg font-semibold text-[#1F2937]">
                 {locale === 'sr-Latn' ? 'Srbija' : 'Serbia'}
               </span>
             </Link>
@@ -119,8 +119,8 @@ export function Header() {
                     className={cn(
                       'px-4 py-2 text-sm font-semibold rounded-full transition-all duration-200',
                       isActive
-                        ? 'bg-[#FEE2E2] text-[#991B1B] dark:bg-primary/10 dark:text-primary'
-                        : 'text-[#1F2937] hover:text-[#111111] hover:bg-[#F3F4F6] dark:text-[#D1D5DB] dark:hover:text-white dark:hover:bg-[rgba(255,255,255,0.08)]'
+                        ? 'bg-[#FEE2E2] text-[#991B1B]'
+                        : 'text-[#1F2937] hover:text-[#111111] hover:bg-white'
                     )}
                   >
                     {t(item.key)}
@@ -143,7 +143,7 @@ export function Header() {
             <div className="flex lg:hidden items-center gap-2">
               <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
                 <SheetTrigger asChild>
-                  <Button variant="ghost" size="icon" className="text-foreground">
+                  <Button variant="ghost" size="icon" className="text-[#1F2937]">
                     <Menu className="h-6 w-6" />
                     <span className="sr-only">Toggle menu</span>
                   </Button>

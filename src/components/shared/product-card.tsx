@@ -65,11 +65,11 @@ export function ProductCard({
         <p className="mt-2 text-sm text-muted-foreground line-clamp-2 flex-1">
           {shortDescription}
         </p>
-        <div className="mt-4 flex gap-2">
-          <Button asChild variant="secondary" size="sm" className="flex-1">
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Button asChild variant="secondary" size="sm" className="flex-1 min-w-[90px] whitespace-nowrap">
             <Link href={`/products/${product.slug}`}>{t('viewDetails')}</Link>
           </Button>
-          <Button asChild size="sm" className="flex-1">
+          <Button asChild size="sm" className="flex-1 min-w-[90px] whitespace-nowrap">
             <Link href={`/request-quote?product=${product.slug}`}>
               {requestQuoteLabel}
             </Link>
