@@ -312,7 +312,13 @@
     },
     "warranty": {
       "title": "Garancija",
-      "description": "Informacije o garancijskim uslovima i procedurama"
+      "description": "Informacije o garancijskim uslovima i procedurama",
+      "items": {
+        "standard": "Standardna 2-godišnja garancija na sve SOUTH proizvode",
+        "extended": "Dostupne opcije produžene garancije",
+        "parts": "Garantovani originalni rezervni delovi",
+        "technicians": "Sertifikovani servisni tehničari"
+      }
     },
     "service": {
       "title": "Servis i kalibracija",
@@ -324,7 +330,8 @@
       "description": "Naš tim je dostupan za sva vaša pitanja",
       "phone": "Telefon",
       "email": "Email",
-      "hours": "Radno vreme"
+      "hours": "Radno vreme",
+      "hoursValue": "Pon-Pet: 09:00-17:00"
     }
   },
   "news": {
@@ -333,7 +340,36 @@
     "readMore": "Pročitajte više",
     "backToNews": "Nazad na novosti",
     "published": "Objavljeno",
-    "category": "Kategorija"
+    "category": "Kategorija",
+    "ctaText": "Zainteresovani ste da saznate više o našim proizvodima?",
+    "categories": {
+      "product": "Proizvod",
+      "event": "Događaj",
+      "company": "Kompanija",
+      "industry": "Industrija"
+    }
+  },
+  "newsData": {
+    "galaxy-g7-launch-serbia": {
+      "title": "SOUTH Galaxy G7 sada dostupan u Srbiji",
+      "excerpt": "Sa zadovoljstvom objavljujemo dostupnost novog SOUTH Galaxy G7 IMU-RTK GNSS prijemnika u Srbiji. Ovaj vodeći prijemnik donosi naprednu tehnologiju kompenzacije nagiba srpskim geodetima."
+    },
+    "surveying-workshop-belgrade-2026": {
+      "title": "Profesionalna geodetska radionica - Beograd, februar 2026",
+      "excerpt": "Pridružite nam se na praktičnoj radionici koja pokriva najnovije GNSS i totalne stanice tehnologije. Besplatna registracija za SOUTH korisnike."
+    },
+    "new-service-center-capabilities": {
+      "title": "Proširene mogućnosti servisnog centra",
+      "excerpt": "Naš servisni centar u Beogradu je unapređen novom opremom za kalibraciju, omogućavajući brže vreme obrade popravki i kalibracija."
+    },
+    "drone-mapping-regulations-serbia-2026": {
+      "title": "Ažuriranje propisa za mapiranje dronovima u Srbiji 2026",
+      "excerpt": "Pregled novih propisa o dronovima koji stupaju na snagu u Srbiji i kako utiču na profesionalne operacije mapiranja."
+    },
+    "infrastructure-project-success": {
+      "title": "SOUTH oprema pokreće veliki infrastrukturni projekat",
+      "excerpt": "Studija slučaja o tome kako su SOUTH GNSS i totalna stanica oprema podržali veliki projekat izgradnje auto-puta u Srbiji."
+    }
   },
   "about": {
     "title": "O nama",
@@ -475,7 +511,377 @@
     "search": "Pretraži",
     "filter": "Filtriraj",
     "sort": "Sortiraj",
-    "all": "Sve"
+    "all": "Sve",
+    "requestQuote": "Zatražite ponudu",
+    "contactUs": "Kontaktirajte nas"
+  },
+  "productShowcase": {
+    "label": "Istaknuta oprema",
+    "title": "Profesionalna geodetska oprema",
+    "products": {
+      "alps1": {
+        "tagline": "Jednostavna geodezija",
+        "features": ["800 kanala", "Podrška za više konstelacija", "RTK 10mm + 1ppm tačnost"]
+      },
+      "dlSeries": {
+        "tagline": "Precizno nivelisanje",
+        "features": ["0.3mm po km tačnost", "Elektronsko čitanje bar-koda", "Memorija za 10.000 tačaka"]
+      },
+      "slamRtkMe": {
+        "tagline": "Skeniranje unutra i napolju",
+        "features": ["3cm SLAM tačnost", "Vizuelna SLAM tehnologija", "Besprekoran prelaz između okruženja"]
+      }
+    }
+  },
+  "scrollStory": {
+    "introducing": "Predstavljamo",
+    "title": "NS30 Totalna stanica",
+    "subtitle": "Napredna robotska totalna stanica sa superiornim praćenjem mete. Skrolujte da otkrijete šta je čini izvanrednom.",
+    "steps": {
+      "precision": {
+        "title": "Vrhunska preciznost",
+        "description": "Industrijski vodeća ugaona tačnost od 1\" u kombinaciji sa merenjem rastojanja 1mm + 1ppm osigurava da vaša merenja ispunjavaju najviše standarde.",
+        "highlight": "1\" ugaona tačnost"
+      },
+      "tracking": {
+        "title": "Munjevito praćenje",
+        "description": "Napredno robotsko praćenje od 45°/s prati i najbrže pokrete prizme. Nikada ne gubite zakljucanu metu.",
+        "highlight": "45°/s brzina praćenja"
+      },
+      "range": {
+        "title": "Prošireni domet",
+        "description": "Merite do 5000m sa prizmom i 1000m bez reflektora. Pokrijte više terena sa manje postavljanja instrumenta.",
+        "highlight": "5000m domet sa prizmom"
+      },
+      "rugged": {
+        "title": "Dizajnirana za teren",
+        "description": "IP66 konstrukcija otporna na prašinu, kišu i teške uslove na gradilištu. NS30 radi kada uslovi postanu teški.",
+        "highlight": "IP66 zaštita"
+      }
+    },
+    "outro": {
+      "title": "Spremni za nadogradnju?",
+      "description": "Pridružite se hiljadama profesionalnih geodeta koji veruju SOUTH opremi za svoje najzahtevnije projekte."
+    }
+  },
+  "productDetail": {
+    "bookDemo": "Zakažite demo",
+    "noDownloads": "Nema dostupnih preuzimanja."
+  },
+  "productCard": {
+    "featured": "Istaknuto"
+  },
+  "productData": {
+    "inno8": {
+      "shortDescription": "Vodeći IMU-RTK GNSS prijemnik sa najsavremenijom tehnologijom",
+      "description": "SOUTH INNO8 je naš vodeći GNSS prijemnik sa najnovijom IMU kompenzacijom nagiba, praćenjem više konstelacija i industrijskom preciznošću. Savršen za zahtevne geodetske aplikacije koje zahtevaju maksimalnu preciznost i produktivnost.",
+      "highlights": [
+        "Napredna IMU kompenzacija nagiba do 60°",
+        "1408-kanalno praćenje za maksimalnu pokrivenost satelitima",
+        "Ugrađeni 4G modem i WiFi",
+        "e-Bubble za vizualnu pomoć pri nivelisanju",
+        "Izmenjive dvostruke baterije bez isključivanja",
+        "Web interfejs za daljinsku konfiguraciju"
+      ]
+    },
+    "inno7": {
+      "shortDescription": "Profesionalni IMU-RTK GNSS prijemnik sa naprednim funkcijama",
+      "description": "SOUTH INNO7 kombinuje profesionalnu preciznost sa integrisanom IMU tehnologijom za efikasna merenja pod nagibom. Pouzdan izbor za profesionalne geodete koji traže povećanje produktivnosti.",
+      "highlights": [
+        "IMU kompenzacija nagiba do 60°",
+        "Praćenje više GNSS konstelacija",
+        "Integrisani 4G/LTE modem",
+        "Kompaktan i robustan dizajn",
+        "Interni UHF radio"
+      ]
+    },
+    "g7": {
+      "shortDescription": "Premium GNSS prijemnik sa naprednom IMU tehnologijom",
+      "description": "SOUTH G7 predstavlja vrhunac GNSS tehnologije, sa integrisanom IMU za kompenzaciju nagiba, praćenjem više konstelacija i industrijskom preciznošću.",
+      "highlights": [
+        "Napredna IMU kompenzacija nagiba do 60°",
+        "1408-kanalno praćenje",
+        "Ugrađeni 4G modem i WiFi",
+        "e-Bubble za vizualno nivelisanje",
+        "Izmenjive dvostruke baterije bez isključivanja"
+      ]
+    },
+    "g4": {
+      "shortDescription": "Pouzdan GNSS prijemnik za svakodnevnu geodeziju",
+      "description": "SOUTH G4 pruža profesionalne RTK performanse po pristupačnoj ceni. Idealan za geodetske kompanije koje žele da prošire svoj GNSS park bez kompromisa u kvalitetu.",
+      "highlights": [
+        "Odličan odnos cene i kvaliteta za profesionalnu geodeziju",
+        "Puna podrška za više konstelacija",
+        "Ugrađeni UHF radio modem",
+        "Bluetooth i USB povezivanje",
+        "Robustan, pouzdan dizajn"
+      ]
+    },
+    "insight-v3": {
+      "shortDescription": "Vizuelni GNSS prijemnik sa integrisanom kamerom",
+      "description": "SOUTH Insight V3 ima integrisanu kameru za vizuelno pozicioniranje i dokumentaciju. Kombinuje visoko-precizni GNSS sa vizuelnim kontekstom za unapređene geodetske procese.",
+      "highlights": [
+        "Integrisana kamera za vizuelnu dokumentaciju",
+        "IMU kompenzacija nagiba",
+        "Snimanje foto tačaka",
+        "Praćenje više GNSS konstelacija",
+        "Kompaktan sve-u-jednom dizajn"
+      ]
+    },
+    "insight-v2": {
+      "shortDescription": "Kompaktan GNSS prijemnik sa vizuelnim pozicioniranjem",
+      "description": "SOUTH Insight V2 je kompaktan GNSS prijemnik sa mogućnostima vizuelnog pozicioniranja. Savršen za geodete kojima je potrebna pouzdana RTK preciznost sa foto dokumentacijom.",
+      "highlights": [
+        "Mogućnost vizuelnog pozicioniranja",
+        "IMU kompenzacija nagiba",
+        "Praćenje više GNSS konstelacija",
+        "Kompaktan dizajn",
+        "Integrisane komunikacije"
+      ]
+    },
+    "alps1": {
+      "shortDescription": "GNSS prijemnik početnog nivoa za osnovnu geodeziju",
+      "description": "SOUTH ALPS1 je pristupačan GNSS prijemnik početnog nivoa, savršen za one koji počinju sa geodezijom ili kojima treba pouzdan rezervni uređaj.",
+      "highlights": [
+        "Opcija pristupačna budžetu",
+        "Podrška za više konstelacija",
+        "Jednostavno rukovanje",
+        "Robustan dizajn",
+        "Standardno povezivanje"
+      ]
+    },
+    "slam-rtk-me": {
+      "shortDescription": "Ručni GNSS/SLAM hibridni prijemnik",
+      "description": "SOUTH SLAM RTK ME kombinuje GNSS pozicioniranje sa SLAM tehnologijom za besprekorno merenje unutra i napolju. Radi u okruženjima bez GPS signala koristeći vizuelni SLAM.",
+      "highlights": [
+        "Hibridno GNSS/SLAM pozicioniranje",
+        "Besprekoran prelaz unutra-napolju",
+        "Ručno rukovanje",
+        "Prikupljanje tačaka u realnom vremenu",
+        "Vizuelna SLAM tehnologija"
+      ]
+    },
+    "dotlas-plus": {
+      "shortDescription": "Hibridni GNSS SLAM prijemnik za složena okruženja",
+      "description": "SOUTH DotLas Plus je hibridni GNSS/SLAM prijemnik koji kombinuje satelitsko pozicioniranje sa vizuelnim SLAM-om za sveobuhvatnu pokrivenost u bilo kom okruženju.",
+      "highlights": [
+        "GNSS + SLAM hibridno pozicioniranje",
+        "Snimanje oblaka tačaka visoke gustine",
+        "Besprekoran prelaz između okruženja",
+        "Vizualizacija u realnom vremenu",
+        "Kompaktan ručni dizajn"
+      ]
+    },
+    "n7": {
+      "shortDescription": "Premium robotska totalna stanica sa naprednim praćenjem",
+      "description": "SOUTH N7 je vodeća robotska totalna stanica sa najsavremenijim praćenjem mete, visoko-preciznim EDM i intuitivnim rukovanjem. Dizajnirana za najzahtevnije građevinske i geodetske aplikacije.",
+      "highlights": [
+        "Napredno automatsko prepoznavanje mete (ATR)",
+        "Zaključavanje praćenja pri 45°/s",
+        "Windows CE operativni sistem na uređaju",
+        "Veliki ekran u boji sa dodirom",
+        "5000m domet sa prizmom",
+        "Ugrađena kamera za vizuelnu dokumentaciju"
+      ]
+    },
+    "n6": {
+      "shortDescription": "Manualna totalna stanica sa odličnom preciznošću",
+      "description": "SOUTH N6 Serija nudi profesionalnu funkcionalnost manualne totalne stanice sa odličnom preciznošću i pouzdanošću. Savršena za standardne geodetske zadatke.",
+      "highlights": [
+        "Dostupna u 2\" i 5\" preciznosti",
+        "EDM bez reflektora",
+        "Interfejs sa ekranom u boji na dodir",
+        "Dugotrajan rad baterije",
+        "Kompaktan dizajn za lak transport"
+      ]
+    },
+    "n40": {
+      "shortDescription": "Manualna totalna stanica za pouzdana svakodnevna merenja",
+      "description": "SOUTH N40 je pouzdana manualna totalna stanica koja pruža precizna merenja za standardne geodetske zadatke. Proveren radni konj za geodete koji cene jednostavnost i pouzdanost.",
+      "highlights": [
+        "Dokazana pouzdana performansa",
+        "Jednostavan interfejs za korišćenje",
+        "Odlična vrednost za početni nivo",
+        "Laserski centrič",
+        "USB prenos podataka"
+      ]
+    },
+    "n3": {
+      "shortDescription": "Kompaktna manualna totalna stanica",
+      "description": "SOUTH N3 je kompaktna i lagana manualna totalna stanica savršena za osnovne geodetske i građevinske zadatke iskolčenja.",
+      "highlights": [
+        "Kompaktna i lagana",
+        "Jednostavno rukovanje",
+        "Pouzdana performansa",
+        "Standardno povezivanje",
+        "Pristupačna opcija"
+      ]
+    },
+    "n1": {
+      "shortDescription": "Totalna stanica sa Android operativnim sistemom",
+      "description": "SOUTH N1 je inovativna totalna stanica sa Android operativnim sistemom koja kombinuje tradicionalnu geodeziju sa modernim rukovanjem nalik pametnom telefonu.",
+      "highlights": [
+        "Android operativni sistem",
+        "Poznati interfejs nalik pametnom telefonu",
+        "Rad zasnovan na aplikacijama",
+        "Moderne opcije povezivanja",
+        "Lako ažuriranje softvera"
+      ]
+    },
+    "ns10": {
+      "shortDescription": "Robotska totalna stanica sa automatskim praćenjem",
+      "description": "SOUTH NS10 je robotska totalna stanica sa automatskim prepoznavanjem i praćenjem mete. Savršena za geodetske operacije jedne osobe.",
+      "highlights": [
+        "Automatsko prepoznavanje mete",
+        "Rad jedne osobe",
+        "Brza sposobnost praćenja",
+        "Robusna konstrukcija",
+        "Dugotrajan rad baterije"
+      ]
+    },
+    "ns30": {
+      "shortDescription": "Napredna robotska totalna stanica",
+      "description": "SOUTH NS30 je napredna robotska totalna stanica sa superiornim performansama praćenja i visoko-preciznim merenjima za zahtevne aplikacije.",
+      "highlights": [
+        "Superiorne performanse praćenja",
+        "Visoko-precizni EDM",
+        "Napredni ATR sistem",
+        "Veliki ekran na dodir",
+        "Široke mogućnosti povezivanja"
+      ]
+    },
+    "spl-series": {
+      "shortDescription": "3D laserski skeneri za visoko-precizno skeniranje",
+      "description": "SOUTH SPL Serija 3D laserski skeneri isporučuju oblake tačaka visoke gustine za detaljnu as-built dokumentaciju, BIM i očuvanje kulturne baštine.",
+      "highlights": [
+        "Ultra-visoka brzina skeniranja",
+        "Skeniranje pune kupole",
+        "Integrisana HDR kamera",
+        "Registracija na uređaju",
+        "Kompaktan i prenosiv"
+      ]
+    },
+    "robotslam-multi": {
+      "shortDescription": "Ručni 3D laserski skener sa SLAM tehnologijom",
+      "description": "SOUTH RobotSLAM Multi je ručno rešenje za mobilno mapiranje koje koristi SLAM tehnologiju za kreiranje 3D oblaka tačaka u okruženjima bez GPS signala.",
+      "highlights": [
+        "Pozicioniranje zasnovano na SLAM-u",
+        "Radi u oblastima bez GPS-a",
+        "Ručno rukovanje",
+        "Vizualizacija u realnom vremenu",
+        "Oblaci tačaka u boji sa kamerom"
+      ]
+    },
+    "robotslam-lite": {
+      "shortDescription": "Lagani ručni 3D skener",
+      "description": "SOUTH RobotSLAM Lite je lagani ručni skener za brzo mapiranje unutrašnjosti i as-built snimanje.",
+      "highlights": [
+        "Ultra-lagani dizajn",
+        "Brza sposobnost skeniranja",
+        "Jednostavno rukovanje",
+        "Oblak tačaka u realnom vremenu",
+        "Optimizacija za unutrašnjost"
+      ]
+    },
+    "h6": {
+      "shortDescription": "Robustan Android terenski kontroler",
+      "description": "SOUTH H6 je robustan ručni kontroler zasnovan na Androidu dizajniran za terensku geodeziju sa profesionalnim geodetskim softverom.",
+      "highlights": [
+        "Ekran čitljiv na suncu",
+        "Baterija za ceo dan",
+        "Robusna IP68 konstrukcija",
+        "Prethodno instaliran geodetski softver",
+        "4G povezivanje"
+      ]
+    },
+    "h7": {
+      "shortDescription": "Profesionalni kolektor podataka sa velikim ekranom",
+      "description": "SOUTH H7 je profesionalni kolektor podataka sa velikim ekranom i snažnom obradom za zahtevne terenske aplikacije.",
+      "highlights": [
+        "Veliki 7-inčni ekran",
+        "Snažne performanse",
+        "Produžen rad baterije",
+        "Profesionalni softverski paket",
+        "Višestruke opcije povezivanja"
+      ]
+    },
+    "h9": {
+      "shortDescription": "Kompaktan robustan kontroler",
+      "description": "SOUTH H9 je kompaktan i robustan kolektor podataka savršen za svakodnevne geodetske zadatke sa pouzdanim performansama.",
+      "highlights": [
+        "Kompaktan format",
+        "Pouzdane performanse",
+        "Robusna konstrukcija",
+        "Geodetski softver uključen",
+        "Dober rad baterije"
+      ]
+    },
+    "h10": {
+      "shortDescription": "Premium vodeći kontroler",
+      "description": "SOUTH H10 je naš premium vodeći kolektor podataka sa najnovijom tehnologijom, najvećim ekranom i najsnažnijom obradom.",
+      "highlights": [
+        "Najveća opcija ekrana",
+        "Najsnažnija obrada",
+        "Izuzetno trajanje baterije",
+        "Premium kvalitet izrade",
+        "Opcija 5G povezivanja"
+      ]
+    },
+    "n80t": {
+      "shortDescription": "GNSS tablet kontroler",
+      "description": "SOUTH N80/N80T je robustan tablet kontroler sa opcionom integrisanom GNSS antenom za samostalne terenske operacije.",
+      "highlights": [
+        "Opciona integrisana GNSS antena",
+        "Veliki tablet ekran",
+        "Samostalna RTK sposobnost (N80T)",
+        "Baterija za ceo dan",
+        "Robustan dizajn"
+      ]
+    },
+    "atlas-leveling": {
+      "shortDescription": "Kompletan set za automatsko nivelisanje",
+      "description": "SOUTH Atlas Set za nivelisanje je kompletan paket automatskog nivelira uključujući stativ, letvu i pribor za profesionalne nivelmanske radove.",
+      "highlights": [
+        "Kompletan set sa priborom",
+        "Visoko-precizni automatski kompenzator",
+        "Pouzdana performansa",
+        "Jednostavan za korišćenje",
+        "Trajna konstrukcija"
+      ]
+    },
+    "dl-series": {
+      "shortDescription": "Digitalni nivelmanski instrumenti",
+      "description": "SOUTH DL Serija digitalnih nivelmana obezbeđuje elektronsko čitanje bar-koda za precizne i efikasne nivelmanske radove.",
+      "highlights": [
+        "Elektronsko čitanje bar-koda",
+        "Visoko-precizna merenja",
+        "Skladištenje podataka na uređaju",
+        "USB povezivanje",
+        "Dostupno više modela"
+      ]
+    },
+    "m20": {
+      "shortDescription": "Bespilotno plovilo za batimetrijska merenja",
+      "description": "SOUTH M20 USV je bespilotno plovilo dizajnirano za autonomna batimetrijska merenja na jezerima, rekama i priobalnim oblastima.",
+      "highlights": [
+        "Autonomne merne misije",
+        "Daljinsko upravljanje",
+        "Opcija integrisanog dubinomera",
+        "RTK GNSS pozicioniranje",
+        "Sistem za izbegavanje sudara"
+      ]
+    },
+    "m10": {
+      "shortDescription": "Kompaktno bespilotno merno plovilo",
+      "description": "SOUTH M10 USV je kompaktno bespilotno plovilo savršeno za merenja na plitkim vodama i u skučenim prostorima.",
+      "highlights": [
+        "Kompaktna veličina za transport",
+        "Sposobnost rada na plitkim vodama",
+        "Lako postavljanje",
+        "GNSS pozicioniranje",
+        "Integracija dubinomera"
+      ]
+    }
   },
   "legal": {
     "privacy": {

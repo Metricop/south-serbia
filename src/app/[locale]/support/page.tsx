@@ -76,10 +76,10 @@ export default async function SupportPage({ params }: Props) {
               {t('warranty.description')}
             </p>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li>Standard 2-year warranty on all SOUTH products</li>
-              <li>Extended warranty options available</li>
-              <li>Original spare parts guaranteed</li>
-              <li>Certified repair technicians</li>
+              <li>{t('warranty.items.standard')}</li>
+              <li>{t('warranty.items.extended')}</li>
+              <li>{t('warranty.items.parts')}</li>
+              <li>{t('warranty.items.technicians')}</li>
             </ul>
           </GlassCard>
 
@@ -124,7 +124,7 @@ export default async function SupportPage({ params }: Props) {
               <Clock className="h-5 w-5 text-primary" />
               <div>
                 <p className="text-sm text-muted-foreground">{t('contact.hours')}</p>
-                <p className="font-medium">Mon-Fri: 09:00-17:00</p>
+                <p className="font-medium">{t('contact.hoursValue')}</p>
               </div>
             </div>
           </div>

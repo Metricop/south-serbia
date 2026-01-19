@@ -36,11 +36,40 @@ export default async function NewsArticlePage({ params }: Props) {
   const { locale, slug } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('news');
+  const tData = await getTranslations('newsData');
+  const tCommon = await getTranslations('common');
 
   const article = getNewsArticleBySlug(slug);
 
   if (!article) {
     notFound();
+  }
+
+  // Get translated content
+  let title = article.title;
+  let excerpt = article.excerpt;
+  try {
+    const translatedTitle = tData(`${article.slug}.title`);
+    const translatedExcerpt = tData(`${article.slug}.excerpt`);
+    if (translatedTitle && !translatedTitle.includes(article.slug)) {
+      title = translatedTitle;
+    }
+    if (translatedExcerpt && !translatedExcerpt.includes(article.slug)) {
+      excerpt = translatedExcerpt;
+    }
+  } catch {
+    // Keep defaults
+  }
+
+  // Get translated category
+  let categoryLabel: string = article.category;
+  try {
+    const translatedCategory = t(`categories.${article.category}`);
+    if (translatedCategory && !translatedCategory.includes('categories.')) {
+      categoryLabel = translatedCategory;
+    }
+  } catch {
+    // Keep default
   }
 
   return (
@@ -60,7 +89,7 @@ export default async function NewsArticlePage({ params }: Props) {
           <div className="relative aspect-video rounded-lg overflow-hidden bg-muted mb-6">
             <Image
               src={article.image}
-              alt={article.title}
+              alt={title}
               fill
               className="object-cover"
               priority
@@ -69,7 +98,7 @@ export default async function NewsArticlePage({ params }: Props) {
           </div>
 
           <div className="flex items-center gap-4 mb-4">
-            <Badge>{article.category}</Badge>
+            <Badge>{categoryLabel}</Badge>
             <span className="flex items-center text-sm text-muted-foreground">
               <Calendar className="h-4 w-4 mr-1" />
               {new Date(article.date).toLocaleDateString()}
@@ -82,8 +111,8 @@ export default async function NewsArticlePage({ params }: Props) {
             )}
           </div>
 
-          <h1 className="text-3xl lg:text-4xl font-bold mb-4">{article.title}</h1>
-          <p className="text-lg text-muted-foreground">{article.excerpt}</p>
+          <h1 className="text-3xl lg:text-4xl font-bold mb-4">{title}</h1>
+          <p className="text-lg text-muted-foreground">{excerpt}</p>
         </GlassCard>
 
         {/* Content */}
@@ -97,14 +126,14 @@ export default async function NewsArticlePage({ params }: Props) {
         {/* CTA */}
         <div className="mt-8 text-center">
           <p className="text-muted-foreground mb-4">
-            Interested in learning more about our products?
+            {t('ctaText')}
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Button asChild>
-              <Link href="/request-quote">Request a Quote</Link>
+              <Link href="/request-quote">{tCommon('requestQuote')}</Link>
             </Button>
             <Button asChild variant="outline">
-              <Link href="/contact">Contact Us</Link>
+              <Link href="/contact">{tCommon('contactUs')}</Link>
             </Button>
           </div>
         </div>

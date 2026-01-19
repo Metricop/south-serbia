@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import { useTranslations } from 'next-intl';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Image from 'next/image';
@@ -8,34 +9,31 @@ import Image from 'next/image';
 gsap.registerPlugin(ScrollTrigger);
 
 interface ShowcaseProduct {
+  key: string;
   name: string;
-  tagline: string;
   image: string;
-  features: string[];
 }
 
 const showcaseProducts: ShowcaseProduct[] = [
   {
+    key: 'alps1',
     name: 'ALPS1 GNSS',
-    tagline: 'Survey Made Simple',
     image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-alps1-gnss-prijemnik-prednji-pogled.webp?v=1768649894',
-    features: ['800 Channels', 'Multi-Constellation Support', 'RTK 10mm + 1ppm Accuracy'],
   },
   {
+    key: 'dlSeries',
     name: 'DL Series Nivelir',
-    tagline: 'Precision Leveling',
     image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south_dl_serija_digitalni_nivelir.webp?v=1768649895',
-    features: ['0.3mm per km Accuracy', 'Electronic Bar-Code Reading', '10,000 Points Storage'],
   },
   {
+    key: 'slamRtkMe',
     name: 'SLAM RTK ME',
-    tagline: 'Indoor-Outdoor Scanning',
     image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-slam-rtk-me-gnss-slam-rucni-skener-bocni-pogled.webp?v=1768649894',
-    features: ['3cm SLAM Accuracy', 'Visual SLAM Technology', 'Seamless Environment Transition'],
   },
 ];
 
 export function ProductShowcase() {
+  const t = useTranslations('productShowcase');
   const containerRef = useRef<HTMLDivElement>(null);
   const productsRef = useRef<HTMLDivElement>(null);
 
@@ -96,56 +94,59 @@ export function ProductShowcase() {
       <div className="section-container relative">
         {/* Section header */}
         <div className="text-center mb-12 lg:mb-20">
-          <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-3 sm:mb-4">Featured Equipment</p>
+          <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-3 sm:mb-4">{t('label')}</p>
           <h2 className="text-2xl sm:text-3xl lg:text-5xl font-bold text-foreground">
-            Professional-Grade Surveying
+            {t('title')}
           </h2>
         </div>
 
         {/* Products */}
         <div ref={productsRef} className="space-y-16 sm:space-y-24 lg:space-y-48">
-          {showcaseProducts.map((product, index) => (
-            <div
-              key={product.name}
-              className={`showcase-card flex flex-col ${
-                index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
-              } items-center gap-8 sm:gap-12 lg:gap-20`}
-            >
-              {/* Product Image */}
-              <div className="showcase-image relative w-full lg:w-1/2 aspect-[4/5] max-w-xs sm:max-w-md">
-                <Image
-                  src={product.image}
-                  alt={product.name}
-                  fill
-                  className="object-contain drop-shadow-2xl"
-                  sizes="(max-width: 640px) 80vw, (max-width: 1024px) 60vw, 50vw"
-                />
-                {/* Subtle ambient glow */}
-                <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-full blur-3xl -z-10" />
-              </div>
+          {showcaseProducts.map((product, index) => {
+            const features = t.raw(`products.${product.key}.features`) as string[];
+            return (
+              <div
+                key={product.key}
+                className={`showcase-card flex flex-col ${
+                  index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
+                } items-center gap-8 sm:gap-12 lg:gap-20`}
+              >
+                {/* Product Image */}
+                <div className="showcase-image relative w-full lg:w-1/2 aspect-[4/5] max-w-xs sm:max-w-md">
+                  <Image
+                    src={product.image}
+                    alt={product.name}
+                    fill
+                    className="object-contain drop-shadow-2xl"
+                    sizes="(max-width: 640px) 80vw, (max-width: 1024px) 60vw, 50vw"
+                  />
+                  {/* Subtle ambient glow */}
+                  <div className="absolute -inset-4 bg-[#d91f20]/10 rounded-full blur-3xl -z-10" />
+                </div>
 
-              {/* Product Content */}
-              <div className="showcase-content w-full lg:w-1/2 text-center lg:text-left">
-                <p className="text-xs sm:text-sm uppercase tracking-widest text-[#d91f20] mb-2">
-                  SOUTH {product.name}
-                </p>
-                <h3 className="text-2xl sm:text-3xl lg:text-5xl font-bold text-foreground mb-3 sm:mb-4">
-                  {product.tagline}
-                </h3>
-                <div className="space-y-2 sm:space-y-3 mt-4 sm:mt-8">
-                  {product.features.map((feature, i) => (
-                    <div
-                      key={i}
-                      className="showcase-feature flex items-center justify-center lg:justify-start gap-2 sm:gap-3 text-muted-foreground"
-                    >
-                      <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#d91f20] shrink-0" />
-                      <span className="text-sm sm:text-base lg:text-lg">{feature}</span>
-                    </div>
-                  ))}
+                {/* Product Content */}
+                <div className="showcase-content w-full lg:w-1/2 text-center lg:text-left">
+                  <p className="text-xs sm:text-sm uppercase tracking-widest text-[#d91f20] mb-2">
+                    SOUTH {product.name}
+                  </p>
+                  <h3 className="text-2xl sm:text-3xl lg:text-5xl font-bold text-foreground mb-3 sm:mb-4">
+                    {t(`products.${product.key}.tagline`)}
+                  </h3>
+                  <div className="space-y-2 sm:space-y-3 mt-4 sm:mt-8">
+                    {features.map((feature, i) => (
+                      <div
+                        key={i}
+                        className="showcase-feature flex items-center justify-center lg:justify-start gap-2 sm:gap-3 text-muted-foreground"
+                      >
+                        <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#d91f20] shrink-0" />
+                        <span className="text-sm sm:text-base lg:text-lg">{feature}</span>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

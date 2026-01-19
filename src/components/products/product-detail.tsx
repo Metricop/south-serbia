@@ -1,15 +1,14 @@
 'use client';
 
 import Image from 'next/image';
-import { useTranslations, useLocale } from 'next-intl';
+import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { GlassCard } from '@/components/shared/glass-card';
 import { ProductCard } from '@/components/shared/product-card';
 import { getRelatedProducts } from '@/data/products';
-import { categoryLabels, type Product } from '@/types/product';
+import type { Product } from '@/types/product';
 import {
   Check,
   Download,
@@ -23,8 +22,26 @@ interface ProductDetailProps {
 
 export function ProductDetail({ product }: ProductDetailProps) {
   const t = useTranslations('products');
-  const locale = useLocale() as 'sr-Latn' | 'en';
+  const tDetail = useTranslations('productDetail');
+  const tProduct = useTranslations('productData');
   const relatedProducts = getRelatedProducts(product.relatedProducts);
+
+  // Get translated product content
+  let shortDescription = product.shortDescription;
+  let highlights = product.highlights;
+
+  try {
+    const translatedDesc = tProduct(`${product.slug}.shortDescription`);
+    if (translatedDesc && !translatedDesc.includes(product.slug)) {
+      shortDescription = translatedDesc;
+    }
+    const translatedHighlights = tProduct.raw(`${product.slug}.highlights`) as string[];
+    if (translatedHighlights && Array.isArray(translatedHighlights)) {
+      highlights = translatedHighlights;
+    }
+  } catch {
+    // Keep defaults if translation doesn't exist
+  }
 
   return (
     <div className="section-container py-8 lg:py-16">
@@ -73,12 +90,9 @@ export function ProductDetail({ product }: ProductDetailProps) {
 
         {/* Product Info */}
         <div>
-          <Badge variant="secondary" className="mb-4">
-            {categoryLabels[product.category][locale === 'sr-Latn' ? 'sr' : 'en']}
-          </Badge>
           <h1 className="text-3xl lg:text-4xl font-bold mb-4">{product.name}</h1>
           <p className="text-lg text-muted-foreground mb-6">
-            {product.shortDescription}
+            {shortDescription}
           </p>
 
           {/* Key Specs Preview */}
@@ -102,7 +116,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="flex-1">
-              <Link href="/book-demo">Book Demo</Link>
+              <Link href="/book-demo">{tDetail('bookDemo')}</Link>
             </Button>
           </div>
         </div>
@@ -110,17 +124,17 @@ export function ProductDetail({ product }: ProductDetailProps) {
 
       {/* Tabs */}
       <Tabs defaultValue="highlights" className="mb-16">
-        <TabsList className="w-full justify-start overflow-x-auto">
-          <TabsTrigger value="highlights" className="min-h-[44px] px-4">{t('highlights')}</TabsTrigger>
-          <TabsTrigger value="specs" className="min-h-[44px] px-4">{t('specs')}</TabsTrigger>
-          <TabsTrigger value="downloads" className="min-h-[44px] px-4">{t('downloads')}</TabsTrigger>
+        <TabsList className="w-full h-auto flex-wrap justify-start gap-2 p-2">
+          <TabsTrigger value="highlights" className="min-h-[44px] px-4 sm:px-6">{t('highlights')}</TabsTrigger>
+          <TabsTrigger value="specs" className="min-h-[44px] px-4 sm:px-6">{t('specs')}</TabsTrigger>
+          <TabsTrigger value="downloads" className="min-h-[44px] px-4 sm:px-6">{t('downloads')}</TabsTrigger>
         </TabsList>
 
         <TabsContent value="highlights" className="mt-6">
           <GlassCard>
             <h3 className="font-semibold text-lg mb-4">{t('highlights')}</h3>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
-              {product.highlights.map((highlight, index) => (
+              {highlights.map((highlight, index) => (
                 <li key={index} className="flex items-start gap-3">
                   <Check className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                   <span className="text-muted-foreground">{highlight}</span>
@@ -170,7 +184,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                 ))}
               </ul>
             ) : (
-              <p className="text-muted-foreground">No downloads available.</p>
+              <p className="text-muted-foreground">{tDetail('noDownloads')}</p>
             )}
           </GlassCard>
         </TabsContent>

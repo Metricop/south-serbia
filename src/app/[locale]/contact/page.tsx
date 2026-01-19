@@ -3,7 +3,7 @@ import { SectionHeader } from '@/components/shared/section-header';
 import { GlassCard } from '@/components/shared/glass-card';
 import { ContactForm } from '@/components/forms/contact-form';
 import { MapWrapper } from '@/components/map-wrapper';
-import { MapPin, Phone, Mail, Clock, Handshake } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -38,8 +38,8 @@ export default async function ContactPage({ params }: Props) {
                   <div>
                     <p className="text-sm text-muted-foreground">{t('info.address')}</p>
                     <p className="font-medium">
-                      Bulevar Mihajla Pupina 10<br />
-                      11070 Novi Beograd<br />
+                      Generala Černjajeva 14<br />
+                      18100 Niš<br />
                       Serbia
                     </p>
                   </div>
@@ -75,19 +75,6 @@ export default async function ContactPage({ params }: Props) {
                   </div>
                 </div>
               </div>
-            </GlassCard>
-
-            {/* Dealer Inquiry */}
-            <GlassCard id="partners">
-              <div className="flex items-center gap-4 mb-4">
-                <div className="p-2 rounded-lg bg-primary/10 text-primary">
-                  <Handshake className="h-5 w-5" />
-                </div>
-                <h2 className="text-lg font-bold">{t('dealer.title')}</h2>
-              </div>
-              <p className="text-muted-foreground text-sm">
-                {t('dealer.description')}
-              </p>
             </GlassCard>
           </div>
 

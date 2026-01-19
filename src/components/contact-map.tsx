@@ -15,14 +15,14 @@ const customIcon = new Icon({
   shadowSize: [41, 41],
 });
 
-// Belgrade coordinates (Novi Beograd area)
-const POSITION: [number, number] = [44.8125, 20.4225];
+// Niš coordinates (Generala Černjajeva 14)
+const POSITION: [number, number] = [43.3203, 21.8958];
 
 export default function ContactMap() {
   return (
     <MapContainer
       center={POSITION}
-      zoom={14}
+      zoom={16}
       className="h-[250px] sm:h-[300px] lg:h-[400px] w-full rounded-xl"
       scrollWheelZoom={false}
     >
@@ -35,9 +35,9 @@ export default function ContactMap() {
           <div className="text-sm">
             <strong>SOUTH Serbia</strong>
             <br />
-            Bulevar Mihajla Pupina 10
+            Generala Černjajeva 14
             <br />
-            11070 Novi Beograd
+            18100 Niš
           </div>
         </Popup>
       </Marker>

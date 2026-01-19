@@ -1,6 +1,8 @@
+'use client';
+
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { GlassCard } from './glass-card';
 import type { Product } from '@/types/product';
@@ -23,9 +25,23 @@ export function ProductCard({
   requestQuoteLabel,
   className,
 }: ProductCardProps) {
+  const t = useTranslations('common');
+  const tProduct = useTranslations('productData');
+
   const imageUrl = product.images[0]?.startsWith('http')
     ? product.images[0]
     : getPlaceholderImage(product.name);
+
+  // Get translated product content - always use translation if key exists
+  let shortDescription = product.shortDescription;
+  try {
+    const translated = tProduct(`${product.slug}.shortDescription`);
+    if (translated && !translated.includes(product.slug)) {
+      shortDescription = translated;
+    }
+  } catch {
+    // Keep default if translation doesn't exist
+  }
 
   return (
     <GlassCard hover className={cn('h-full flex flex-col', className)}>
@@ -38,26 +54,20 @@ export function ProductCard({
             className="object-contain transition-transform duration-300 group-hover:scale-105"
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           />
-          {product.featured && (
-            <Badge className="absolute top-3 left-3">Featured</Badge>
-          )}
         </div>
       </Link>
       <div className="flex-1 flex flex-col">
-        <Badge variant="secondary" className="w-fit mb-2">
-          {product.category}
-        </Badge>
         <Link href={`/products/${product.slug}`}>
           <h3 className="font-semibold text-lg text-foreground hover:text-[#d91f20] transition-colors">
             {product.name}
           </h3>
         </Link>
         <p className="mt-2 text-sm text-muted-foreground line-clamp-2 flex-1">
-          {product.shortDescription}
+          {shortDescription}
         </p>
         <div className="mt-4 flex gap-2">
           <Button asChild variant="secondary" size="sm" className="flex-1">
-            <Link href={`/products/${product.slug}`}>Details</Link>
+            <Link href={`/products/${product.slug}`}>{t('viewDetails')}</Link>
           </Button>
           <Button asChild size="sm" className="flex-1">
             <Link href={`/request-quote?product=${product.slug}`}>

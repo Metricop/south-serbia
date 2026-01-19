@@ -192,7 +192,7 @@ export const emailHeader = `
 export const emailFooter = `
 <div class="footer">
   <div class="footer-logo">SOUTH Serbia</div>
-  <p class="footer-text">Bulevar Mihajla Pupina 10, 11070 Novi Beograd</p>
+  <p class="footer-text">Generala Černjajeva 14, 18100 Niš</p>
   <p class="footer-text">
     <a href="tel:+381111234567" class="footer-link">+381 11 123 4567</a> |
     <a href="mailto:info@metricop.com" class="footer-link">info@metricop.com</a>

@@ -312,7 +312,13 @@
     },
     "warranty": {
       "title": "Warranty",
-      "description": "Information about warranty terms and procedures"
+      "description": "Information about warranty terms and procedures",
+      "items": {
+        "standard": "Standard 2-year warranty on all SOUTH products",
+        "extended": "Extended warranty options available",
+        "parts": "Original spare parts guaranteed",
+        "technicians": "Certified repair technicians"
+      }
     },
     "service": {
       "title": "Service & Calibration",
@@ -324,7 +330,8 @@
       "description": "Our team is available for all your questions",
       "phone": "Phone",
       "email": "Email",
-      "hours": "Business Hours"
+      "hours": "Business Hours",
+      "hoursValue": "Mon-Fri: 09:00-17:00"
     }
   },
   "news": {
@@ -333,7 +340,36 @@
     "readMore": "Read More",
     "backToNews": "Back to News",
     "published": "Published",
-    "category": "Category"
+    "category": "Category",
+    "ctaText": "Interested in learning more about our products?",
+    "categories": {
+      "product": "Product",
+      "event": "Event",
+      "company": "Company",
+      "industry": "Industry"
+    }
+  },
+  "newsData": {
+    "galaxy-g7-launch-serbia": {
+      "title": "SOUTH Galaxy G7 Now Available in Serbia",
+      "excerpt": "We are excited to announce the availability of the new SOUTH Galaxy G7 IMU-RTK GNSS receiver in Serbia. This flagship receiver brings advanced tilt compensation technology to Serbian surveyors."
+    },
+    "surveying-workshop-belgrade-2026": {
+      "title": "Professional Surveying Workshop - Belgrade, February 2026",
+      "excerpt": "Join us for a hands-on workshop covering the latest GNSS and total station technologies. Free registration for SOUTH customers."
+    },
+    "new-service-center-capabilities": {
+      "title": "Expanded Service Center Capabilities",
+      "excerpt": "Our Belgrade service center has been upgraded with new calibration equipment, enabling faster turnaround times for repairs and calibrations."
+    },
+    "drone-mapping-regulations-serbia-2026": {
+      "title": "Drone Mapping Regulations Update for Serbia 2026",
+      "excerpt": "An overview of the new drone regulations coming into effect in Serbia and how they affect professional mapping operations."
+    },
+    "infrastructure-project-success": {
+      "title": "SOUTH Equipment Powers Major Infrastructure Project",
+      "excerpt": "A case study on how SOUTH GNSS and total station equipment supported a major highway construction project in Serbia."
+    }
   },
   "about": {
     "title": "About Us",
@@ -475,7 +511,377 @@
     "search": "Search",
     "filter": "Filter",
     "sort": "Sort",
-    "all": "All"
+    "all": "All",
+    "requestQuote": "Request a Quote",
+    "contactUs": "Contact Us"
+  },
+  "productShowcase": {
+    "label": "Featured Equipment",
+    "title": "Professional-Grade Surveying",
+    "products": {
+      "alps1": {
+        "tagline": "Survey Made Simple",
+        "features": ["800 Channels", "Multi-Constellation Support", "RTK 10mm + 1ppm Accuracy"]
+      },
+      "dlSeries": {
+        "tagline": "Precision Leveling",
+        "features": ["0.3mm per km Accuracy", "Electronic Bar-Code Reading", "10,000 Points Storage"]
+      },
+      "slamRtkMe": {
+        "tagline": "Indoor-Outdoor Scanning",
+        "features": ["3cm SLAM Accuracy", "Visual SLAM Technology", "Seamless Environment Transition"]
+      }
+    }
+  },
+  "scrollStory": {
+    "introducing": "Introducing",
+    "title": "NS30 Total Station",
+    "subtitle": "Advanced robotic total station with superior tracking performance. Scroll to discover what makes it extraordinary.",
+    "steps": {
+      "precision": {
+        "title": "Ultimate Precision",
+        "description": "Industry-leading 1\" angular accuracy combined with 1mm + 1ppm distance measurement ensures your surveys meet the highest standards.",
+        "highlight": "1\" angle accuracy"
+      },
+      "tracking": {
+        "title": "Blazing Fast Tracking",
+        "description": "Advanced robotic tracking at 45°/s keeps up with the fastest prism movements. Never lose lock on your target.",
+        "highlight": "45°/s tracking speed"
+      },
+      "range": {
+        "title": "Extended Range",
+        "description": "Reach up to 5000m with prism measurements and 1000m reflectorless. Cover more ground with fewer setups.",
+        "highlight": "5000m prism range"
+      },
+      "rugged": {
+        "title": "Built for the Field",
+        "description": "IP66 rated construction withstands dust, rain, and harsh job site conditions. The NS30 performs when conditions get tough.",
+        "highlight": "IP66 weather sealed"
+      }
+    },
+    "outro": {
+      "title": "Ready to Upgrade?",
+      "description": "Join thousands of professional surveyors who trust SOUTH equipment for their most demanding projects."
+    }
+  },
+  "productDetail": {
+    "bookDemo": "Book Demo",
+    "noDownloads": "No downloads available."
+  },
+  "productCard": {
+    "featured": "Featured"
+  },
+  "productData": {
+    "inno8": {
+      "shortDescription": "Flagship IMU-RTK GNSS receiver with cutting-edge technology",
+      "description": "The SOUTH INNO8 is our flagship GNSS receiver featuring the latest IMU tilt compensation, multi-constellation tracking, and industry-leading accuracy. Perfect for demanding surveying applications requiring maximum precision and productivity.",
+      "highlights": [
+        "Advanced IMU tilt compensation up to 60°",
+        "1408-channel tracking for maximum satellite coverage",
+        "Built-in 4G modem and WiFi",
+        "e-Bubble for visual leveling assistance",
+        "Hot-swappable dual batteries",
+        "Web UI for remote configuration"
+      ]
+    },
+    "inno7": {
+      "shortDescription": "Professional IMU-RTK GNSS receiver with advanced features",
+      "description": "The SOUTH INNO7 combines professional-grade accuracy with integrated IMU technology for efficient tilt measurements. A reliable choice for professional surveyors seeking productivity gains.",
+      "highlights": [
+        "IMU tilt compensation up to 60°",
+        "Multi-constellation GNSS tracking",
+        "Integrated 4G/LTE modem",
+        "Compact and rugged design",
+        "Internal UHF radio"
+      ]
+    },
+    "g7": {
+      "shortDescription": "Premium GNSS receiver with advanced IMU technology",
+      "description": "The SOUTH G7 represents the pinnacle of GNSS technology, featuring integrated IMU for tilt compensation, multi-constellation tracking, and industry-leading accuracy.",
+      "highlights": [
+        "Advanced IMU tilt compensation up to 60°",
+        "1408-channel tracking",
+        "Built-in 4G modem and WiFi",
+        "e-Bubble for visual leveling",
+        "Hot-swappable dual batteries"
+      ]
+    },
+    "g4": {
+      "shortDescription": "Reliable GNSS receiver for everyday surveying",
+      "description": "The SOUTH G4 delivers professional RTK performance at an accessible price point. Ideal for surveying companies looking to expand their GNSS fleet without compromising on quality.",
+      "highlights": [
+        "Excellent value for professional surveying",
+        "Full multi-constellation support",
+        "Built-in UHF radio modem",
+        "Bluetooth and USB connectivity",
+        "Rugged, reliable design"
+      ]
+    },
+    "insight-v3": {
+      "shortDescription": "Visual GNSS receiver with integrated camera",
+      "description": "The SOUTH Insight V3 features an integrated camera for visual positioning and documentation. Combines high-precision GNSS with visual context for enhanced surveying workflows.",
+      "highlights": [
+        "Integrated camera for visual documentation",
+        "IMU tilt compensation",
+        "Photo point capture",
+        "Multi-constellation GNSS",
+        "Compact all-in-one design"
+      ]
+    },
+    "insight-v2": {
+      "shortDescription": "Compact GNSS receiver with visual positioning",
+      "description": "The SOUTH Insight V2 is a compact GNSS receiver with visual positioning capabilities. Perfect for surveyors who need reliable RTK performance with photo documentation.",
+      "highlights": [
+        "Visual positioning capability",
+        "IMU tilt compensation",
+        "Multi-constellation GNSS",
+        "Compact design",
+        "Integrated communications"
+      ]
+    },
+    "alps1": {
+      "shortDescription": "Entry-level GNSS receiver for basic surveying",
+      "description": "The SOUTH ALPS1 is an affordable entry-level GNSS receiver perfect for those starting in surveying or needing a reliable backup unit.",
+      "highlights": [
+        "Budget-friendly option",
+        "Multi-constellation support",
+        "Simple operation",
+        "Rugged design",
+        "Standard connectivity"
+      ]
+    },
+    "slam-rtk-me": {
+      "shortDescription": "Handheld GNSS/SLAM hybrid receiver",
+      "description": "The SOUTH SLAM RTK ME combines GNSS positioning with SLAM technology for seamless indoor-outdoor surveying. Works in GPS-denied environments using visual SLAM.",
+      "highlights": [
+        "Hybrid GNSS/SLAM positioning",
+        "Seamless indoor-outdoor transition",
+        "Handheld operation",
+        "Real-time point collection",
+        "Visual SLAM technology"
+      ]
+    },
+    "dotlas-plus": {
+      "shortDescription": "Hybrid GNSS SLAM receiver for complex environments",
+      "description": "The SOUTH DotLas Plus is a hybrid GNSS/SLAM receiver that combines satellite positioning with visual SLAM for comprehensive coverage in any environment.",
+      "highlights": [
+        "GNSS + SLAM hybrid positioning",
+        "High-density point cloud capture",
+        "Seamless environment transition",
+        "Real-time visualization",
+        "Compact handheld design"
+      ]
+    },
+    "n7": {
+      "shortDescription": "Premium robotic total station with advanced tracking",
+      "description": "The SOUTH N7 is a flagship robotic total station featuring cutting-edge target tracking, high-precision EDM, and intuitive operation. Designed for the most demanding construction and surveying applications.",
+      "highlights": [
+        "Advanced automatic target recognition (ATR)",
+        "Lock-on tracking at 45°/s",
+        "Windows CE onboard operating system",
+        "Large color touchscreen display",
+        "5000m range with prism",
+        "Built-in camera for visual documentation"
+      ]
+    },
+    "n6": {
+      "shortDescription": "Manual total station with excellent accuracy",
+      "description": "The SOUTH N6 Series offers professional manual total station functionality with excellent accuracy and reliability. Perfect for standard surveying tasks.",
+      "highlights": [
+        "Available in 2\" and 5\" accuracy",
+        "Reflectorless EDM",
+        "Color touchscreen interface",
+        "Long battery life",
+        "Compact design for easy transport"
+      ]
+    },
+    "n40": {
+      "shortDescription": "Manual total station for reliable everyday measurements",
+      "description": "The SOUTH N40 is a dependable manual total station that delivers accurate measurements for standard surveying tasks. A trusted workhorse for surveyors who value simplicity and reliability.",
+      "highlights": [
+        "Proven reliable performance",
+        "Easy-to-use interface",
+        "Excellent value for entry-level needs",
+        "Laser plummet",
+        "USB data transfer"
+      ]
+    },
+    "n3": {
+      "shortDescription": "Compact manual total station",
+      "description": "The SOUTH N3 is a compact and lightweight manual total station perfect for basic surveying and construction layout tasks.",
+      "highlights": [
+        "Compact and lightweight",
+        "Easy operation",
+        "Reliable performance",
+        "Standard connectivity",
+        "Affordable option"
+      ]
+    },
+    "n1": {
+      "shortDescription": "Android-powered total station",
+      "description": "The SOUTH N1 is an innovative Android-powered total station that combines traditional surveying with modern smartphone-like operation.",
+      "highlights": [
+        "Android operating system",
+        "Familiar smartphone-like interface",
+        "App-based workflow",
+        "Modern connectivity options",
+        "Easy software updates"
+      ]
+    },
+    "ns10": {
+      "shortDescription": "Robotic total station with automatic tracking",
+      "description": "The SOUTH NS10 is a robotic total station with automatic target recognition and tracking. Perfect for one-person surveying operations.",
+      "highlights": [
+        "Automatic target recognition",
+        "One-person operation",
+        "Fast tracking capability",
+        "Robust construction",
+        "Long battery life"
+      ]
+    },
+    "ns30": {
+      "shortDescription": "Advanced robotic total station",
+      "description": "The SOUTH NS30 is an advanced robotic total station with superior tracking performance and high-precision measurements for demanding applications.",
+      "highlights": [
+        "Superior tracking performance",
+        "High-precision EDM",
+        "Advanced ATR system",
+        "Large touchscreen display",
+        "Extensive connectivity"
+      ]
+    },
+    "spl-series": {
+      "shortDescription": "3D laser scanners for high-precision scanning",
+      "description": "The SOUTH SPL Series 3D laser scanners deliver high-density point clouds for detailed as-built documentation, BIM, and heritage preservation.",
+      "highlights": [
+        "Ultra-high scan rate",
+        "Full dome scanning",
+        "Integrated HDR camera",
+        "On-board registration",
+        "Compact and portable"
+      ]
+    },
+    "robotslam-multi": {
+      "shortDescription": "Handheld 3D laser scanner with SLAM technology",
+      "description": "The SOUTH RobotSLAM Multi is a handheld mobile mapping solution that uses SLAM technology to create 3D point clouds in GPS-denied environments.",
+      "highlights": [
+        "SLAM-based positioning",
+        "Works in GPS-denied areas",
+        "Handheld operation",
+        "Real-time visualization",
+        "Color point clouds with camera"
+      ]
+    },
+    "robotslam-lite": {
+      "shortDescription": "Lightweight handheld 3D scanner",
+      "description": "The SOUTH RobotSLAM Lite is a lightweight handheld scanner for quick indoor mapping and as-built capture.",
+      "highlights": [
+        "Ultra-lightweight design",
+        "Quick scanning capability",
+        "Easy to operate",
+        "Real-time point cloud",
+        "Indoor optimization"
+      ]
+    },
+    "h6": {
+      "shortDescription": "Rugged Android field controller",
+      "description": "The SOUTH H6 is a rugged Android-based handheld controller designed for field surveying with professional survey software.",
+      "highlights": [
+        "Sunlight-readable display",
+        "All-day battery life",
+        "Rugged IP68 construction",
+        "Pre-installed survey software",
+        "4G connectivity"
+      ]
+    },
+    "h7": {
+      "shortDescription": "Professional data collector with large display",
+      "description": "The SOUTH H7 is a professional-grade data collector with a large display and powerful processing for demanding field applications.",
+      "highlights": [
+        "Large 7-inch display",
+        "Powerful performance",
+        "Extended battery life",
+        "Professional software suite",
+        "Multiple connectivity options"
+      ]
+    },
+    "h9": {
+      "shortDescription": "Compact rugged controller",
+      "description": "The SOUTH H9 is a compact and rugged data collector perfect for everyday surveying tasks with reliable performance.",
+      "highlights": [
+        "Compact form factor",
+        "Reliable performance",
+        "Rugged construction",
+        "Survey software included",
+        "Good battery life"
+      ]
+    },
+    "h10": {
+      "shortDescription": "Premium flagship controller",
+      "description": "The SOUTH H10 is our premium flagship data collector featuring the latest technology, largest display, and most powerful processing.",
+      "highlights": [
+        "Largest display option",
+        "Most powerful processing",
+        "Exceptional battery life",
+        "Premium build quality",
+        "5G connectivity option"
+      ]
+    },
+    "n80t": {
+      "shortDescription": "GNSS tablet controller",
+      "description": "The SOUTH N80/N80T is a rugged tablet controller with integrated GNSS antenna option for standalone field operations.",
+      "highlights": [
+        "Optional integrated GNSS antenna",
+        "Large tablet display",
+        "Standalone RTK capability (N80T)",
+        "All-day battery",
+        "Rugged design"
+      ]
+    },
+    "atlas-leveling": {
+      "shortDescription": "Complete automatic leveling set",
+      "description": "The SOUTH Atlas Leveling Set is a complete automatic level package including tripod, staff, and accessories for professional leveling work.",
+      "highlights": [
+        "Complete set with accessories",
+        "High-precision automatic compensator",
+        "Reliable performance",
+        "Easy to use",
+        "Durable construction"
+      ]
+    },
+    "dl-series": {
+      "shortDescription": "Digital leveling instruments",
+      "description": "The SOUTH DL Series digital levels provide electronic bar-code reading for precise and efficient leveling work.",
+      "highlights": [
+        "Electronic bar-code reading",
+        "High precision measurements",
+        "On-board data storage",
+        "USB connectivity",
+        "Multiple models available"
+      ]
+    },
+    "m20": {
+      "shortDescription": "Unmanned surface vessel for bathymetric surveys",
+      "description": "The SOUTH M20 USV is an unmanned surface vessel designed for autonomous bathymetric surveys in lakes, rivers, and coastal areas.",
+      "highlights": [
+        "Autonomous survey missions",
+        "Remote control operation",
+        "Integrated echo sounder option",
+        "RTK GNSS positioning",
+        "Collision avoidance system"
+      ]
+    },
+    "m10": {
+      "shortDescription": "Compact unmanned survey vessel",
+      "description": "The SOUTH M10 USV is a compact unmanned surface vessel perfect for shallow water surveys and confined areas.",
+      "highlights": [
+        "Compact size for transport",
+        "Shallow water capability",
+        "Easy deployment",
+        "GNSS positioning",
+        "Echo sounder integration"
+      ]
+    }
   },
   "legal": {
     "privacy": {

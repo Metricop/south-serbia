@@ -1,41 +1,24 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import { useTranslations } from 'next-intl';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Image from 'next/image';
-import { Check, Zap, Shield, Crosshair, Target, Gauge } from 'lucide-react';
+import { Check, Zap, Shield, Crosshair, Target } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const storySteps = [
-  {
-    icon: Crosshair,
-    title: 'Ultimate Precision',
-    description: 'Industry-leading 1" angular accuracy combined with 1mm + 1ppm distance measurement ensures your surveys meet the highest standards.',
-    highlight: '1" angle accuracy',
-  },
-  {
-    icon: Zap,
-    title: 'Blazing Fast Tracking',
-    description: 'Advanced robotic tracking at 45°/s keeps up with the fastest prism movements. Never lose lock on your target.',
-    highlight: '45°/s tracking speed',
-  },
-  {
-    icon: Target,
-    title: 'Extended Range',
-    description: 'Reach up to 5000m with prism measurements and 1000m reflectorless. Cover more ground with fewer setups.',
-    highlight: '5000m prism range',
-  },
-  {
-    icon: Shield,
-    title: 'Built for the Field',
-    description: 'IP66 rated construction withstands dust, rain, and harsh job site conditions. The NS30 performs when conditions get tough.',
-    highlight: 'IP66 weather sealed',
-  },
-];
+const storyStepKeys = ['precision', 'tracking', 'range', 'rugged'] as const;
+const storyStepIcons = {
+  precision: Crosshair,
+  tracking: Zap,
+  range: Target,
+  rugged: Shield,
+};
 
 export function ScrollStory() {
+  const t = useTranslations('scrollStory');
   const sectionRef = useRef<HTMLElement>(null);
   const deviceRef = useRef<HTMLDivElement>(null);
   const stepsRef = useRef<HTMLDivElement>(null);
@@ -141,19 +124,19 @@ export function ScrollStory() {
           </div>
 
           <div className="text-center lg:text-left">
-            <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-4">Introducing</p>
+            <p className="text-sm uppercase tracking-widest text-[#d91f20] mb-4">{t('introducing')}</p>
             <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold text-foreground mb-4 sm:mb-6">
-              NS30 Total Station
+              {t('title')}
             </h2>
             <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-lg mx-auto lg:mx-0">
-              Advanced robotic total station with superior tracking performance. Scroll to discover what makes it extraordinary.
+              {t('subtitle')}
             </p>
           </div>
         </div>
 
         {/* Story Steps */}
-        {storySteps.map((step, index) => {
-          const Icon = step.icon;
+        {storyStepKeys.map((stepKey, index) => {
+          const Icon = storyStepIcons[stepKey];
           return (
             <div key={index} className="story-step min-h-screen flex items-center">
               <div className="max-w-lg">
@@ -162,15 +145,15 @@ export function ScrollStory() {
                 </div>
                 <div className="step-content">
                   <h3 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">
-                    {step.title}
+                    {t(`steps.${stepKey}.title`)}
                   </h3>
                   <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                    {step.description}
+                    {t(`steps.${stepKey}.description`)}
                   </p>
                 </div>
                 <div className="step-highlight inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[rgba(217,31,32,0.1)] border border-[rgba(217,31,32,0.2)]">
                   <Check className="h-5 w-5 text-[#d91f20]" />
-                  <span className="text-[#d91f20] font-medium">{step.highlight}</span>
+                  <span className="text-[#d91f20] font-medium">{t(`steps.${stepKey}.highlight`)}</span>
                 </div>
               </div>
             </div>
@@ -181,10 +164,10 @@ export function ScrollStory() {
         <div className="min-h-screen flex items-center">
           <div>
             <h3 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
-              Ready to Upgrade?
+              {t('outro.title')}
             </h3>
             <p className="text-xl text-muted-foreground mb-8 max-w-lg">
-              Join thousands of professional surveyors who trust SOUTH equipment for their most demanding projects.
+              {t('outro.description')}
             </p>
           </div>
         </div>
