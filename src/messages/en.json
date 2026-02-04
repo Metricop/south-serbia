@@ -107,6 +107,7 @@
     "title": "Industries We Serve",
     "subtitle": "Reliable surveying solutions tailored to the real needs of professionals in construction, infrastructure, cadastre and specialized engineering projects in Serbia.",
     "learnMore": "Learn more",
+    "requestQuote": "Request Quote",
     "construction": {
       "title": "Construction",
       "subtitle": "Surveying Equipment for Construction",
@@ -175,28 +176,44 @@
     "subtitle": "Answers to common questions",
     "items": {
       "warranty": {
-        "question": "What is the warranty period?",
-        "answer": "All SOUTH equipment comes with a standard 2-year warranty. Extended warranty is available for select models."
+        "question": "What is the warranty on SOUTH equipment?",
+        "answer": "The standard factory warranty on SOUTH equipment is 1 year. Extended warranty options are available upon prior consultation, depending on the type of equipment and usage conditions."
       },
       "delivery": {
         "question": "How long does delivery take?",
-        "answer": "In-stock equipment is delivered within 1-3 business days. Special orders take 2-4 weeks."
+        "answer": "Equipment available in stock is delivered within 1–3 business days. For equipment on special order, the delivery time is 2–4 weeks, depending on configuration and manufacturer availability."
       },
       "training": {
         "question": "Do you offer equipment training?",
-        "answer": "Yes, we offer free basic training with purchase, as well as advanced training and certification programs."
+        "answer": "Yes. We offer basic training for proper use of SOUTH equipment, as well as advanced training upon prior agreement, in accordance with the user's needs and type of equipment."
       },
       "service": {
-        "question": "Where can I service my equipment?",
-        "answer": "We have an authorized service center in Belgrade with original spare parts and certified technicians."
+        "question": "Where is SOUTH equipment serviced?",
+        "answer": "Servicing is organized in cooperation with Metricop DOO, the authorized distributor for Serbia. Depending on the type of malfunction, equipment is sent to the SOUTH main service center in Romania. Service and transport costs are charged subsequently, depending on the reason for servicing and equipment condition."
+      },
+      "calibration": {
+        "question": "Do you offer calibration and technical inspections?",
+        "answer": "Yes. We offer basic technical inspections and organization of calibration in accordance with manufacturer recommendations, upon prior agreement."
       },
       "payment": {
-        "question": "What payment options are available?",
-        "answer": "We accept cash, cards, bank transfer, as well as leasing options for businesses."
+        "question": "What are the payment options?",
+        "answer": "Payment is made per quote, most commonly via bank transfer. Exact payment terms are defined within each individual quote."
+      },
+      "installments": {
+        "question": "Is it possible to purchase equipment in installments or via leasing?",
+        "answer": "Yes. Equipment purchase in installments is possible via leasing, in cooperation with financial partners, upon prior consultation and approval."
       },
       "rental": {
-        "question": "Is equipment rental available?",
-        "answer": "Yes, we offer short-term and long-term equipment rental for projects of all sizes."
+        "question": "Do you offer equipment rental?",
+        "answer": "Currently we do not offer equipment rental. This option is planned for the future, and users will be notified in a timely manner."
+      },
+      "serviceCenter": {
+        "question": "Does SOUTH Serbia have its own service center?",
+        "answer": "SOUTH Serbia represents an informational and presentation channel for SOUTH Instrument equipment in Serbia. Sales, service organization and technical support are provided by Metricop DOO, the authorized distributor."
+      },
+      "consultation": {
+        "question": "How can I get a quote or technical consultation?",
+        "answer": "You can contact us via the contact form, email or phone. Our team will help you choose the right equipment and configuration according to your needs."
       }
     }
   },
@@ -228,6 +245,7 @@
       "warranty": "Warranty",
       "service": "Service"
     },
+    "location": "Niš, Serbia",
     "copyright": "© {year} SOUTH Serbia. All rights reserved.",
     "privacy": "Privacy Policy",
     "cookies": "Cookies",
@@ -299,25 +317,25 @@
       "title": "Knowledge Base",
       "gettingStarted": {
         "title": "Getting Started",
-        "description": "Quick start guides for your new equipment"
+        "description": "Guides and basic instructions for a quick and efficient start with your SOUTH equipment."
       },
       "tutorials": {
         "title": "Video Tutorials",
-        "description": "Step-by-step video instructions for advanced features"
+        "description": "Step-by-step video instructions for proper use and advanced features of SOUTH systems."
       },
       "troubleshooting": {
         "title": "Troubleshooting",
-        "description": "Answers to common technical issues and their solutions"
+        "description": "Most common technical issues, explanations and recommended solutions for smooth field operation."
       }
     },
     "warranty": {
       "title": "Warranty",
       "description": "Information about warranty terms and procedures",
       "items": {
-        "standard": "Standard 2-year warranty on all SOUTH products",
-        "extended": "Extended warranty options available",
-        "parts": "Original spare parts guaranteed",
-        "technicians": "Certified repair technicians"
+        "standard": "Standard 1-year factory warranty on SOUTH equipment",
+        "extended": "Extended warranty available upon prior consultation",
+        "parts": "Original spare parts",
+        "technicians": "Authorized distributor support"
       }
     },
     "service": {
@@ -374,29 +392,41 @@
   "about": {
     "title": "About Us",
     "subtitle": "SOUTH Serbia - Your Partner in Surveying",
-    "intro": "SOUTH Serbia is the authorized distributor of SOUTH surveying and measuring equipment for Serbia. With years of experience in surveying and geoinformatics, we provide complete solutions for professionals.",
+    "intro": "SOUTH Serbia is the official presentation of SOUTH Instrument products in Serbia, managed by Metricop DOO – the authorized distributor for sales, service, training and technical support.",
     "mission": {
       "title": "Our Mission",
-      "description": "To enable surveying and construction professionals access to cutting-edge technology with local support and expertise."
+      "description": "Our mission is to provide professionals in surveying and construction with reliable access to SOUTH Instrument technology, with local support, expertise and long-term cooperation."
     },
     "global": {
       "title": "About SOUTH Global",
-      "description": "SOUTH Surveying & Mapping Technology is a leading Chinese manufacturer of surveying equipment founded in 1989. With over 30 years of experience, SOUTH products are used in more than 100 countries worldwide."
+      "description": "SOUTH Surveying & Mapping Technology is one of the world's leading manufacturers of surveying and positioning equipment, founded in 1989. With over 30 years of experience, SOUTH Instrument solutions are used in more than 100 countries worldwide, in projects of various scales and complexity."
     },
     "values": {
       "title": "Our Values",
       "quality": {
         "title": "Quality",
-        "description": "We offer only proven, high-quality equipment"
+        "description": "We offer proven and certified equipment that meets the requirements of modern surveying and engineering projects."
       },
       "support": {
         "title": "Support",
-        "description": "Local team available for all your needs"
+        "description": "The local Metricop DOO team is at your disposal for technical support, training, service and consultations."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "We follow the latest technologies in surveying"
+        "description": "We follow and introduce modern technological solutions in the fields of surveying, GNSS and measurement systems."
       }
+    },
+    "stats": {
+      "years": "Years of Experience",
+      "countries": "Countries Worldwide",
+      "customers": "Customers in Serbia",
+      "support": "Support Available"
+    },
+    "cta": {
+      "title": "Ready to work with us?",
+      "description": "Contact us to discuss how SOUTH equipment can help your business succeed.",
+      "contact": "Contact Us",
+      "quote": "Request Quote"
     }
   },
   "contact": {
@@ -405,6 +435,7 @@
     "info": {
       "title": "Contact Information",
       "address": "Address",
+      "country": "Serbia",
       "phone": "Phone",
       "email": "Email",
       "hours": "Business Hours",
@@ -595,28 +626,6 @@
         "Internal UHF radio"
       ]
     },
-    "g7": {
-      "shortDescription": "Premium GNSS receiver with advanced IMU technology",
-      "description": "The SOUTH G7 represents the pinnacle of GNSS technology, featuring integrated IMU for tilt compensation, multi-constellation tracking, and industry-leading accuracy.",
-      "highlights": [
-        "Advanced IMU tilt compensation up to 60°",
-        "1408-channel tracking",
-        "Built-in 4G modem and WiFi",
-        "e-Bubble for visual leveling",
-        "Hot-swappable dual batteries"
-      ]
-    },
-    "g4": {
-      "shortDescription": "Reliable GNSS receiver for everyday surveying",
-      "description": "The SOUTH G4 delivers professional RTK performance at an accessible price point. Ideal for surveying companies looking to expand their GNSS fleet without compromising on quality.",
-      "highlights": [
-        "Excellent value for professional surveying",
-        "Full multi-constellation support",
-        "Built-in UHF radio modem",
-        "Bluetooth and USB connectivity",
-        "Rugged, reliable design"
-      ]
-    },
     "insight-v3": {
       "shortDescription": "Visual GNSS receiver with integrated camera",
       "description": "The SOUTH Insight V3 features an integrated camera for visual positioning and documentation. Combines high-precision GNSS with visual context for enhanced surveying workflows.",
@@ -772,15 +781,15 @@
         "Color point clouds with camera"
       ]
     },
-    "robotslam-lite": {
-      "shortDescription": "Lightweight handheld 3D scanner",
-      "description": "The SOUTH RobotSLAM Lite is a lightweight handheld scanner for quick indoor mapping and as-built capture.",
+    "robotslam-lite-ii": {
+      "shortDescription": "Next-gen lightweight handheld 3D scanner",
+      "description": "The SOUTH RobotSLAM Lite II is the next generation lightweight handheld 3D scanner with improved accuracy and extended range for quick indoor mapping and as-built capture.",
       "highlights": [
+        "Improved accuracy over predecessor",
+        "Extended scanning range",
         "Ultra-lightweight design",
-        "Quick scanning capability",
-        "Easy to operate",
-        "Real-time point cloud",
-        "Indoor optimization"
+        "Real-time point cloud visualization",
+        "Enhanced indoor/outdoor scanning"
       ]
     },
     "h6": {
@@ -814,17 +823,6 @@
         "Rugged construction",
         "Survey software included",
         "Good battery life"
-      ]
-    },
-    "h10": {
-      "shortDescription": "Premium flagship controller",
-      "description": "The SOUTH H10 is our premium flagship data collector featuring the latest technology, largest display, and most powerful processing.",
-      "highlights": [
-        "Largest display option",
-        "Most powerful processing",
-        "Exceptional battery life",
-        "Premium build quality",
-        "5G connectivity option"
       ]
     },
     "n80t": {
@@ -881,6 +879,28 @@
         "GNSS positioning",
         "Echo sounder integration"
       ]
+    },
+    "fly2map": {
+      "shortDescription": "Professional mapping drone for surveying and photogrammetry",
+      "description": "The SOUTH Fly2Map is a professional mapping drone designed for aerial surveying, photogrammetry and terrain mapping. Delivers high-resolution imagery for accurate 3D models and orthophotos.",
+      "highlights": [
+        "Professional-grade mapping camera",
+        "RTK/PPK precise positioning",
+        "Extended flight time",
+        "Automated flight planning",
+        "High wind resistance"
+      ]
+    },
+    "survstar": {
+      "shortDescription": "Professional surveying software for SOUTH equipment",
+      "description": "SOUTH SurvStar is a comprehensive professional surveying software designed for use with SOUTH GNSS receivers and total stations. Provides complete field-to-office workflow for surveying projects.",
+      "highlights": [
+        "Complete field-to-office workflow",
+        "Full SOUTH equipment integration",
+        "Advanced coordinate transformations",
+        "Real-time data visualization",
+        "Cloud data synchronization"
+      ]
     }
   },
   "legal": {
@@ -928,7 +948,7 @@
         },
         "contact": {
           "title": "Contact",
-          "content": "For any privacy-related questions, contact us at info@south.rs or call +381 11 123 4567."
+          "content": "For any privacy-related questions, contact us at info@metricop.com or call +381 11 123 4567."
         }
       }
     },
@@ -972,7 +992,7 @@
         },
         "contact": {
           "title": "Contact",
-          "content": "For questions regarding terms of service, contact us at info@south.rs."
+          "content": "For questions regarding terms of service, contact us at info@metricop.com."
         }
       }
     },
@@ -1013,7 +1033,7 @@
         },
         "contact": {
           "title": "Contact",
-          "content": "For questions about cookies, contact us at info@south.rs."
+          "content": "For questions about cookies, contact us at info@metricop.com."
         }
       }
     }

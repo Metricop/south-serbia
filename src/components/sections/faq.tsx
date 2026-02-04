@@ -70,7 +70,7 @@ export function FAQ() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="py-20 lg:py-28">
+    <section ref={sectionRef} id="faq" className="py-20 lg:py-28">
       <div className="section-container">
         <div ref={headerRef}>
           <SectionHeader

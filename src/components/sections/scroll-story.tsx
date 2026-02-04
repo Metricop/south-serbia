@@ -40,19 +40,6 @@ export function ScrollStory() {
         pinSpacing: false,
       });
 
-      // Animate device on scroll
-      const deviceImage = device.querySelector('.device-image');
-      gsap.to(deviceImage, {
-        rotateY: 15,
-        rotateX: -5,
-        scrollTrigger: {
-          trigger: section,
-          start: 'top top',
-          end: 'bottom bottom',
-          scrub: true,
-        },
-      });
-
       // Animate each step
       const stepElements = steps.querySelectorAll('.story-step');
       stepElements.forEach((step, index) => {
@@ -92,11 +79,10 @@ export function ScrollStory() {
       <div
         ref={deviceRef}
         className="absolute left-0 top-0 w-1/2 h-screen hidden lg:flex items-center justify-end pr-4 xl:pr-8"
-        style={{ perspective: '1000px' }}
       >
-        <div className="device-image relative w-full max-w-[400px] xl:max-w-[550px] 2xl:max-w-[700px] aspect-[7/9] transform-gpu" style={{ transformStyle: 'preserve-3d' }}>
+        <div className="device-image relative w-full max-w-[400px] xl:max-w-[550px] 2xl:max-w-[700px] aspect-[7/9]">
           <Image
-            src="https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-ns30-robotska-totalna-stanica-prednji-pogled.webp?v=1768649894"
+            src="/images/south-ns30-roboticka-totalna-stanica.png"
             alt="SOUTH NS30 Robotic Total Station"
             fill
             className="object-contain drop-shadow-2xl"
@@ -114,7 +100,7 @@ export function ScrollStory() {
           {/* Mobile Product Image - shown only on mobile/tablet */}
           <div className="lg:hidden relative w-full max-w-[280px] sm:max-w-[320px] mx-auto mb-8 aspect-[7/9]">
             <Image
-              src="https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-ns30-robotska-totalna-stanica-prednji-pogled.webp?v=1768649894"
+              src="/images/south-ns30-roboticka-totalna-stanica.png"
               alt="SOUTH NS30 Robotic Total Station"
               fill
               className="object-contain drop-shadow-2xl"

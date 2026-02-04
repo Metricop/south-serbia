@@ -10,12 +10,12 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const categories = [
-  { key: 'gnss', image: '/images/147.png', href: '/products?category=gnss-rtk' },
-  { key: 'totalStations', image: '/images/152.png', href: '/products?category=total-stations' },
-  { key: 'levels', image: '/images/148.png', href: '/products?category=levels' },
-  { key: 'drones', image: '/images/149.png', href: '/products?category=drones' },
-  { key: 'marine', image: '/images/150.png', href: '/products?category=marine' },
-  { key: 'lidar', image: '/images/151.png', href: '/products?category=lidar' },
+  { key: 'gnss', image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/gnss-rtk-prijemnici-ikonica.webp?v=1770025021', href: '/products?category=gnss-rtk' },
+  { key: 'totalStations', image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/totalne-stanice-ikonica.webp?v=1770025021', href: '/products?category=total-stations' },
+  { key: 'levels', image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/geodetski-niveliri-ikonica.webp?v=1770025021', href: '/products?category=levels' },
+  { key: 'drones', image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/dronovi-ikonica.webp?v=1770025021', href: '/products?category=drones' },
+  { key: 'marine', image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/usv_brodovi-ikonica.webp?v=1770025021', href: '/products?category=marine' },
+  { key: 'lidar', image: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/rucni-3d-skeneri-ikonica.webp?v=1770025022', href: '/products?category=lidar' },
 ];
 
 export function CategoriesGrid() {

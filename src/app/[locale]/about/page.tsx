@@ -99,35 +99,35 @@ export default async function AboutPage({ params }: Props) {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
             <div>
               <p className="text-4xl font-bold text-primary">30+</p>
-              <p className="text-sm text-muted-foreground mt-1">Years of Experience</p>
+              <p className="text-sm text-muted-foreground mt-1">{t('stats.years')}</p>
             </div>
             <div>
               <p className="text-4xl font-bold text-primary">100+</p>
-              <p className="text-sm text-muted-foreground mt-1">Countries Worldwide</p>
+              <p className="text-sm text-muted-foreground mt-1">{t('stats.countries')}</p>
             </div>
             <div>
               <p className="text-4xl font-bold text-primary">500+</p>
-              <p className="text-sm text-muted-foreground mt-1">Customers in Serbia</p>
+              <p className="text-sm text-muted-foreground mt-1">{t('stats.customers')}</p>
             </div>
             <div>
               <p className="text-4xl font-bold text-primary">24/7</p>
-              <p className="text-sm text-muted-foreground mt-1">Support Available</p>
+              <p className="text-sm text-muted-foreground mt-1">{t('stats.support')}</p>
             </div>
           </div>
         </GlassCard>
 
         {/* CTA */}
         <div className="text-center">
-          <h2 className="text-2xl font-bold mb-4">Ready to work with us?</h2>
+          <h2 className="text-2xl font-bold mb-4">{t('cta.title')}</h2>
           <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
-            Contact us today to discuss how SOUTH equipment can help your business succeed.
+            {t('cta.description')}
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Button asChild size="lg">
-              <Link href="/contact">Contact Us</Link>
+              <Link href="/contact">{t('cta.contact')}</Link>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <Link href="/request-quote">Request Quote</Link>
+              <Link href="/request-quote">{t('cta.quote')}</Link>
             </Button>
           </div>
         </div>

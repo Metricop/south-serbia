@@ -29,6 +29,8 @@ const categories: ProductCategory[] = [
   'controllers',
   'levels',
   'marine',
+  'drones',
+  'software',
 ];
 
 export function ProductCatalog({

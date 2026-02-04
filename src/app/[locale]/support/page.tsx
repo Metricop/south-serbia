@@ -117,7 +117,7 @@ export default async function SupportPage({ params }: Props) {
               <Mail className="h-5 w-5 text-primary" />
               <div>
                 <p className="text-sm text-muted-foreground">{t('contact.email')}</p>
-                <p className="font-medium">support@south.rs</p>
+                <p className="font-medium">info@metricop.com</p>
               </div>
             </div>
             <div className="flex items-center gap-3">

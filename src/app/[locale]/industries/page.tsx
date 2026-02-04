@@ -12,6 +12,7 @@ import {
   Compass,
   ArrowRight,
 } from 'lucide-react';
+import { categoryLabels, type ProductCategory } from '@/types/product';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -101,13 +102,13 @@ export default async function IndustriesPage({ params }: Props) {
                           href={`/products?category=${product}`}
                           className="px-3 py-1 text-sm bg-secondary rounded-full hover:bg-primary hover:text-primary-foreground transition-colors"
                         >
-                          {product.replace('-', ' ')}
+                          {categoryLabels[product as ProductCategory][locale === 'sr-Latn' ? 'sr' : 'en']}
                         </Link>
                       ))}
                     </div>
                     <Button asChild>
                       <Link href="/request-quote">
-                        Request Quote
+                        {t('requestQuote')}
                         <ArrowRight className="ml-2 h-4 w-4" />
                       </Link>
                     </Button>

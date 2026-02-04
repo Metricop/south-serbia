@@ -34,7 +34,7 @@ export function Footer() {
 
   const supportLinks = [
     { key: 'downloads', href: '/downloads' },
-    { key: 'faq', href: '/support#faq' },
+    { key: 'faq', href: '/#faq' },
     { key: 'warranty', href: '/support#warranty' },
     { key: 'service', href: '/support#service' },
   ];
@@ -146,7 +146,7 @@ export function Footer() {
               <div className="flex items-center justify-center w-8 h-8 rounded-full bg-primary/10 border border-primary/20">
                 <MapPin className="h-4 w-4 text-primary" />
               </div>
-              <span>Niš, Srbija</span>
+              <span>{t('location')}</span>
             </div>
             <div className="flex items-center gap-3 text-sm text-muted-foreground">
               <div className="flex items-center justify-center w-8 h-8 rounded-full bg-primary/10 border border-primary/20">
@@ -158,7 +158,7 @@ export function Footer() {
               <div className="flex items-center justify-center w-8 h-8 rounded-full bg-primary/10 border border-primary/20">
                 <Mail className="h-4 w-4 text-primary" />
               </div>
-              <span>info@south.rs</span>
+              <span>info@metricop.com</span>
             </div>
           </div>
         </div>

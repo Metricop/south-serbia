@@ -40,7 +40,7 @@ export default async function ContactPage({ params }: Props) {
                     <p className="font-medium">
                       Generala Černjajeva 14<br />
                       18100 Niš<br />
-                      Serbia
+                      {t('info.country')}
                     </p>
                   </div>
                 </div>
@@ -61,7 +61,7 @@ export default async function ContactPage({ params }: Props) {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">{t('info.email')}</p>
-                    <p className="font-medium">info@south.rs</p>
+                    <p className="font-medium">info@metricop.com</p>
                   </div>
                 </div>
 

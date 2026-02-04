@@ -33,7 +33,7 @@ export const products: Product[] = [
     downloads: [
       { type: 'datasheet', name: 'INNO8 Datasheet', url: `${CDN_BASE}/South-INNO8-GNSS-Receiver-Datasheet-EN.pdf.pdf?v=1757590286` },
     ],
-    relatedProducts: ['inno7', 'insight-v3', 'g4'],
+    relatedProducts: ['inno7', 'insight-v3', 'alps1'],
     featured: true,
   },
   {
@@ -62,65 +62,8 @@ export const products: Product[] = [
     downloads: [
       { type: 'datasheet', name: 'INNO7 Datasheet', url: `${CDN_BASE}/South-INNO7-GNSS-Receiver-Datasheet-EN.pdf.pdf?v=1757590286` },
     ],
-    relatedProducts: ['inno8', 'insight-v3', 'g7'],
+    relatedProducts: ['inno8', 'insight-v3', 'dotlas-plus'],
     featured: true,
-  },
-  {
-    slug: 'g7',
-    name: 'SOUTH G7',
-    category: 'gnss-rtk',
-    shortDescription: 'Premium GNSS receiver with advanced IMU technology',
-    description:
-      'The SOUTH G7 represents the pinnacle of GNSS technology, featuring integrated IMU for tilt compensation, multi-constellation tracking, and industry-leading accuracy.',
-    keySpecs: [
-      { label: 'RTK Accuracy', value: '8mm + 1ppm H / 15mm + 1ppm V' },
-      { label: 'Channels', value: '1408 channels' },
-      { label: 'Constellations', value: 'GPS, GLONASS, BeiDou, Galileo, QZSS, SBAS' },
-      { label: 'Tilt Compensation', value: '60° with IMU' },
-      { label: 'Battery Life', value: '16 hours' },
-      { label: 'IP Rating', value: 'IP68' },
-    ],
-    highlights: [
-      'Advanced IMU tilt compensation up to 60°',
-      '1408-channel tracking',
-      'Built-in 4G modem and WiFi',
-      'e-Bubble for visual leveling',
-      'Hot-swappable dual batteries',
-    ],
-    images: [`${CDN_BASE}/south-g4-gnss-prijemnik-prednji-pogled.webp?v=1768649894`],
-    downloads: [
-      { type: 'datasheet', name: 'G7 Datasheet', url: `${CDN_BASE}/South-G7-GNSS-Receiver-Datasheet-EN.pdf.pdf?v=1757590274` },
-    ],
-    relatedProducts: ['g4', 'inno7', 'insight-v3'],
-    featured: false,
-  },
-  {
-    slug: 'g4',
-    name: 'SOUTH G4',
-    category: 'gnss-rtk',
-    shortDescription: 'Reliable GNSS receiver for everyday surveying',
-    description:
-      'The SOUTH G4 delivers professional RTK performance at an accessible price point. Ideal for surveying companies looking to expand their GNSS fleet without compromising on quality.',
-    keySpecs: [
-      { label: 'RTK Accuracy', value: '10mm + 1ppm H / 20mm + 1ppm V' },
-      { label: 'Channels', value: '965 channels' },
-      { label: 'Constellations', value: 'GPS, GLONASS, BeiDou, Galileo' },
-      { label: 'Battery Life', value: '12 hours' },
-      { label: 'IP Rating', value: 'IP67' },
-    ],
-    highlights: [
-      'Excellent value for professional surveying',
-      'Full multi-constellation support',
-      'Built-in UHF radio modem',
-      'Bluetooth and USB connectivity',
-      'Rugged, reliable design',
-    ],
-    images: [`${CDN_BASE}/south-g4-gnss-prijemnik-prednji-pogled.webp?v=1768649894`],
-    downloads: [
-      { type: 'datasheet', name: 'G4 Datasheet', url: `${CDN_BASE}/South-G4-GNSS-Receiver-Datasheet-EN.pdf.pdf?v=1757590284` },
-    ],
-    relatedProducts: ['g7', 'inno7', 'alps1'],
-    featured: false,
   },
   {
     slug: 'insight-v3',
@@ -176,7 +119,7 @@ export const products: Product[] = [
     downloads: [
       { type: 'datasheet', name: 'Insight V2 Datasheet', url: `${CDN_BASE}/South-Insight-V2-GNSS-Receiver-Datasheet-EN.pdf.pdf?v=1757590283` },
     ],
-    relatedProducts: ['insight-v3', 'g4', 'alps1'],
+    relatedProducts: ['insight-v3', 'inno7', 'alps1'],
     featured: false,
   },
   {
@@ -204,7 +147,7 @@ export const products: Product[] = [
     downloads: [
       { type: 'datasheet', name: 'ALPS1 Datasheet', url: `${CDN_BASE}/South-ALPS1-GNSS-Receiver-Datasheet-EN.pdf.pdf?v=1757590277` },
     ],
-    relatedProducts: ['g4', 'insight-v2'],
+    relatedProducts: ['inno7', 'insight-v2'],
     featured: false,
   },
   {
@@ -461,7 +404,11 @@ export const products: Product[] = [
       'Large touchscreen display',
       'Extensive connectivity',
     ],
-    images: [`${CDN_BASE}/south-ns30-robotska-totalna-stanica-prednji-pogled.webp?v=1768649894`],
+    images: [
+      'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-ns30-roboticka-totalna-stanica.webp?v=1770022381',
+      'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-ns30-roboticka-totalna-stanica-sa-kontrolerom.webp?v=1770022381',
+      'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-ns30-roboticka-totalna-stanica-na-stativu.webp?v=1770022381',
+    ],
     downloads: [
       { type: 'datasheet', name: 'NS30 Datasheet', url: `${CDN_BASE}/South-NS30-Robotic-Total-Station-Datasheet-EN.pdf.pdf?v=1757590272` },
     ],
@@ -497,7 +444,7 @@ export const products: Product[] = [
     downloads: [
       { type: 'datasheet', name: 'SPL Series Datasheet', url: `${CDN_BASE}/South-SPL-Series-3D-Laser-Scanners-Datasheet-EN.pdf.pdf?v=1757590286` },
     ],
-    relatedProducts: ['robotslam-multi', 'robotslam-lite'],
+    relatedProducts: ['robotslam-multi', 'robotslam-lite-ii'],
     featured: true,
   },
   {
@@ -526,33 +473,33 @@ export const products: Product[] = [
       { type: 'datasheet', name: 'RobotSLAM Multi Datasheet', url: `${CDN_BASE}/South-RobotSLAM-Multi-3D-Laser-Scanner-Datasheet-EN.pdf.pdf?v=1757590283` },
       { type: 'manual', name: 'RobotSLAM User Manual', url: `${CDN_BASE}/South-RobotSLAM-GNSS-LiDAR-Scanner-User-Manual-EN.pdf.pdf?v=1757590288` },
     ],
-    relatedProducts: ['robotslam-lite', 'spl-series', 'dotlas-plus'],
+    relatedProducts: ['robotslam-lite-ii', 'spl-series', 'dotlas-plus'],
     featured: false,
   },
   {
-    slug: 'robotslam-lite',
-    name: 'SOUTH RobotSLAM Lite',
+    slug: 'robotslam-lite-ii',
+    name: 'SOUTH RobotSLAM Lite II',
     category: 'lidar',
-    shortDescription: 'Lightweight handheld 3D scanner',
+    shortDescription: 'Next-gen lightweight handheld 3D scanner',
     description:
-      'The SOUTH RobotSLAM Lite is a lightweight handheld scanner for quick indoor mapping and as-built capture.',
+      'The SOUTH RobotSLAM Lite II is the next generation lightweight handheld 3D scanner with improved accuracy and extended range for quick indoor mapping and as-built capture.',
     keySpecs: [
-      { label: 'Points per Second', value: '200,000' },
-      { label: 'Range', value: '80m' },
-      { label: 'Accuracy', value: '5cm' },
-      { label: 'Weight', value: '0.9 kg' },
-      { label: 'Battery Life', value: '3 hours' },
+      { label: 'Points per Second', value: '240,000' },
+      { label: 'Range', value: '100m' },
+      { label: 'Accuracy', value: '3cm' },
+      { label: 'Weight', value: '0.95 kg' },
+      { label: 'Battery Life', value: '4 hours' },
     ],
     highlights: [
+      'Improved accuracy over predecessor',
+      'Extended scanning range',
       'Ultra-lightweight design',
-      'Quick scanning capability',
-      'Easy to operate',
-      'Real-time point cloud',
-      'Indoor optimization',
+      'Real-time point cloud visualization',
+      'Enhanced indoor/outdoor scanning',
     ],
     images: [`${CDN_BASE}/south-robotslam-multi-3d-laserski-skener-rucni-prikaz.webp?v=1768649894`],
     downloads: [
-      { type: 'datasheet', name: 'RobotSLAM Lite Datasheet', url: `${CDN_BASE}/South-RobotSLAM-Lite-3D-Laser-Scanner-Datasheet-EN.pdf.pdf?v=1757590272` },
+      { type: 'datasheet', name: 'RobotSLAM Lite II Datasheet', url: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/South-RobotSLAM-Lite-3D-II-Datasheet-EN.pdf?v=1770030454' },
     ],
     relatedProducts: ['robotslam-multi', 'slam-rtk-me'],
     featured: false,
@@ -587,7 +534,7 @@ export const products: Product[] = [
     downloads: [
       { type: 'datasheet', name: 'H6 Datasheet', url: `${CDN_BASE}/South-H6-Data-Collector-Datasheet-EN.pdf.pdf?v=1757590268` },
     ],
-    relatedProducts: ['h7', 'h9', 'h10'],
+    relatedProducts: ['h7', 'h9', 'n80t'],
     featured: false,
   },
   {
@@ -616,7 +563,7 @@ export const products: Product[] = [
     downloads: [
       { type: 'datasheet', name: 'H7 Datasheet', url: `${CDN_BASE}/South-H7-Data-Collector-Datasheet-EN.pdf?v=1768645698` },
     ],
-    relatedProducts: ['h6', 'h9', 'h10'],
+    relatedProducts: ['h6', 'h9', 'n80t'],
     featured: true,
   },
   {
@@ -645,37 +592,8 @@ export const products: Product[] = [
     downloads: [
       { type: 'datasheet', name: 'H9 Datasheet', url: `${CDN_BASE}/South-H9-Data-Collector-Datasheet-EN.pdf?v=1768645699` },
     ],
-    relatedProducts: ['h6', 'h7', 'h10'],
+    relatedProducts: ['h6', 'h7', 'n80t'],
     featured: false,
-  },
-  {
-    slug: 'h10',
-    name: 'SOUTH H10',
-    category: 'controllers',
-    shortDescription: 'Premium flagship controller',
-    description:
-      'The SOUTH H10 is our premium flagship data collector featuring the latest technology, largest display, and most powerful processing.',
-    keySpecs: [
-      { label: 'Display', value: '8-inch, 2560x1600' },
-      { label: 'Processor', value: 'Octa-core 2.8 GHz' },
-      { label: 'Memory', value: '8GB RAM, 256GB Storage' },
-      { label: 'Battery', value: '15,000 mAh' },
-      { label: 'IP Rating', value: 'IP68' },
-      { label: 'OS', value: 'Android 13' },
-    ],
-    highlights: [
-      'Largest display option',
-      'Most powerful processing',
-      'Exceptional battery life',
-      'Premium build quality',
-      '5G connectivity option',
-    ],
-    images: [`${CDN_BASE}/south-h10-prednji-pogled.webp?v=1768649894`],
-    downloads: [
-      { type: 'datasheet', name: 'H10 Datasheet', url: `${CDN_BASE}/South-H10-Data-Collector-Datasheet-EN.pdf.pdf?v=1768645698` },
-    ],
-    relatedProducts: ['h7', 'n80t'],
-    featured: true,
   },
   {
     slug: 'n80t',
@@ -822,6 +740,66 @@ export const products: Product[] = [
       { type: 'datasheet', name: 'M10 USV Datasheet', url: `${CDN_BASE}/South-M10-USV-Datasheet-EN.pdf.pdf?v=1757590285` },
     ],
     relatedProducts: ['m20'],
+    featured: false,
+  },
+
+  // ============================================
+  // Drones
+  // ============================================
+  {
+    slug: 'fly2map',
+    name: 'SOUTH Fly2Map',
+    category: 'drones',
+    shortDescription: 'Professional mapping drone for surveying and photogrammetry',
+    description:
+      'The SOUTH Fly2Map is a professional mapping drone designed for aerial surveying, photogrammetry and terrain mapping. Delivers high-resolution imagery for accurate 3D models and orthophotos.',
+    keySpecs: [
+      { label: 'Flight Time', value: 'Up to 45 minutes' },
+      { label: 'Camera', value: 'High-resolution mapping camera' },
+      { label: 'GNSS', value: 'RTK/PPK positioning' },
+      { label: 'Wind Resistance', value: 'Up to 12 m/s' },
+      { label: 'Coverage', value: 'Up to 200 ha per flight' },
+    ],
+    highlights: [
+      'Professional-grade mapping camera',
+      'RTK/PPK precise positioning',
+      'Extended flight time',
+      'Automated flight planning',
+      'High wind resistance',
+    ],
+    images: ['https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-fly2map-dron-prednji-pogled.webp?v=1768662552'],
+    downloads: [],
+    relatedProducts: ['inno8', 'spl-series'],
+    featured: true,
+  },
+
+  // ============================================
+  // Software
+  // ============================================
+  {
+    slug: 'survstar',
+    name: 'SOUTH SurvStar',
+    category: 'software',
+    shortDescription: 'Professional surveying software for SOUTH equipment',
+    description:
+      'SOUTH SurvStar is a comprehensive professional surveying software designed for use with SOUTH GNSS receivers and total stations. Provides complete field-to-office workflow for surveying projects.',
+    keySpecs: [
+      { label: 'Platform', value: 'Android / Windows' },
+      { label: 'GNSS Support', value: 'All SOUTH receivers' },
+      { label: 'Total Station', value: 'Full robotic control' },
+      { label: 'Data Formats', value: 'DXF, CSV, KML, SHP' },
+      { label: 'Coordinate Systems', value: 'Global & local systems' },
+    ],
+    highlights: [
+      'Complete field-to-office workflow',
+      'Full SOUTH equipment integration',
+      'Advanced coordinate transformations',
+      'Real-time data visualization',
+      'Cloud data synchronization',
+    ],
+    images: ['https://cdn.shopify.com/s/files/1/0606/0477/6628/files/south-survstar-geodetski-softver.webp?v=1770023051'],
+    downloads: [],
+    relatedProducts: ['h7', 'inno8', 'n7'],
     featured: false,
   },
 ];

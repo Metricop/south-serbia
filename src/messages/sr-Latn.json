@@ -106,6 +106,7 @@
   "industries": {
     "title": "Industrije koje opslužujemo",
     "subtitle": "Pouzdana geodetska rešenja prilagođena realnim potrebama profesionalaca u građevinarstvu, infrastrukturi, katastru i specijalizovanim inženjerskim projektima u Srbiji.",
+    "requestQuote": "Zatražite ponudu",
     "learnMore": "Saznajte više",
     "construction": {
       "title": "Građevinarstvo",
@@ -175,28 +176,44 @@
     "subtitle": "Odgovori na najčešća pitanja",
     "items": {
       "warranty": {
-        "question": "Kolika je garancija na opremu?",
-        "answer": "Sva SOUTH oprema dolazi sa standardnom garancijom od 2 godine. Za pojedine modele dostupno je produženje garancije."
+        "question": "Kolika je garancija na SOUTH opremu?",
+        "answer": "Standardna fabrička garancija na SOUTH opremu iznosi 1 godinu. Mogućnost produžene garancije dostupna je isključivo uz prethodnu konsultaciju, u zavisnosti od tipa opreme i uslova korišćenja."
       },
       "delivery": {
         "question": "Koliko traje isporuka?",
-        "answer": "Oprema na lageru isporučuje se u roku od 1-3 radna dana. Za posebne narudžbe rok je 2-4 sedmice."
+        "answer": "Oprema dostupna na lageru isporučuje se u roku od 1–3 radna dana. Za opremu po posebnoj narudžbini, rok isporuke je 2–4 nedelje, u zavisnosti od konfiguracije i dostupnosti kod proizvođača."
       },
       "training": {
         "question": "Da li nudite obuku za korišćenje opreme?",
-        "answer": "Da, nudimo besplatnu osnovnu obuku pri kupovini, kao i napredne treninge i certifikaciju."
+        "answer": "Da. Nudimo osnovnu obuku za pravilno korišćenje SOUTH opreme, kao i naprednu obuku uz prethodni dogovor, u skladu sa potrebama korisnika i vrste opreme."
       },
       "service": {
-        "question": "Gde mogu servisirati opremu?",
-        "answer": "Imamo ovlašćeni servisni centar u Beogradu sa originalnim rezervnim delovima i sertifikovanim tehničarima."
+        "question": "Gde se vrši servisiranje SOUTH opreme?",
+        "answer": "Servisiranje se organizuje u saradnji sa Metricop DOO, ovlašćenim distributerom za Srbiju. U zavisnosti od vrste kvara, oprema se šalje u SOUTH glavni servisni centar u Rumuniji. Troškovi servisa i transporta obračunavaju se naknadno, u zavisnosti od razloga servisiranja i stanja opreme."
+      },
+      "calibration": {
+        "question": "Da li nudite kalibraciju i tehničke provere?",
+        "answer": "Da. Nudimo osnovne tehničke provere i organizaciju kalibracije u skladu sa preporukama proizvođača, uz prethodni dogovor."
       },
       "payment": {
         "question": "Koje su mogućnosti plaćanja?",
-        "answer": "Nudimo plaćanje gotovinom, karticama, virmanom, kao i lizing opcije za pravna lica."
+        "answer": "Plaćanje se vrši po ponudi, najčešće putem bankovnog transfera. Tačni uslovi plaćanja definišu se u okviru svake pojedinačne ponude."
+      },
+      "installments": {
+        "question": "Da li je moguća kupovina opreme na rate ili putem lizinga?",
+        "answer": "Da. Kupovina opreme na rate moguća je putem lizinga, u saradnji sa finansijskim partnerima, uz prethodnu konsultaciju i odobrenje."
       },
       "rental": {
-        "question": "Da li je moguć iznajmljivanje opreme?",
-        "answer": "Da, nudimo kratkoročni i dugoročni najam opreme za projekte svih veličina."
+        "question": "Da li nudite iznajmljivanje opreme?",
+        "answer": "Trenutno ne nudimo iznajmljivanje opreme. Ova opcija planirana je za budući period, o čemu će korisnici biti blagovremeno obavešteni."
+      },
+      "serviceCenter": {
+        "question": "Da li SOUTH Serbia ima sopstveni servisni centar?",
+        "answer": "SOUTH Serbia predstavlja informativni i prezentacioni kanal za SOUTH Instrument opremu u Srbiji. Prodaju, organizaciju servisa i tehničku podršku pruža Metricop DOO, ovlašćeni distributer."
+      },
+      "consultation": {
+        "question": "Kako mogu dobiti ponudu ili tehničku konsultaciju?",
+        "answer": "Možete nas kontaktirati putem kontakt forme, emaila ili telefona. Naš tim će vam pomoći u odabiru odgovarajuće opreme i konfiguracije u skladu sa vašim potrebama."
       }
     }
   },
@@ -228,6 +245,7 @@
       "warranty": "Garancija",
       "service": "Servis"
     },
+    "location": "Niš, Srbija",
     "copyright": "© {year} SOUTH Serbia. Sva prava zadržana.",
     "privacy": "Politika privatnosti",
     "cookies": "Kolačići",
@@ -299,25 +317,25 @@
       "title": "Baza znanja",
       "gettingStarted": {
         "title": "Početak rada",
-        "description": "Vodiči za brzi početak korištenja vaše nove opreme"
+        "description": "Vodiči i osnovna uputstva za brz i efikasan početak rada sa vašom SOUTH opremom."
       },
       "tutorials": {
         "title": "Video tutorijali",
-        "description": "Korak-po-korak video uputstva za napredne funkcije"
+        "description": "Korak-po-korak video uputstva za pravilno korišćenje i napredne funkcije SOUTH sistema."
       },
       "troubleshooting": {
         "title": "Rešavanje problema",
-        "description": "Odgovori na najčešće tehničke probleme i njihova rešenja"
+        "description": "Najčešći tehnički problemi, objašnjenja i preporučena rešenja za nesmetan rad na terenu."
       }
     },
     "warranty": {
       "title": "Garancija",
       "description": "Informacije o garancijskim uslovima i procedurama",
       "items": {
-        "standard": "Standardna 2-godišnja garancija na sve SOUTH proizvode",
-        "extended": "Dostupne opcije produžene garancije",
-        "parts": "Garantovani originalni rezervni delovi",
-        "technicians": "Sertifikovani servisni tehničari"
+        "standard": "Standardna 1-godišnja fabrička garancija na SOUTH opremu",
+        "extended": "Produžena garancija dostupna uz prethodnu konsultaciju",
+        "parts": "Originalni rezervni delovi",
+        "technicians": "Podrška ovlašćenog distributera"
       }
     },
     "service": {
@@ -374,29 +392,41 @@
   "about": {
     "title": "O nama",
     "subtitle": "SOUTH Serbia - Vaš partner u geodeziji",
-    "intro": "SOUTH Serbia je ovlašćeni distributer SOUTH geodetske i merne opreme za teritoriju Srbije. Sa višegodišnjim iskustvom u geodeziji i geoinformatici, pružamo kompletna rešenja za profesionalce.",
+    "intro": "SOUTH Serbia je zvanična prezentacija SOUTH Instrument proizvoda u Srbiji, kojom upravlja Metricop DOO – ovlašćeni distributer za prodaju, servis, obuku i tehničku podršku.",
     "mission": {
       "title": "Naša misija",
-      "description": "Omogućiti geodetskim i građevinskim profesionalcima pristup vrhunskoj tehnologiji uz lokalnu podršku i ekspertizu."
+      "description": "Naša misija je da profesionalcima u geodeziji i građevinarstvu omogućimo pouzdan pristup SOUTH Instrument tehnologiji, uz lokalnu podršku, stručnost i dugoročnu saradnju."
     },
     "global": {
       "title": "O SOUTH globalnoj kompaniji",
-      "description": "SOUTH Surveying & Mapping Technology je vodeći kineski proizvođač geodetske opreme osnovan 1989. godine. Sa preko 30 godina iskustva, SOUTH proizvodi se koriste u više od 100 zemalja širom sveta."
+      "description": "SOUTH Surveying & Mapping Technology je jedan od vodećih svetskih proizvođača geodetske i merno-pozicione opreme, osnovan 1989. godine. Sa više od 30 godina iskustva, SOUTH Instrument rešenja se danas koriste u preko 100 zemalja širom sveta, u projektima različitih razmera i kompleksnosti."
     },
     "values": {
       "title": "Naše vrednosti",
       "quality": {
         "title": "Kvalitet",
-        "description": "Nudimo samo proverenu opremu vrhunske kvaliteta"
+        "description": "Nudimo proverenu i sertifikovanu opremu koja ispunjava zahteve savremenih geodetskih i inženjerskih projekata."
       },
       "support": {
         "title": "Podrška",
-        "description": "Lokalni tim dostupan za sve vaše potrebe"
+        "description": "Lokalni tim Metricop DOO stoji vam na raspolaganju za tehničku podršku, obuku, servis i konsultacije."
       },
       "innovation": {
         "title": "Inovacija",
-        "description": "Pratimo najnovije tehnologije u geodeziji"
+        "description": "Pratimo i uvodimo savremena tehnološka rešenja u oblasti geodezije, GNSS-a i mernih sistema."
       }
+    },
+    "stats": {
+      "years": "Godina iskustva",
+      "countries": "Zemalja širom sveta",
+      "customers": "Korisnika u Srbiji",
+      "support": "Dostupna podrška"
+    },
+    "cta": {
+      "title": "Spremni za saradnju?",
+      "description": "Kontaktirajte nas da razgovaramo o tome kako SOUTH oprema može pomoći vašem poslovanju.",
+      "contact": "Kontaktirajte nas",
+      "quote": "Zatražite ponudu"
     }
   },
   "contact": {
@@ -405,6 +435,7 @@
     "info": {
       "title": "Kontakt informacije",
       "address": "Adresa",
+      "country": "Srbija",
       "phone": "Telefon",
       "email": "Email",
       "hours": "Radno vreme",
@@ -595,28 +626,6 @@
         "Interni UHF radio"
       ]
     },
-    "g7": {
-      "shortDescription": "Premium GNSS prijemnik sa naprednom IMU tehnologijom",
-      "description": "SOUTH G7 predstavlja vrhunac GNSS tehnologije, sa integrisanom IMU za kompenzaciju nagiba, praćenjem više konstelacija i industrijskom preciznošću.",
-      "highlights": [
-        "Napredna IMU kompenzacija nagiba do 60°",
-        "1408-kanalno praćenje",
-        "Ugrađeni 4G modem i WiFi",
-        "e-Bubble za vizualno nivelisanje",
-        "Izmenjive dvostruke baterije bez isključivanja"
-      ]
-    },
-    "g4": {
-      "shortDescription": "Pouzdan GNSS prijemnik za svakodnevnu geodeziju",
-      "description": "SOUTH G4 pruža profesionalne RTK performanse po pristupačnoj ceni. Idealan za geodetske kompanije koje žele da prošire svoj GNSS park bez kompromisa u kvalitetu.",
-      "highlights": [
-        "Odličan odnos cene i kvaliteta za profesionalnu geodeziju",
-        "Puna podrška za više konstelacija",
-        "Ugrađeni UHF radio modem",
-        "Bluetooth i USB povezivanje",
-        "Robustan, pouzdan dizajn"
-      ]
-    },
     "insight-v3": {
       "shortDescription": "Vizuelni GNSS prijemnik sa integrisanom kamerom",
       "description": "SOUTH Insight V3 ima integrisanu kameru za vizuelno pozicioniranje i dokumentaciju. Kombinuje visoko-precizni GNSS sa vizuelnim kontekstom za unapređene geodetske procese.",
@@ -772,15 +781,15 @@
         "Oblaci tačaka u boji sa kamerom"
       ]
     },
-    "robotslam-lite": {
-      "shortDescription": "Lagani ručni 3D skener",
-      "description": "SOUTH RobotSLAM Lite je lagani ručni skener za brzo mapiranje unutrašnjosti i as-built snimanje.",
+    "robotslam-lite-ii": {
+      "shortDescription": "Ručni 3D skener sledeće generacije",
+      "description": "SOUTH RobotSLAM Lite II je ručni 3D skener sledeće generacije sa poboljšanom preciznošću i proširenim dometom za brzo mapiranje unutrašnjosti i as-built snimanje.",
       "highlights": [
+        "Poboljšana preciznost u odnosu na prethodnik",
+        "Prošireni domet skeniranja",
         "Ultra-lagani dizajn",
-        "Brza sposobnost skeniranja",
-        "Jednostavno rukovanje",
-        "Oblak tačaka u realnom vremenu",
-        "Optimizacija za unutrašnjost"
+        "Vizualizacija oblaka tačaka u realnom vremenu",
+        "Poboljšano skeniranje unutra i napolju"
       ]
     },
     "h6": {
@@ -814,17 +823,6 @@
         "Robusna konstrukcija",
         "Geodetski softver uključen",
         "Dober rad baterije"
-      ]
-    },
-    "h10": {
-      "shortDescription": "Premium vodeći kontroler",
-      "description": "SOUTH H10 je naš premium vodeći kolektor podataka sa najnovijom tehnologijom, najvećim ekranom i najsnažnijom obradom.",
-      "highlights": [
-        "Najveća opcija ekrana",
-        "Najsnažnija obrada",
-        "Izuzetno trajanje baterije",
-        "Premium kvalitet izrade",
-        "Opcija 5G povezivanja"
       ]
     },
     "n80t": {
@@ -881,6 +879,28 @@
         "GNSS pozicioniranje",
         "Integracija dubinomera"
       ]
+    },
+    "fly2map": {
+      "shortDescription": "Profesionalni dron za geodetsko kartiranje i fotogrametriju",
+      "description": "SOUTH Fly2Map je profesionalni dron za kartiranje dizajniran za aerofotogrametriju, geodetsko snimanje i kartiranje terena. Isporučuje slike visoke rezolucije za precizne 3D modele i ortofoto.",
+      "highlights": [
+        "Profesionalna kamera za kartiranje",
+        "RTK/PPK precizno pozicioniranje",
+        "Produženo vreme leta",
+        "Automatizovano planiranje leta",
+        "Visoka otpornost na vetar"
+      ]
+    },
+    "survstar": {
+      "shortDescription": "Profesionalni geodetski softver za SOUTH opremu",
+      "description": "SOUTH SurvStar je sveobuhvatni profesionalni geodetski softver dizajniran za korišćenje sa SOUTH GNSS prijemnicima i totalnim stanicama. Pruža kompletan radni tok od terena do kancelarije za geodetske projekte.",
+      "highlights": [
+        "Kompletan radni tok teren-kancelarija",
+        "Puna integracija sa SOUTH opremom",
+        "Napredne koordinatne transformacije",
+        "Vizualizacija podataka u realnom vremenu",
+        "Sinhronizacija podataka u oblaku"
+      ]
     }
   },
   "legal": {
@@ -928,7 +948,7 @@
         },
         "contact": {
           "title": "Kontakt",
-          "content": "Za sva pitanja vezana za privatnost, obratite nam se na info@south.rs ili pozovite +381 11 123 4567."
+          "content": "Za sva pitanja vezana za privatnost, obratite nam se na info@metricop.com ili pozovite +381 11 123 4567."
         }
       }
     },
@@ -972,7 +992,7 @@
         },
         "contact": {
           "title": "Kontakt",
-          "content": "Za pitanja vezana za uslove korišćenja, kontaktirajte nas na info@south.rs."
+          "content": "Za pitanja vezana za uslove korišćenja, kontaktirajte nas na info@metricop.com."
         }
       }
     },
@@ -1013,7 +1033,7 @@
         },
         "contact": {
           "title": "Kontakt",
-          "content": "Za pitanja o kolačićima, kontaktirajte nas na info@south.rs."
+          "content": "Za pitanja o kolačićima, kontaktirajte nas na info@metricop.com."
         }
       }
     }

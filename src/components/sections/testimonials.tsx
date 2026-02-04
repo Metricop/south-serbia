@@ -7,21 +7,22 @@ import { GlassCard } from '@/components/shared/glass-card';
 import { Ticker } from '@/components/animations';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Building2, Quote } from 'lucide-react';
+import { Quote } from 'lucide-react';
+import Image from 'next/image';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const testimonialKeys = ['testimonial1', 'testimonial2', 'testimonial3'];
 
 const clientLogos = [
-  'GeoAxis Consulting',
-  'TerraBuild Group',
-  'Horizon Mapping',
-  'SurveyPro',
-  'TerraScan',
-  'MapWorks',
-  'GeoDynamics',
-  'PrecisionGeo',
+  { name: 'Bowman Consulting Group', logo: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/bowman.webp?v=1770031547' },
+  { name: 'Gecko Robotics', logo: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/gecko.webp?v=1770031547' },
+  { name: 'Geelink Bosch', logo: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/geelin-bosch.webp?v=1770031548' },
+  { name: 'Inline Group Inc.', logo: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/inline-group.webp?v=1770031547' },
+  { name: 'Mirico', logo: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/mirico.webp?v=1770031547' },
+  { name: 'NASA', logo: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/nasa.webp?v=1770031548' },
+  { name: 'Polivka International', logo: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/polivka.webp?v=1770031547' },
+  { name: 'Specto Technology', logo: 'https://cdn.shopify.com/s/files/1/0606/0477/6628/files/specto-technology.webp?v=1770031548' },
 ];
 
 export function Testimonials() {
@@ -115,13 +116,19 @@ export function Testimonials() {
             {t('trustedBy')}
           </p>
           <Ticker speed={40} pauseOnHover gap={48}>
-            {clientLogos.map((logo, index) => (
+            {clientLogos.map((client, index) => (
               <div
                 key={index}
-                className="h-12 px-6 flex items-center justify-center text-muted-foreground border border-border rounded-full bg-secondary/50 hover:border-primary/20 hover:text-foreground transition-all duration-200 whitespace-nowrap"
+                className="h-16 px-6 flex items-center justify-center gap-3 text-muted-foreground border border-border rounded-full bg-secondary/50 hover:border-primary/20 hover:text-foreground transition-all duration-200 whitespace-nowrap"
               >
-                <Building2 className="h-5 w-5 mr-2" />
-                <span className="text-sm font-medium">{logo}</span>
+                <Image
+                  src={client.logo}
+                  alt={client.name}
+                  width={32}
+                  height={32}
+                  className="h-8 w-8 object-contain"
+                />
+                <span className="text-sm font-medium">{client.name}</span>
               </div>
             ))}
           </Ticker>
